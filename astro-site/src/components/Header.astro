@@ -3,8 +3,12 @@ import { SEASON_META, SEASON_TYPES } from '../lib/season';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localePath, seasonText, stripLocale, useTranslations } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
-interface Props { locale?: Locale }
-const { locale = DEFAULT_LOCALE } = Astro.props;
+interface Props {
+  locale?: Locale;
+  /** 404처럼 다른 언어판이 없는 페이지에서는 각 언어 홈으로 보낸다 */
+  hasAlternates?: boolean;
+}
+const { locale = DEFAULT_LOCALE, hasAlternates = true } = Astro.props;
 const t = useTranslations(locale);
 
 const seasonLinks = SEASON_TYPES.map((type) => ({
@@ -14,7 +18,7 @@ const seasonLinks = SEASON_TYPES.map((type) => ({
 }));
 
 /* 언어 전환은 보고 있던 페이지의 다른 언어판으로 간다 */
-const basePath = stripLocale(Astro.url.pathname).replace(/\/$/, '') || '/';
+const basePath = hasAlternates ? (stripLocale(Astro.url.pathname).replace(/\/$/, '') || '/') : '/';
 const langLinks = LOCALES.map((l) => ({
   locale: l,
   href: localePath(basePath, l),

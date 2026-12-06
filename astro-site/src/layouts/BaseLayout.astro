@@ -15,15 +15,17 @@ interface Props {
   /** 시즌이 정해진 페이지는 그 계절의 배경 효과를 쓴다 */
   season?: SeasonType;
   locale?: Locale;
+  /** 404처럼 언어판이 없는 페이지는 hreflang 을 내보내지 않는다 */
+  alternateLinks?: boolean;
 }
 
-const { title, description, image, season, locale = DEFAULT_LOCALE } = Astro.props;
+const { title, description, image, season, locale = DEFAULT_LOCALE, alternateLinks = true } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
 /* 같은 내용의 다른 언어 판이 있음을 검색엔진에 알린다.
    언어 접두사를 떼어 기준 경로를 구한 뒤 각 언어 주소를 만든다. */
 const basePath = stripLocale(Astro.url.pathname).replace(/\/$/, '') || '/';
-const alternates = LOCALES.map((l) => ({
+const alternates = (alternateLinks ? LOCALES : []).map((l) => ({
   locale: l,
   href: new URL(localePath(basePath, l), Astro.site).href,
   hreflang: LOCALE_META[l].htmlLang,
@@ -41,7 +43,9 @@ const alternates = LOCALES.map((l) => ({
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
-    <link rel="alternate" hreflang="x-default" href={new URL(basePath, Astro.site).href} />
+    {alternateLinks && (
+      <link rel="alternate" hreflang="x-default" href={new URL(basePath, Astro.site).href} />
+    )}
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
@@ -81,7 +85,7 @@ const alternates = LOCALES.map((l) => ({
   </head>
   <body class="min-h-screen bg-slate-50 font-sans text-slate-950 antialiased dark:bg-slate-950 dark:text-white">
     <SeasonEffects season={season} />
-    <Header locale={locale} />
+    <Header locale={locale} hasAlternates={alternateLinks} />
     <slot />
     <Footer locale={locale} />
   </body>
