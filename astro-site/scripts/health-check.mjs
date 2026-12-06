@@ -53,6 +53,33 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   }
 }
 
+/* ── 1b. 소스 코드에 박힌 연도 ─────────────────────────────
+   i18n 사전에 "2026 일본 여행 가이드"처럼 연도를 적어 두면, 계산된 연도와
+   겹쳐 "2027 2026 ..." 같은 제목이 나온다. 실제로 한 번 겪은 문제라 함께 본다. */
+{
+  const SRC = path.join(ROOT, 'src');
+  const stale = [];
+  for (const f of walk(SRC).filter((f) => /\.(ts|astro)$/.test(f))) {
+    if (f.includes('holidays.ts')) continue; // 춘분·추분 표는 연도가 있어야 한다
+    const rel = path.relative(ROOT, f);
+    for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
+      const trimmed = line.trim();
+      // 주석에 적힌 연도는 설명이므로 넘어간다
+      if (trimmed.startsWith('*') || trimmed.startsWith('//') || trimmed.startsWith('/*')) continue;
+      // 화면에 나가는 문자열 안의 연도만 본다
+      const m = line.match(/['"`][^'"`]*((?:19|20)\d{2})[^'"`]*['"`]/);
+      if (!m) continue;
+      const year = Number(m[1]);
+      if (year >= guideYear - 1 && year <= guideYear + 5) {
+        stale.push(`\`${rel}\` — ${line.trim().slice(0, 80)}`);
+      }
+    }
+  }
+  if (stale.length) {
+    add('error', '소스', `연도가 적힌 문구 ${stale.length}건 (계산값과 겹칠 수 있음)`, stale.slice(0, 8));
+  }
+}
+
 /* ── 2. 콘텐츠 갱신 시점 ─────────────────────────────────── */
 {
   const old = [];

@@ -17,8 +17,8 @@ const YEAR = guideYear();
 ---
 
 <BaseLayout
-  title={`${YEAR} ${t('home.title')}`}
-  description={`${YEAR} ${t('home.description')}`}
+  title={t('home.title', { year: YEAR })}
+  description={t('home.description', { year: YEAR })}
   locale={locale}
 >
   <main class="mx-auto max-w-6xl px-6 pb-24 pt-20">

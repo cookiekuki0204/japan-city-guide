@@ -37,8 +37,8 @@ const ko: Dict = {
   'nav.language': '언어',
   'nav.theme': '다크모드 전환',
 
-  'home.title': '2026 일본 여행 마스터 가이드',
-  'home.description': '2026 일본 여행 완벽 가이드. 도쿄·오사카·교토·후쿠오카 등 6개 도시의 벚꽃·마쓰리·단풍·겨울 정보를 한번에.',
+  'home.title': '{year} 일본 여행 마스터 가이드',
+  'home.description': '{year} 일본 여행 완벽 가이드. 도쿄·오사카·교토·후쿠오카 등 6개 도시의 벚꽃·마쓰리·단풍·겨울 정보를 한번에.',
   'home.heading': '어디로 떠나시나요?',
   'home.sub': '도시별 사계절 가이드를 한 곳에서.',
   'home.cities': '도시',
@@ -124,8 +124,8 @@ const en: Dict = {
   'nav.language': 'Language',
   'nav.theme': 'Toggle dark mode',
 
-  'home.title': 'Japan Travel Guide 2026',
-  'home.description': 'A complete 2026 guide to Japan — cherry blossoms, summer festivals, autumn leaves and winter across Tokyo, Osaka, Kyoto, Fukuoka, Sapporo and Nagoya.',
+  'home.title': 'Japan Travel Guide {year}',
+  'home.description': 'A complete {year} guide to Japan — cherry blossoms, summer festivals, autumn leaves and winter across Tokyo, Osaka, Kyoto, Fukuoka, Sapporo and Nagoya.',
   'home.heading': 'Where are you headed?',
   'home.sub': 'Four seasons, six cities, one guide.',
   'home.cities': 'Cities',
@@ -211,8 +211,8 @@ const ja: Dict = {
   'nav.language': '言語',
   'nav.theme': 'ダークモード切替',
 
-  'home.title': '2026 日本旅行マスターガイド',
-  'home.description': '2026年の日本旅行完全ガイド。東京・大阪・京都・福岡・札幌・名古屋の桜、夏祭り、紅葉、冬の情報をまとめて。',
+  'home.title': '{year} 日本旅行マスターガイド',
+  'home.description': '{year}年の日本旅行完全ガイド。東京・大阪・京都・福岡・札幌・名古屋の桜、夏祭り、紅葉、冬の情報をまとめて。',
   'home.heading': 'どこへ行きますか？',
   'home.sub': '六つの都市の四季を、ひとつのガイドで。',
   'home.cities': '都市',
