@@ -18,6 +18,8 @@ const only = process.argv[2];
 const files = fs
   .readdirSync(TR_DIR)
   .filter((f) => f.endsWith('.mjs'))
+  // 앞에 밑줄이 붙은 것은 공용 사전 — 번역 대상 파일이 아니다
+  .filter((f) => !f.startsWith('_'))
   .filter((f) => !only || f === `${only}.mjs`);
 
 if (!files.length) {

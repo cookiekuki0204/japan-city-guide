@@ -30,7 +30,7 @@
       "description": "",
       "tips": [
         "역에서 공원까지 이어지는 길에 예쁜 베이커리와 카페가 많으니 구경하며 걷기 좋습니다",
-        "신궁 내부의 찻집 판로카에서 파는 구운 떡 판로무이는 이곳에서만 맛볼 수 있는 정성 어린 별미입니다",
+        "홋카이도 신궁 경내 롯카테이 진구차야점에서 구워 파는 떡 한간사마는 이 가게에서만 맛볼 수 있습니다",
         "벚꽃과 매화가 같은 시기에 피어나기 때문에 두 가지 향기를 동시에 느낄 수 있는 세심한 즐거움이 있습니다"
       ],
       "bloom": {
@@ -83,7 +83,31 @@
           "score": "4.3",
           "mapQuery": "Maruyama Pancake"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Sapporo Maruyama Park",
+          "area": "Chuo",
+          "tagline": "Sapporo’s finest, where cherry and plum bloom together",
+          "tips": [
+            "The walk from the station to the park passes a run of good bakeries and cafes",
+            "Hangan-sama, the grilled mochi at the Rokkatei Jingu Chaya branch in the shrine grounds, is sold at that shop alone",
+            "Cherry and plum come out at the same time, so you get both scents at once"
+          ],
+          "station": "Maruyama-koen Station"
+        },
+        "ja": {
+          "name": "札幌 円山公園",
+          "area": "中央区",
+          "tagline": "桜と梅が同時に咲く札幌随一の名所",
+          "tips": [
+            "駅から公園へ続く道沿いにおいしいパン屋や喫茶店が多く、眺めながら歩くのに向いています",
+            "境内の六花亭 神宮茶屋店で焼かれる餅「判官さま」は、この店でしか味わえません",
+            "桜と梅が同じ時期に咲くため、二つの香りを一度に感じられます"
+          ],
+          "station": "円山公園駅"
+        }
+      }
     },
     {
       "id": "moerenuma",
@@ -150,7 +174,33 @@
           "score": "4.6",
           "mapQuery": "とんかつ家族"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Moerenuma Park",
+          "area": "Higashi",
+          "tagline": "Two thousand trees in a forest of cherry, inside a work of art",
+          "description": "A vast piece of land art designed by the sculptor Isamu Noguchi on the idea of \"the whole park as one sculpture\". The Sakura-no-Mori, the cherry wood, is one part of that work.",
+          "tips": [
+            "The park is enormous — renting a bicycle at the shop near the entrance is strongly recommended",
+            "Stepping inside the glass pyramid, Hidamari, gives you the whole park and its blossom at once",
+            "Half the pleasure is finding the oddly designed play sculptures hidden among the trees"
+          ],
+          "station": "Bus recommended"
+        },
+        "ja": {
+          "name": "モエレ沼公園",
+          "area": "東区",
+          "tagline": "芸術空間に広がる二千本の桜の森",
+          "description": "彫刻家イサム・ノグチが「公園全体をひとつの彫刻に」という構想で設計した広大な大地の芸術です。桜が満ちる「桜の森」はこの大きな作品の一部です。",
+          "tips": [
+            "園内がきわめて広いので、入口近くの貸出所で自転車を借りることを強くおすすめします",
+            "ガラスのピラミッド「ヒダマリ」のなかに入ると、桜と重なる園内全体の景色を細かく眺められます",
+            "桜の森のあいだに隠れた独特な造形の遊具を探すのも楽しみのひとつです"
+          ],
+          "station": "バスの利用をおすすめします"
+        }
+      }
     },
     {
       "id": "makomanai",
@@ -216,7 +266,31 @@
           "score": "4.1",
           "mapQuery": "平凡くじら屋"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Makomanai Park",
+          "area": "Minami",
+          "tagline": "A wave of pink from a thousand trees",
+          "description": "The main site of the 1972 Sapporo Winter Olympics, now loved as the city’s place to rest and as a great cherry wood.",
+          "tips": [
+            "A good path runs along the Makomanai river from the station — worth walking in fine weather",
+            "The park is very large, which makes it the best place to bring a mat and a packed lunch and take your time",
+            "As the common somei-yoshino begins to fall the double-flowered yaezakura comes out, so the viewing holds up into early May"
+          ]
+        },
+        "ja": {
+          "name": "真駒内公園",
+          "area": "南区",
+          "tagline": "千本の桜がつくる圧巻の桜色の波",
+          "description": "1972年の札幌冬季五輪の主会場だった場所で、いまは札幌を代表する憩いの場、そして大きな桜の森として親しまれています。",
+          "tips": [
+            "駅から公園までは真駒内川に沿って遊歩道が整えられており、天気がよければ歩くのをおすすめします",
+            "園内がとても広いため、シートと軽い弁当を持ってゆっくり花見をするのにいちばん向いています",
+            "染井吉野が散りはじめるころに八重桜が咲きそろうため、5月の初めまで十分に花見ができます"
+          ]
+        }
+      }
     },
     {
       "id": "odori",
@@ -282,7 +356,29 @@
           "score": "4.3",
           "mapQuery": "手作りハンバーグ工房 Toshi"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Odori Park",
+          "area": "Chuo",
+          "tagline": "City-centre blossom against the Sapporo TV Tower",
+          "tips": [
+            "The park runs from 1-chome at the tower end to 12-chome; the view down from the tower observation deck is the best of it",
+            "The underground walkway from Sapporo Station keeps the walk comfortable whatever the weather"
+          ],
+          "station": "Odori Station"
+        },
+        "ja": {
+          "name": "大通公園",
+          "area": "中央区",
+          "tagline": "さっぽろテレビ塔を背にした街なかの花見",
+          "tips": [
+            "公園は1丁目（テレビ塔側）から12丁目まで長く伸びており、テレビ塔の展望台から見下ろす眺めがもっとも美しいです",
+            "札幌駅から続く地下歩行空間（チ・カ・ホ）を使えば、天気に関わらず快適に歩いてこられます"
+          ],
+          "station": "大通駅"
+        }
+      }
     },
     {
       "id": "nakajima",
@@ -349,7 +445,31 @@
           "score": "4.3",
           "mapQuery": "温味"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Nakajima Park",
+          "area": "Chuo",
+          "tagline": "A blue pond and weeping cherry",
+          "tips": [
+            "The park begins the moment you step off the train, which makes the route very easy",
+            "Renting a boat on Shobu pond to look up at the branches hanging over the water is well worth it",
+            "The pale blue walls of Hoheikan, a national cultural property, make the prettiest frame with the blossom"
+          ],
+          "station": "Nakajima-koen Station"
+        },
+        "ja": {
+          "name": "中島公園",
+          "area": "中央区",
+          "tagline": "青い池と枝垂れ桜の落ち着いた調和",
+          "tips": [
+            "駅を降りてすぐ公園がはじまるため、動線がとても楽です",
+            "菖蒲池でボートを借り、水面に垂れる桜を見上げるのを強くおすすめします",
+            "国の重要文化財である豊平館の水色の外壁は、桜とあわせて撮るといちばん映えます"
+          ],
+          "station": "中島公園駅"
+        }
+      }
     },
     {
       "id": "otaru",
@@ -416,7 +536,31 @@
           "score": "4.1",
           "mapQuery": "若鶏時代 なると 本店"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Temiya Park",
+          "area": "Otaru",
+          "tagline": "A blossom hill on the cliffs above Otaru harbour",
+          "tips": [
+            "From the highest point the blue of the harbour and the pink of the blossom sit in one frame — the best photograph here",
+            "The slope can be steep, so comfortable shoes are advisable",
+            "Compared with the crowds at the Otaru canal, this is a quiet place to see the blossom"
+          ],
+          "station": "Otaru Station"
+        },
+        "ja": {
+          "name": "手宮公園",
+          "area": "小樽",
+          "tagline": "小樽港の海を見下ろす崖の上の桜の丘",
+          "tips": [
+            "園内のいちばん高い場所に上がると、小樽港の青い海と桜色が一枚に収まる絶好の撮影地になります",
+            "坂道がやや急なことがあるため、歩きやすい靴をおすすめします",
+            "観光客の集まる小樽運河に比べ、ひそやかに静かな花見ができます"
+          ],
+          "station": "小樽駅"
+        }
+      }
     },
     {
       "id": "tenguyama",
@@ -475,7 +619,33 @@
           "score": "4.0",
           "mapQuery": "ワイン＆カフェレストラン 小樽バイン"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Mt Tengu Ropeway",
+          "area": "Otaru",
+          "tagline": "Between sky and sea, a century-old cherry over Otaru",
+          "description": "Otaru’s emblematic mountain. At the summit stands Tengu-zakura, a solitary cherry more than a hundred years old.",
+          "tips": [
+            "From the summit lookout you can see not only the city but as far as the Shakotan peninsula",
+            "At night the heart-shaped Tengu-zakura is lit, and set against the lights of Otaru it is a fine sight",
+            "There is a story that touching the nose at Tengu shrine, near the ropeway platform, grants a wish — worth a stop"
+          ],
+          "station": "Otaru Tenguyama Ropeway"
+        },
+        "ja": {
+          "name": "天狗山ロープウェイ",
+          "area": "小樽",
+          "tagline": "空と海のあいだ、小樽を見下ろす樹齢百年の桜",
+          "description": "小樽を象徴する山で、山頂には樹齢百年を超える一本桜「天狗桜」が立っています。",
+          "tips": [
+            "山頂の展望台からは小樽の市街だけでなく、遠く積丹半島まで眺められます",
+            "夜になると心の形をした天狗桜に明かりが灯り、小樽の夜景と重なってたいへん美しいです",
+            "ロープウェイ乗り場の近くの天狗神社では、鼻を撫でると願いがかなうと伝えられています"
+          ],
+          "station": "小樽天狗山ロープウェイ"
+        }
+      }
     },
     {
       "id": "ishizaki",
@@ -535,7 +705,29 @@
           "score": "4.0",
           "mapQuery": "ラッキーピエロ 函館駅前店"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Ishizaki Jinushikai Shrine",
+          "area": "Hakodate",
+          "tagline": "A tunnel of double cherry down to the sea — Hakodate’s last word on spring",
+          "tips": [
+            "Double cherry comes out one or two weeks after the common sort, so planning for mid-May gives you the best of it",
+            "Do not miss the view over the Tsugaru Strait on the walk from the bus stop to the shrine",
+            "Buses back run very infrequently — photograph the return timetable at the stop where you get off"
+          ]
+        },
+        "ja": {
+          "name": "石崎地主海神社",
+          "area": "函館",
+          "tagline": "海へ続く八重桜のトンネル、函館の春の締めくくり",
+          "tips": [
+            "八重桜は普通の桜より満開が一、二週間遅いため、5月中旬に予定を組むのがもっとも美しい景色を見る方法です",
+            "バス停から神社へ歩く道に広がる津軽海峡の海景も見逃さないでください",
+            "帰りのバスの間隔がとても長いため、降りた場所で反対側の時刻表を撮っておく心づかいが必要です"
+          ]
+        }
+      }
     },
     {
       "id": "trappist",
@@ -589,7 +781,39 @@
           "score": "4.1",
           "mapQuery": "食事処 志づ川"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Trappist Monastery",
+          "area": "Near Hakodate",
+          "tagline": "Quiet rest at the end of an avenue reaching for the sky",
+          "description": "Japan’s first Trappist monastery for men, founded in 1896 by monks from France. Romanesque red brick and a long straight approach give it a distinctly foreign air.",
+          "tips": [
+            "The \"road to Rome\" from the station to the monastery runs between cedars and cherry; walking it is enough on its own",
+            "The soft ice cream at the shop is made with butter and milk from here, and the flavour is remarkable",
+            "The interior can be visited by men only, by reservation, but the outer garden and the avenue alone are worth the trip"
+          ]
+        },
+        "ja": {
+          "name": "トラピスト修道院",
+          "area": "函館近郊",
+          "tagline": "空へ伸びる並木道の先にある静かな安らぎ",
+          "description": "1896年にフランスから来た修道士が創立した、日本で最初の男子トラピスト修道院です。ロマネスク様式の赤煉瓦の建物とまっすぐ伸びる参道が、異国の趣をつくっています。",
+          "tips": [
+            "駅から修道院へ続く「ローマへ通じる道」は杉と桜が重なり、歩くだけで心が澄む道です",
+            "売店で売られるソフトクリームはここのバターと牛乳を使っており、風味が格別なのでぜひ味わってください",
+            "修道院の内部は男性のみ予約制で参観できますが、外の庭と並木道だけでも訪れる価値のある場所です"
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Sapporo Cherry Blossom Spots"
+    },
+    "ja": {
+      "title": "札幌の桜名所"
+    }
+  }
 }

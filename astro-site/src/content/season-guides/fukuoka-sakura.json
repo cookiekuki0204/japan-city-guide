@@ -83,7 +83,37 @@
           "score": "4.3",
           "mapQuery": "Shin-Shin Tenjin"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Maizuru Park",
+          "area": "Chuo",
+          "tagline": "A thousand cherry trees along the Fukuoka Castle walls",
+          "description": "A park laid out on the Fukuoka Castle ruins. At night the walls and the blossom are lit for a light-up festival that the city is known for.",
+          "tips": [
+            "The paid light-up area has a long queue, but the view down from the castle wall is worth it",
+            "It runs straight into Ohori Park, so the two make one walk",
+            "The lawns are wide — a picnic mat is worth carrying"
+          ],
+          "station": "Akasaka Station (subway)",
+          "vibe": "Historic",
+          "crowd": "Extremely busy"
+        },
+        "ja": {
+          "name": "舞鶴公園",
+          "area": "中央区",
+          "tagline": "福岡城の石垣を彩る千本の桜",
+          "description": "福岡城跡に整えられた公園で、夜は石垣と桜が照らされるライトアップの催しで知られます。",
+          "tips": [
+            "ライトアップの有料区域は待ち列が長いものの、石垣の上から見下ろす眺めは格別です",
+            "大濠公園とそのままつながっているため、あわせて歩くとよいでしょう",
+            "芝生が広いのでピクニックシートがあると重宝します"
+          ],
+          "station": "赤坂駅（地下鉄）",
+          "vibe": "歴史的",
+          "crowd": "非常に混雑"
+        }
+      }
     },
     {
       "id": "nishi",
@@ -138,7 +168,37 @@
           "score": "4.6",
           "mapQuery": "今屋のハンバーガー 西公園本店"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Nishi Park",
+          "area": "Chuo",
+          "tagline": "A blossom hill looking over Hakata Bay",
+          "description": "One of Japan’s hundred best cherry blossom sites. From the lookout at the top of the hill the sea and the pink of the blossom sit together.",
+          "tips": [
+            "It is a hill with some gradient, so wear comfortable shoes",
+            "Imaya’s burgers beside the lookout plaza are an old favourite worth the queue",
+            "Timed for sunset you get the evening light and the night blossom in one visit"
+          ],
+          "station": "Ohorikoen Station (subway)",
+          "vibe": "Panoramic",
+          "crowd": "Busy"
+        },
+        "ja": {
+          "name": "西公園",
+          "area": "中央区",
+          "tagline": "博多湾を見下ろす桜の丘",
+          "description": "日本さくら名所百選に選ばれた場所で、丘の上の展望台から眺める海と桜色の重なりが見事です。",
+          "tips": [
+            "坂道で勾配があるため歩きやすい靴をおすすめします",
+            "展望広場のそばの「イマヤのハンバーガー」は行列のできる老舗です",
+            "日の入りに合わせて行くと、夕景と夜桜を一度に楽しめます"
+          ],
+          "station": "大濠公園駅（地下鉄）",
+          "vibe": "見晴らし",
+          "crowd": "混雑"
+        }
+      }
     },
     {
       "id": "umizura",
@@ -192,7 +252,31 @@
           "score": "3.9",
           "mapQuery": "マリンワールドレストラン レストラン・レイリー"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Uminonakamichi",
+          "area": "Higashi",
+          "tagline": "A blossom tunnel to cycle through, and a sea of flowers",
+          "description": "A vast seaside park, and Fukuoka’s largest flower garden — nemophila and cherry blossom come into bloom at the same time.",
+          "tips": [
+            "The park is very large; renting a bicycle at the gate is all but essential",
+            "The zoo and playgrounds are well made, which makes it the best choice for families"
+          ],
+          "station": "Uminonakamichi Station (JR)"
+        },
+        "ja": {
+          "name": "海の中道海浜公園",
+          "area": "東区",
+          "tagline": "自転車で抜ける桜のトンネルと花の海",
+          "description": "広大な海辺の公園で、ネモフィラと桜が同じ時期に咲きそろう福岡最大の花の名所です。",
+          "tips": [
+            "園内がとても広いため、入口で自転車を借りてまわるのがほぼ必須です",
+            "動物園と遊具が充実しており、家族連れにはいちばん向いています"
+          ],
+          "station": "海ノ中道駅（JR）"
+        }
+      }
     },
     {
       "id": "dazaifu",
@@ -246,7 +330,31 @@
           "score": "4.2",
           "mapQuery": "Danbo Ramen Dazaifu"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Dazaifu Tenmangu",
+          "area": "Dazaifu",
+          "tagline": "Quiet blossom, after the plums have gone",
+          "description": "A shrine to the god of learning, known for its 6,000 plum trees — but in spring the cherry blossom around the shrine pond is just as fine.",
+          "tips": [
+            "Umegae-mochi, the grilled rice cake Dazaifu is known for, is worth stopping for",
+            "The Starbucks branch designed by Kengo Kuma is the photograph everyone takes"
+          ],
+          "station": "Dazaifu Station (Nishitetsu)"
+        },
+        "ja": {
+          "name": "太宰府天満宮",
+          "area": "太宰府",
+          "tagline": "梅が散ったあとに訪れるしずかな桜",
+          "description": "学問の神を祀る神社で、6千本の梅で知られますが、春は境内の池まわりの桜も見事です。",
+          "tips": [
+            "太宰府の名物である焼き餅「梅ヶ枝餅」はぜひ味わってください",
+            "隈研吾が設計したスターバックス太宰府天満宮表参道店は写真の定番です"
+          ],
+          "station": "太宰府駅（西鉄）"
+        }
+      }
     },
     {
       "id": "yufuin",
@@ -300,7 +408,31 @@
           "score": "4.4",
           "mapQuery": "Yufumabushi Shin"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Yufuin Floral Village",
+          "area": "Oita",
+          "tagline": "A storybook village like the Cotswolds, and Lake Kinrin",
+          "description": "A small theme park built in the manner of an English Cotswolds street. In spring the blossom between the little buildings makes a scene out of a picture book.",
+          "tips": [
+            "The blossom on the Lake Kinrin path is at its most dreamlike when the mist is up",
+            "Seats on the Yufuin-no-Mori train go fast — book the moment reservations open a month ahead"
+          ],
+          "station": "Yufuin Station"
+        },
+        "ja": {
+          "name": "湯布院フローラルビレッジ",
+          "area": "大分",
+          "tagline": "英国コッツウォルズに似た童話の村と金鱗湖",
+          "description": "英国コッツウォルズ地方の街並みを再現した小さなテーマパークで、春は小さな建物のあいだに桜が咲き、絵本のような景色になります。",
+          "tips": [
+            "金鱗湖の遊歩道の桜は、朝霧と重なるときがもっとも幻想的です",
+            "ゆふいんの森号の座席は取り合いになるため、一か月前の発売と同時に押さえてください"
+          ],
+          "station": "由布院駅"
+        }
+      }
     },
     {
       "id": "kitakyushu",
@@ -354,7 +486,39 @@
           "score": "4.3",
           "mapQuery": "Bear Fruits Mojiko"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Kokura Castle & Mojiko Retro",
+          "area": "Kitakyushu",
+          "tagline": "Pink around a keep, and Meiji-era brick",
+          "description": "Kokura Castle, the symbol of Kitakyushu, and Mojiko, which keeps the air of an old trading port — blossom set against early-modern architecture.",
+          "tips": [
+            "The shinkansen gets you there in no time, which makes it the best day trip from the city",
+            "At Mojiko try yaki-curry — curry finished in the oven, and very good"
+          ],
+          "station": "Kokura Station / Mojiko Station"
+        },
+        "ja": {
+          "name": "小倉城・門司港レトロ",
+          "area": "北九州",
+          "tagline": "天守を包む桜色と近代建築",
+          "description": "北九州の象徴である小倉城と、古い貿易港の趣が残る門司港。桜と近代建築が重なる、ほかにない名所です。",
+          "tips": [
+            "新幹線ならすぐに着くため、日帰りの行き先としていちばん手軽です",
+            "門司港では「焼きカレー」をぜひ。オーブンで焼き上げたカレーが絶品です"
+          ],
+          "station": "小倉駅／門司港駅"
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Fukuoka Cherry Blossom Spots"
+    },
+    "ja": {
+      "title": "福岡の桜名所"
+    }
+  }
 }

@@ -65,7 +65,31 @@
       "crowd": "7/15 오이야마 당일 새벽부터 극도로 혼잡해요. 이날을 피하고 7/1~14 중 가자리야마 전시 관람만 해도 충분히 마츠리 분위기를 느낄 수 있어요.",
       "whatToWear": "7월 후쿠오카는 극도로 덥고 습해요. 가볍고 통기성 좋은 복장에 수분 보충 용품 필수.",
       "budget": "가자리야마 관람 무료. 오이야마 유료석은 수만 엔에 달하는 경우도 있어요. 포장마차 음식 500~1,000엔.",
-      "officialUrl": "https://www.hakatayamakasa.com/"
+      "officialUrl": "https://www.hakatayamakasa.com/",
+      "i18n": {
+        "en": {
+          "name": "Hakata Gion Yamakasa",
+          "venueName": "Kushida Shrine & around Hakata ward, Fukuoka",
+          "venueAccess": "2 min walk from Gion Station",
+          "tips": [
+            "Oiyama, the final run, starts at 4:59am sharp on 15 July. To watch it you wait by the route from the night before — pace yourself",
+            "Events run daily from 1 to 14 July as well. Oiyama is not the whole festival",
+            "It is a 10–15 minute walk from Hakata Station, so access is easy",
+            "Lodging in Hakata fills early during the festival (1–15 July); book two or three months ahead"
+          ]
+        },
+        "ja": {
+          "name": "博多祇園山笠",
+          "venueName": "櫛田神社・福岡市博多区一円",
+          "venueAccess": "祇園駅 徒歩2分",
+          "tips": [
+            "追い山は7月15日の午前4時59分に出発します。見るには前夜から沿道で待つことになるので、体力の配分が必要です",
+            "7月1日から14日まで毎日さまざまな行事があります。追い山だけがこの祭りではありません",
+            "博多駅から歩いて10〜15分の距離で、行きやすい場所です",
+            "山笠の期間（7月1〜15日）は博多の宿が早くに埋まるため、二、三か月前の予約をおすすめします"
+          ]
+        }
+      }
     },
     {
       "id": "kyushu-matsuri-03",
@@ -118,7 +142,31 @@
       "summary": "나가사키 항구에서 용선이 경주하는 이국적 페론 축제",
       "crowd": "결승전이 열리는 날 오후가 가장 혼잡해요. 오전 예선은 비교적 여유 있어요.",
       "whatToWear": "7월 나가사키는 무덥고 습해요. 가볍고 빨리 마르는 옷, 모자·선크림 필수.",
-      "budget": "관람 무료. 인근 식사·기념품 예산 별도."
+      "budget": "관람 무료. 인근 식사·기념품 예산 별도.",
+      "i18n": {
+        "en": {
+          "name": "Nagasaki Peiron Championship",
+          "venueName": "Nagasaki Port",
+          "venueAccess": "15 min walk from Nagasaki Station",
+          "tips": [
+            "Peiron comes from the Chinese dragon boat races brought to Nagasaki. It is close to dragon boating, but more ornately decorated",
+            "Nagasaki in July, just after the rains, is very hot and humid. Sun protection is essential",
+            "The port is a 10–15 minute walk from Nagasaki Station",
+            "Pairing it with Chinatown (Shinchi) nearby gives you the full sense of the city’s foreign air"
+          ]
+        },
+        "ja": {
+          "name": "長崎ペーロン選手権大会",
+          "venueName": "長崎港",
+          "venueAccess": "長崎駅 徒歩15分",
+          "tips": [
+            "ペーロンは長崎に伝わった中国の龍船競漕に由来します。ドラゴンボートに似ていますが、装飾はより華やかです",
+            "7月の長崎は梅雨明け直後でとても暑く湿気が強いため、日よけの備えが欠かせません",
+            "長崎駅から港までは歩いて10〜15分の距離です",
+            "期間中は近くの中華街（新地中華街）もあわせて訪れると、長崎らしい異国の趣を味わえます"
+          ]
+        }
+      }
     },
     {
       "id": "kyushu-hanabi-02",
@@ -166,7 +214,29 @@
       "summary": "후쿠오카 히가시구 해변에서 즐기는 여름밤 1만 발 불꽃",
       "crowd": "하카타 도심 행사에 비해 비교적 한산한 편이에요.",
       "whatToWear": "8월 후쿠오카 여름 복장. 해변이라 바람이 있어 선크림 필수.",
-      "budget": "무료 관람 가능. 일부 유료석 있음."
+      "budget": "무료 관람 가능. 일부 유료석 있음.",
+      "i18n": {
+        "en": {
+          "name": "Fukuoka Higashi-ku Fireworks",
+          "venueName": "Uminonakamichi Seaside Park",
+          "venueAccess": "Uminonakamichi Station (JR Kashii line)",
+          "tips": [
+            "Reachable from central Fukuoka on the JR Kagoshima line",
+            "August in Fukuoka is hot and humid — carry what you need to stay hydrated",
+            "The park is large, so there is less competition for space. Arriving an hour ahead still finds you a good spot"
+          ]
+        },
+        "ja": {
+          "name": "福岡市東区花火大会",
+          "venueName": "海の中道海浜公園",
+          "venueAccess": "海ノ中道駅（JR香椎線）",
+          "tips": [
+            "福岡の中心部からJR鹿児島本線で行けます",
+            "8月の福岡はとても暑く湿気が強いため、水分を補う備えが欠かせません",
+            "公園が広いので場所取りの競争はゆるやかです。一時間前に着いてもよい場所が見つかります"
+          ]
+        }
+      }
     },
     {
       "id": "kyushu-hanabi-03",
@@ -218,7 +288,29 @@
       "summary": "오이타 해변에서 터지는 규슈 남부 여름밤 1만 발 대형 불꽃",
       "crowd": "오이타 지역 규모의 행사라 대도시 불꽃 대비 비교적 여유 있어요.",
       "whatToWear": "8월 오이타 여름 복장. 해변이라 바람이 있어 선크림·모기 기피제 권장.",
-      "budget": "무료 관람 가능. 유료석 있음(수천 엔대)."
+      "budget": "무료 관람 가능. 유료석 있음(수천 엔대).",
+      "i18n": {
+        "en": {
+          "name": "Oita Taiheigen Fireworks",
+          "venueName": "Oita River bank, Oita city",
+          "venueAccess": "Oita Station (JR Nippo line)",
+          "tips": [
+            "Oita is about 30 minutes from Beppu Onsen — a Beppu-plus-fireworks overnight works well",
+            "August in southern Kyushu is very hot; water and sunscreen are both needed",
+            "Reachable from Oita Station by public transport or taxi"
+          ]
+        },
+        "ja": {
+          "name": "大分大平原花火大会",
+          "venueName": "大分市大分川河川敷",
+          "venueAccess": "大分駅（JR日豊本線）",
+          "tips": [
+            "大分は別府温泉から30分ほどの距離です。別府温泉と花火を組み合わせた一泊の行程をおすすめします",
+            "九州南部の8月はとても暑く、十分な水分と日焼け止めが必要です",
+            "大分駅から公共交通かタクシーで向かえます"
+          ]
+        }
+      }
     },
     {
       "id": "kyushu-matsuri-02",
@@ -268,7 +360,31 @@
       "crowd": "구마모토 도심에서 멀어 관광객 밀도가 낮아요. 이틀 중 8/16이 더 붐벼요.",
       "whatToWear": "8월 구마모토는 매우 더워요. 가볍고 시원한 복장 필수.",
       "budget": "관람 무료. 인근 온천 료칸 숙박 시 1박 2식 12,000엔~",
-      "officialUrl": "https://www.yamaga-tourism.com/"
+      "officialUrl": "https://www.yamaga-tourism.com/",
+      "i18n": {
+        "en": {
+          "name": "Yamaga Lantern Festival",
+          "venueName": "Around Yachiyoza theatre, Yamaga (Kumamoto)",
+          "venueAccess": "10 min walk from Yamaga Bus Terminal",
+          "tips": [
+            "The heart of it is the Hitotomoshi dance, performed with a paper lantern balanced on the head",
+            "Two days, 15–16 August. The night of the 16th is the climax",
+            "About an hour from Kumamoto Station by Sanko bus",
+            "Yamaga has many onsen ryokan — the festival and a hot spring make a good pairing"
+          ]
+        },
+        "ja": {
+          "name": "山鹿灯籠まつり",
+          "venueName": "山鹿市八千代座周辺（熊本県）",
+          "venueAccess": "山鹿バスターミナル 徒歩10分",
+          "tips": [
+            "和紙の灯籠を頭に載せて舞う「千人灯籠踊り」がこの祭りの核心です",
+            "8月15日から16日の二日間で、16日の夜が最高潮です",
+            "熊本駅から産交バスで一時間ほどの距離です",
+            "山鹿の市内には温泉旅館が多く、祭りと温泉をあわせた旅程をおすすめします"
+          ]
+        }
+      }
     },
     {
       "id": "kyushu-hanabi-01",
@@ -317,7 +433,39 @@
       "summary": "일본 최고 권위 불꽃 경기대회, 장인들의 기술이 경연하는 무대",
       "crowd": "10월이라 날씨가 쾌적해요. 전국적 인기 행사라 교통편과 숙박은 조기에 차요.",
       "whatToWear": "10월 규슈는 낮에는 온화하지만 밤은 서늘해요. 가벼운 재킷 권장.",
-      "budget": "무료 관람 가능. 유료 지정석 2,000~5,000엔."
+      "budget": "무료 관람 가능. 유료 지정석 2,000~5,000엔.",
+      "i18n": {
+        "en": {
+          "name": "Yatsushiro National Fireworks Competition",
+          "venueName": "Kuma River bank, Yatsushiro (Kumamoto)",
+          "venueAccess": "Yatsushiro Station (JR Kagoshima line)",
+          "tips": [
+            "This is a competition, not just a display. Watching with the judging criteria in mind — comparing each team’s craft — makes it more interesting",
+            "Being held in October, you get it in cool weather instead of the August heat",
+            "Over an hour from Kumamoto Station by JR or bus; check connections in advance",
+            "Paid reserved seats go on sale months ahead. Book early for a good one"
+          ]
+        },
+        "ja": {
+          "name": "やつしろ全国花火競技大会",
+          "venueName": "八代市球磨川河川敷（熊本県）",
+          "venueAccess": "八代駅（JR鹿児島本線）",
+          "tips": [
+            "これは見物ではなく花火の「競技」です。審査の観点をふまえて各組の技を見比べると、いっそう面白く見られます",
+            "10月の開催なので、8月の暑さを避けて涼しい天気のなかで楽しめます",
+            "熊本駅からJRかバスで一時間以上かかります。交通の便を前もって確かめてください",
+            "有料の指定席は数か月前から売り出されます。よい席を望むなら早めに押さえてください"
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Fukuoka Summer Matsuri & Fireworks"
+    },
+    "ja": {
+      "title": "福岡の夏祭り・花火"
+    }
+  }
 }

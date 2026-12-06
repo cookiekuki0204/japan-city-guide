@@ -28,3 +28,4 @@ public/*.html
 
 # 새 사이트에서 쓰지 않는 이미지 보관함
 _parked-images/
+.photo-staging/

@@ -14,7 +14,8 @@
       "month": 11,
       "venue": {
         "name": "텐진 시청 앞 광장 · 하카타역 앞 광장",
-        "access": "텐진역·하카타역 하차 즉시"
+        "access": "텐진역·하카타역 하차 즉시",
+        "nameJa": "天神市役所前広場・博多駅前広場"
       },
       "highlights": [
         "독일식 목조 산장 노점에서 글뤼바인과 소시지를 판다",
@@ -33,7 +34,27 @@
         "글뤼바인 잔은 보증금을 내고 받았다가 반납하거나 기념품으로 가져갈 수 있습니다."
       ],
       "bestSpots": [],
-      "food": []
+      "food": [],
+      "i18n": {
+        "en": {
+          "name": "Fukuoka Christmas Market",
+          "venueName": "Tenjin City Hall Plaza & Hakata Station Plaza",
+          "venueAccess": "Right outside Tenjin or Hakata Station",
+          "tips": [
+            "Both sites are directly outside a station, which makes them easy to slot into your first evening",
+            "The Glühwein mug is taken on a deposit — return it, or keep it as a souvenir"
+          ]
+        },
+        "ja": {
+          "name": "福岡クリスマスマーケット",
+          "venueName": "天神市役所前広場・博多駅前広場",
+          "venueAccess": "天神駅・博多駅 下車すぐ",
+          "tips": [
+            "どちらの会場も駅のすぐ前なので、着いた日の夕方の予定に入れやすいです",
+            "グリューワインのカップは保証金を預けて受け取り、返すか記念に持ち帰れます"
+          ]
+        }
+      }
     },
     {
       "id": "mojiko-illumination",
@@ -44,7 +65,8 @@
       "month": 11,
       "venue": {
         "name": "모지코 레트로 지구 (기타큐슈)",
-        "access": "모지코역 도보 5분"
+        "access": "모지코역 도보 5분",
+        "nameJa": "門司港レトロ地区"
       },
       "highlights": [
         "옛 항구 건축물 외벽을 조명으로 비춰 거리 전체가 무대가 된다",
@@ -61,7 +83,25 @@
         "후쿠오카 시내에서 전철로 1시간 30분 거리라 반나절 일정을 잡으세요."
       ],
       "bestSpots": [],
-      "food": []
+      "food": [],
+      "i18n": {
+        "en": {
+          "name": "Mojiko Retro Illumination",
+          "venueName": "Mojiko Retro district, Kitakyushu",
+          "venueAccess": "5 min walk from Mojiko Station",
+          "tips": [
+            "An hour and a half by train from central Fukuoka — set aside half a day"
+          ]
+        },
+        "ja": {
+          "name": "門司港レトロ イルミネーション",
+          "venueName": "門司港レトロ地区（北九州）",
+          "venueAccess": "門司港駅 徒歩5分",
+          "tips": [
+            "福岡の市内から電車で一時間半の距離なので、半日の行程を組んでください"
+          ]
+        }
+      }
     },
     {
       "id": "usokae",
@@ -72,7 +112,8 @@
       "month": 1,
       "venue": {
         "name": "다자이후 텐만구",
-        "access": "다자이후역 도보 5분"
+        "access": "다자이후역 도보 5분",
+        "nameJa": "太宰府天満宮"
       },
       "highlights": [
         "어둠 속에서 참배객끼리 나무로 깎은 우소(멋쟁이새) 인형을 맞바꾼다",
@@ -91,7 +132,35 @@
         "같은 날 저녁 오니스베까지 보려면 저녁 일정을 비워두세요."
       ],
       "bestSpots": [],
-      "food": []
+      "food": [],
+      "i18n": {
+        "en": {
+          "name": "Dazaifu Tenmangu Usokae",
+          "venueName": "Dazaifu Tenmangu",
+          "venueAccess": "5 min walk from Dazaifu Station",
+          "tips": [
+            "The bullfinch figures are handed out and sold at the shrine on the day",
+            "To stay for Onisube the same evening, keep the evening free"
+          ]
+        },
+        "ja": {
+          "name": "太宰府天満宮 鷽替え",
+          "venueName": "太宰府天満宮",
+          "venueAccess": "太宰府駅 徒歩5分",
+          "tips": [
+            "鷽の木像は当日、神社で配られ、また授与されます",
+            "同じ日の夕方の鬼すべまで見るなら、夜の予定を空けておいてください"
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Fukuoka Winter Festivals & Illuminations"
+    },
+    "ja": {
+      "title": "福岡の冬祭り・イルミネーション"
+    }
+  }
 }

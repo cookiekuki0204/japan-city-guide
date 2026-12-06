@@ -14,7 +14,8 @@
       "month": 10,
       "venue": {
         "name": "나바나노사토 (미에현 구와나시)",
-        "access": "나고야역에서 직행버스 약 1시간"
+        "access": "나고야역에서 직행버스 약 1시간",
+        "nameJa": "なばなの里（三重県桑名市）"
       },
       "scale": "일본 최대급",
       "highlights": [
@@ -36,7 +37,29 @@
       ],
       "crowd": "주말과 크리스마스 시즌은 귀가 버스에 긴 줄이 생깁니다. 평일 방문이 훨씬 편합니다.",
       "bestSpots": [],
-      "food": []
+      "food": [],
+      "i18n": {
+        "en": {
+          "name": "Nabana no Sato Illumination",
+          "venueName": "Nabana no Sato, Kuwana (Mie)",
+          "venueAccess": "About 1 hour by direct bus from Nagoya Station",
+          "tips": [
+            "A direct bus runs from Nagoya Station, so you can go without a rental car",
+            "Admission usually includes a voucher to spend inside the grounds",
+            "The lights come on after sunset. If you arrive in daylight, see the hot spring or the gardens first"
+          ]
+        },
+        "ja": {
+          "name": "なばなの里 イルミネーション",
+          "venueName": "なばなの里（三重県桑名市）",
+          "venueAccess": "名古屋駅から直行バスで約1時間",
+          "tips": [
+            "名古屋駅から直行のバスが出ているため、レンタカーなしでも行けます",
+            "入場料に園内で使える金券が含まれることが多いです",
+            "点灯は日没後です。昼に着いたなら温泉や庭園を先にまわってください"
+          ]
+        }
+      }
     },
     {
       "id": "atsuta-hatsumode",
@@ -47,7 +70,8 @@
       "month": 1,
       "venue": {
         "name": "아쓰타 신궁",
-        "access": "진구마에역 도보 3분"
+        "access": "진구마에역 도보 3분",
+        "nameJa": "熱田神宮"
       },
       "highlights": [
         "정월 기간 200만 명 이상이 찾는 주부 지역 최대 하쓰모데 명소",
@@ -65,7 +89,27 @@
         "참배 후 신궁 근처 히쓰마부시 노포에서 식사하는 코스가 일반적입니다."
       ],
       "bestSpots": [],
-      "food": []
+      "food": [],
+      "i18n": {
+        "en": {
+          "name": "Atsuta Shrine Hatsumode",
+          "venueName": "Atsuta Shrine",
+          "venueAccess": "3 min walk from Jingu-mae Station",
+          "tips": [
+            "On 5 January, Hatsu-Ebisu is held to pray for good trade, and it fills up again",
+            "The usual course is to eat at one of the old hitsumabushi houses near the shrine afterwards"
+          ]
+        },
+        "ja": {
+          "name": "熱田神宮 初詣",
+          "venueName": "熱田神宮",
+          "venueAccess": "神宮前駅 徒歩3分",
+          "tips": [
+            "1月5日には商売の繁盛を祈る初えびすが行われ、もう一度賑わいます",
+            "参拝のあと、神宮の近くのひつまぶしの老舗で食事をする順路が一般的です"
+          ]
+        }
+      }
     },
     {
       "id": "nagoya-illumination",
@@ -76,7 +120,8 @@
       "month": 11,
       "venue": {
         "name": "오아시스21 · 나고야 TV타워 · 히사야오도리 공원",
-        "access": "사카에역 하차 즉시"
+        "access": "사카에역 하차 즉시",
+        "nameJa": "オアシス21・名古屋テレビ塔・久屋大通公園"
       },
       "highlights": [
         "오아시스21의 유리 지붕과 TV타워 조명이 한 화면에 담긴다",
@@ -93,7 +138,33 @@
         "모두 사카에역 주변이라 한 시간이면 충분히 돌아볼 수 있습니다."
       ],
       "bestSpots": [],
-      "food": []
+      "food": [],
+      "i18n": {
+        "en": {
+          "name": "Central Nagoya Illuminations",
+          "venueName": "Oasis 21, Nagoya TV Tower & Hisaya-odori Park",
+          "venueAccess": "Right outside Sakae Station",
+          "tips": [
+            "All of them are around Sakae Station, so an hour is enough to see the lot"
+          ]
+        },
+        "ja": {
+          "name": "名古屋都心のイルミネーション",
+          "venueName": "オアシス21・名古屋テレビ塔・久屋大通公園",
+          "venueAccess": "栄駅 下車すぐ",
+          "tips": [
+            "いずれも栄駅の周りなので、一時間ほどで十分にまわれます"
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Nagoya Winter Festivals & Illuminations"
+    },
+    "ja": {
+      "title": "名古屋の冬祭り・イルミネーション"
+    }
+  }
 }

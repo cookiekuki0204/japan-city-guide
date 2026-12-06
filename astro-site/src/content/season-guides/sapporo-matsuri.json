@@ -60,7 +60,31 @@
       "crowd": "매일 진행이라 특정 날 몰림 현상이 없어요. 성수기(7~8월) 주말에 료칸과 호반이 붐비는 정도예요.",
       "whatToWear": "홋카이도 저녁은 여름에도 쌀쌀해요. 재킷이나 카디건을 챙기세요.",
       "budget": "무료 관람 가능(호반 도로). 유람선 불꽃 패키지 수천 엔. 료칸 1박 2식 15,000~30,000엔.",
-      "officialUrl": "https://www.toyako-dc.jp/"
+      "officialUrl": "https://www.toyako-dc.jp/",
+      "i18n": {
+        "en": {
+          "name": "Lake Toya Long-Run Fireworks",
+          "venueName": "Lake Toya (southwest Hokkaido)",
+          "venueAccess": "Bus from Toya Station",
+          "tips": [
+            "450 shells go up every night from 28 April to 31 October, 8:45 to 9:00pm. The scale is quiet and unhurried rather than spectacular",
+            "Staying at a Toyako Onsen ryokan you can often watch from the room window or the open-air bath — check when booking",
+            "About two and a half hours by bus from Sapporo. An overnight with the hot spring beats a day trip",
+            "Combined with Showa-Shinzan and Mt Usu nearby it makes a well-rounded two-day trip"
+          ]
+        },
+        "ja": {
+          "name": "洞爺湖ロングラン花火大会",
+          "venueName": "洞爺湖（北海道南西部）",
+          "venueAccess": "洞爺駅からバス",
+          "tips": [
+            "4月28日から10月31日まで毎晩、午後8時45分から9時に450発が上がります。華やかさよりも、落ち着いた規模の美しさです",
+            "洞爺湖温泉の旅館に泊まると、客室の窓や露天風呂から花火を見られることが多いので、予約の際に確かめてください",
+            "札幌からバスで二時間半ほどの距離です。日帰りよりも温泉に一泊する旅をおすすめします",
+            "昭和新山や有珠山など周辺の見どころとあわせると、一泊二日の充実した旅程になります"
+          ]
+        }
+      }
     },
     {
       "id": "hokkaido-matsuri-01",
@@ -123,7 +147,31 @@
       "crowd": "6/12~13일(토·일) 주말이 가장 붐벼요. 평일 회장은 비교적 여유 있게 즐길 수 있어요.",
       "whatToWear": "6월 삿포로는 낮 최고 20도 안팎. 얇은 긴팔 또는 카디건을 챙기세요. 저녁엔 쌀쌀해질 수 있어요.",
       "budget": "무료 입장(일부 유료 관람석 있음). 유료석 1,000~3,000엔대.",
-      "officialUrl": "https://www.yosakoi-soran.jp/"
+      "officialUrl": "https://www.yosakoi-soran.jp/",
+      "i18n": {
+        "en": {
+          "name": "YOSAKOI Soran Festival",
+          "venueName": "Odori Park and 22 venues across Sapporo",
+          "venueAccess": "Odori Station (subway)",
+          "tips": [
+            "YOSAKOI Soran is run as a competition between teams. Judged rounds and parade performances are mixed together, so check the schedule and pick the teams you want to see",
+            "June is Hokkaido’s best weather — clear and cool. Even the daytime is comfortable for watching",
+            "Downloading each team’s times and the venue schedules from the official site in advance makes it much easier",
+            "Staying near Susukino lets you walk between several venues"
+          ]
+        },
+        "ja": {
+          "name": "YOSAKOIソーラン祭り",
+          "venueName": "札幌大通公園ほか市内22会場",
+          "venueAccess": "大通駅（地下鉄各線）",
+          "tips": [
+            "YOSAKOIソーランは団体ごとの競演という形をとります。審査のある競演と パレードの演舞が入り混じるため、日程表を前もって確かめ、見たい団体を決めておいてください",
+            "札幌の6月は北海道でもっともよい天気です（晴れて涼しい）。昼でも暑くならず、見物に向いています",
+            "公式の場で各団体の演舞時間と会場ごとの日程をあらかじめ入手しておくと楽です",
+            "すすきの近くに宿を取れば、いくつもの会場を歩いてまわれます"
+          ]
+        }
+      }
     },
     {
       "id": "hokkaido-hanabi-01",
@@ -176,7 +224,31 @@
       "summary": "오타루 항구에서 우시오 마츠리와 함께 즐기는 여름밤 불꽃",
       "crowd": "오타루 규모 행사라 삿포로 불꽃대비 한산해요. 항구 주변은 당일 저녁 혼잡하지만 관리 가능한 수준이에요.",
       "whatToWear": "7월 홋카이도 저녁은 쌀쌀할 수 있어요(최저 15~18도). 가벼운 재킷 필수.",
-      "budget": "무료 관람 가능. 스시 식사 1인 3,000~8,000엔."
+      "budget": "무료 관람 가능. 스시 식사 1인 3,000~8,000엔.",
+      "i18n": {
+        "en": {
+          "name": "Otaru Ushio Festival Fireworks",
+          "venueName": "Otaru Port",
+          "venueAccess": "10 min walk from Otaru Station",
+          "tips": [
+            "30 to 40 minutes from Sapporo by JR, so a day trip is more than enough",
+            "Dinner at a seafood restaurant near the Otaru canal, then the fireworks, makes a good evening",
+            "Late July in Hokkaido is cool — bring a light jacket for the evening",
+            "JR trains from Sapporo to Otaru are very crowded on the day; check your return train in advance"
+          ]
+        },
+        "ja": {
+          "name": "小樽潮まつり 花火",
+          "venueName": "小樽港",
+          "venueAccess": "小樽駅 徒歩10分",
+          "tips": [
+            "札幌からJRで30〜40分なので、日帰りでも十分に楽しめます",
+            "小樽運河の近くの海鮮料理店で夕食をとってから花火を見る順路をおすすめします",
+            "7月下旬の北海道は涼しいため、夕方には軽い上着をお持ちください",
+            "花火の当日、札幌発の小樽行きJRはたいへん混み合います。帰りの列車の時刻を前もって確かめてください"
+          ]
+        }
+      }
     },
     {
       "id": "hokkaido-matsuri-02",
@@ -230,7 +302,31 @@
       "crowd": "주말 저녁이 가장 혼잡하지만, 공원 특성상 입장 제한 없이 자유롭게 돌아다닐 수 있어요.",
       "whatToWear": "7~8월 삿포로 낮은 최고 27도 전후. 저녁엔 가벼운 겉옷이 필요할 수 있어요. 야외 장기 착석이므로 편한 옷 권장.",
       "budget": "입장 무료. 생맥주 700~900엔, 안주 1,000~2,000엔 정도.",
-      "officialUrl": "https://www.sapporo-natsu.com/"
+      "officialUrl": "https://www.sapporo-natsu.com/",
+      "i18n": {
+        "en": {
+          "name": "Sapporo Summer Festival (Beer Garden)",
+          "venueName": "Odori Park, 4-chome to 10-chome",
+          "venueAccess": "Odori Station (subway)",
+          "tips": [
+            "The food leans hard on Hokkaido produce — jingisukan, grilled seafood and Hokkaido cheese all go well with the beer",
+            "It opens at noon, but 6 to 8pm, when people arrive from work, is when it comes alive",
+            "Seats often run short, so secure a place first and order after",
+            "Besides the beer garden, events run across the whole of Odori Park during the festival"
+          ]
+        },
+        "ja": {
+          "name": "さっぽろ夏まつり（大通ビアガーデン）",
+          "venueName": "大通公園4丁目〜10丁目",
+          "venueAccess": "大通駅（地下鉄各線）",
+          "tips": [
+            "北海道の食材を使った肴が豊かです。ジンギスカン、海鮮の焼き物、北海道のチーズなど、ビールに合う品をおすすめします",
+            "昼の12時から開いていますが、仕事を終えた人が集まる午後6時から8時がもっとも活気づきます",
+            "席が足りないことが多いので、先に場所を確保してから注文するのをおすすめします",
+            "会期中はビアガーデンのほかにも、大通公園の全域でさまざまな催しが開かれます"
+          ]
+        }
+      }
     },
     {
       "id": "hokkaido-hanabi-03",
@@ -282,7 +378,29 @@
       "summary": "홋카이도 대평원 오비히로 하늘을 수놓는 1만 발 불꽃",
       "crowd": "삿포로 대비 인파가 적어 여유롭게 즐길 수 있는 지방 불꽃 행사예요.",
       "whatToWear": "8월 오비히로 낮은 쾌적하지만 밤은 서늘해요. 가벼운 재킷 필수.",
-      "budget": "무료 관람 가능. 유료석 있음(수천 엔대)."
+      "budget": "무료 관람 가능. 유료석 있음(수천 엔대).",
+      "i18n": {
+        "en": {
+          "name": "Obihiro Taiheigen Fireworks",
+          "venueName": "Obihiro River bank, Obihiro",
+          "venueAccess": "Obihiro Station (JR Nemuro line)",
+          "tips": [
+            "Obihiro is about two hours from Sapporo by limited express — it fits well into a Tokachi itinerary",
+            "This is the heart of Hokkaido farming: the dairy, potatoes and pork of Tokachi are worth seeking out at the local markets and restaurants",
+            "Even in August it turns cool in the evening when you are outside for hours. Bring a jacket"
+          ]
+        },
+        "ja": {
+          "name": "かちまい花火大会（帯広）",
+          "venueName": "帯広川河川敷（帯広市）",
+          "venueAccess": "帯広駅（JR根室本線）",
+          "tips": [
+            "帯広は札幌からJRの特急で二時間ほどの距離です。十勝をまわる旅程に入れるとよいでしょう",
+            "北海道の農業の中心地らしく、近くの直売所や料理店で十勝産の乳製品、じゃがいも、豚肉をぜひ味わってください",
+            "8月の北海道でも、屋外で長く見物すると夕方は冷えます。上着をお持ちください"
+          ]
+        }
+      }
     },
     {
       "id": "hokkaido-matsuri-03",
@@ -331,7 +449,39 @@
       "summary": "나카지마공원에서 즐기는 홋카이도식 오봉 전통 춤 축제",
       "crowd": "기온 마츠리·스미다 불꽃 등에 비해 규모가 작아 여유롭게 즐길 수 있어요. 저녁 7시 이후 활기가 올라요.",
       "whatToWear": "8월 삿포로는 쾌적해요(최고 28도 전후). 춤을 출 수 있도록 움직임이 편한 복장 권장.",
-      "budget": "입장 무료. 포장마차 음식 500~1,000엔."
+      "budget": "입장 무료. 포장마차 음식 500~1,000엔.",
+      "i18n": {
+        "en": {
+          "name": "Hokkai Bon Odori",
+          "venueName": "Nakajima Park, Sapporo, and other sites",
+          "venueAccess": "Nakajima-koen Station (subway Namboku line)",
+          "tips": [
+            "Hokkaido’s bon odori is a participatory event. Follow the person beside you — first-timers can join in without worry",
+            "The point of it is dancing to the live playing of the ondo, who leads the music",
+            "Held over the Obon period, 13 to 16 August. Three minutes on foot from Nakajima-koen Station",
+            "With the food stalls around it, this is Sapporo’s local summer at its most ordinary and best"
+          ]
+        },
+        "ja": {
+          "name": "北海盆踊り",
+          "venueName": "札幌中島公園ほか各地",
+          "venueAccess": "中島公園駅（地下鉄南北線）",
+          "tips": [
+            "北海道の盆踊りは参加する催しです。隣の人の動きをまねればよいので、初めてでも気負わず一緒に踊ってみてください",
+            "音頭の軽やかな生演奏に合わせて踊るのがこの行事の要です",
+            "8月13日から16日のお盆の時期に開かれます。中島公園駅から歩いて3分です",
+            "周りの屋台とあわせて、札幌の土地に根ざした夏の空気を味わってください"
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Sapporo Summer Matsuri & Fireworks"
+    },
+    "ja": {
+      "title": "札幌の夏祭り・花火"
+    }
+  }
 }

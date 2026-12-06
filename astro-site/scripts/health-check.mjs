@@ -140,6 +140,41 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   }
 }
 
+/* ── 3c. 번역문에 섞인 다른 문자 ──────────────────────────
+   일본어 번역에 한글이나 키릴 문자가 남아 있으면 번역이 덜 된 것이거나
+   오타다. 눈으로는 잘 지나치게 되니 기계가 본다.
+   (영문 약어·숫자는 일본어 안에서도 정상이므로 라틴 문자는 보지 않는다) */
+{
+  const CYRILLIC = /[\u0400-\u04FF]/;
+  const HANGUL = /[\uAC00-\uD7AF\u1100-\u11FF]/;
+  const dirty = [];
+
+  const scan = (value, where) => {
+    if (typeof value === 'string') {
+      if (HANGUL.test(value)) dirty.push(`${where} — 한글 남음: ${value.slice(0, 40)}`);
+      else if (CYRILLIC.test(value)) dirty.push(`${where} — 키릴 문자: ${value.slice(0, 40)}`);
+    } else if (Array.isArray(value)) {
+      value.forEach((v, i) => scan(v, `${where}[${i}]`));
+    } else if (value && typeof value === 'object') {
+      for (const [k, v] of Object.entries(value)) scan(v, `${where}.${k}`);
+    }
+  };
+
+  for (const f of walk(path.join(CONTENT, 'season-guides')).sort()) {
+    const d = read(f);
+    const base = path.basename(f, '.json');
+    const visit = (node, id) => {
+      if (node.i18n?.ja) scan(node.i18n.ja, `\`${base}\`${id}`);
+      for (const s of node.spots ?? []) visit(s, `/${s.id}`);
+      for (const e of node.events ?? []) visit(e, `/${e.id}`);
+    };
+    visit(d, '');
+  }
+  if (dirty.length) {
+    add('warn', '번역', `일본어 번역에 다른 문자 ${dirty.length}건`, dirty.slice(0, 10));
+  }
+}
+
 /* ── 4. 외부 핫링크 ──────────────────────────────────────── */
 {
   const hot = [];
