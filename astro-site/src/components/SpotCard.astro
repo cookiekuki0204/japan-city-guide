@@ -2,6 +2,9 @@
 import { Image } from 'astro:assets';
 import { resolveImage, isRemote } from '../lib/images';
 import type { CollectionEntry } from 'astro:content';
+import { tr } from '../lib/content-i18n';
+import { DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
 
 type Spot = CollectionEntry<'seasonGuides'>['data']['spots'][number];
 
@@ -12,9 +15,20 @@ interface Props {
   accent: string;
   /** 절정 시기 3단계 이름 — 시즌마다 다르다 */
   peakLabels: [string, string, string];
+  locale?: Locale;
 }
 
-const { spot, cityName, accent, peakLabels } = Astro.props;
+const { spot, cityName, accent, peakLabels, locale = DEFAULT_LOCALE } = Astro.props;
+
+/* 번역이 있으면 그걸, 없으면 한국어 원문을 쓴다 */
+const name = tr(spot, locale, 'name');
+const area = tr(spot, locale, 'area');
+const tagline = tr(spot, locale, 'tagline');
+const vibe = tr(spot, locale, 'vibe');
+const crowd = tr(spot, locale, 'crowd');
+const description = tr(spot, locale, 'description');
+const tips = tr(spot, locale, 'tips');
+const station = tr(spot, locale, 'station');
 
 function eateryHref(e: { link?: string; mapQuery?: string; name: string }) {
   if (e.link) return e.link;
@@ -27,15 +41,22 @@ const heroRemote = isRemote(spot.image) ? spot.image : null;
 
 // 주변 볼거리 썸네일도 미리 해석해 둔다 (템플릿 안에서는 await 를 쓸 수 없다)
 const attractions = await Promise.all(
-  spot.attractions.map(async (a) => ({ ...a, thumb: await resolveImage(a.image) }))
+  spot.attractions.map(async (a) => ({
+    ...a,
+    name: tr(a, locale, 'name'),
+    description: tr(a, locale, 'description'),
+    thumb: await resolveImage(a.image),
+  }))
 );
+const cafes = spot.cafes.map((e) => ({ ...e, description: tr(e, locale, 'description') }));
+const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, locale, 'description') }));
 ---
 
 <article class="overflow-hidden rounded-3xl border border-ink-200 bg-white dark:border-white/10 dark:bg-white/5">
   {hero && (
     <Image
       src={hero}
-      alt={spot.name}
+      alt={name}
       widths={[400, 800, 1200]}
       sizes="(min-width: 896px) 832px, 100vw"
       quality={68}
@@ -47,7 +68,7 @@ const attractions = await Promise.all(
   {!hero && heroRemote && (
     <img
       src={heroRemote}
-      alt={spot.name}
+      alt={name}
       loading="lazy"
       decoding="async"
       class="aspect-[16/9] w-full object-cover"
@@ -57,22 +78,22 @@ const attractions = await Promise.all(
   <div class="p-6 sm:p-7">
     <div class="flex flex-wrap items-center gap-2">
       <span class="rounded-full px-3 py-1 text-[11px] font-black" style={`background:${accent}1a;color:${accent}`}>
-        {spot.area}
+        {area}
       </span>
-      {spot.vibe && (
+      {vibe && (
         <span class="rounded-full bg-ink-100 px-3 py-1 text-[11px] font-black text-ink-500 dark:bg-white/10 dark:text-ink-400">
-          {spot.vibe}
+          {vibe}
         </span>
       )}
-      {spot.crowd && (
+      {crowd && (
         <span class="rounded-full bg-ink-100 px-3 py-1 text-[11px] font-black text-ink-500 dark:bg-white/10 dark:text-ink-400">
-          혼잡도 {spot.crowd}
+          혼잡도 {crowd}
         </span>
       )}
     </div>
 
-    <h3 class="font-display mt-3 text-2xl ">{spot.name}</h3>
-    {spot.tagline && <p class="mt-1 text-sm text-ink-400">{spot.tagline}</p>}
+    <h3 class="font-display mt-3 text-2xl ">{name}</h3>
+    {tagline && <p class="mt-1 text-sm text-ink-400">{tagline}</p>}
 
     {spot.bloom && (
       <div class="mt-5 grid grid-cols-3 gap-2">
@@ -89,17 +110,17 @@ const attractions = await Promise.all(
       </div>
     )}
 
-    {spot.description && (
-      <p class="mt-5 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{spot.description}</p>
+    {description && (
+      <p class="mt-5 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{description}</p>
     )}
 
-    {spot.station && (
-      <p class="mt-4 text-xs font-bold text-ink-400">🚉 {spot.station}</p>
+    {station && (
+      <p class="mt-4 text-xs font-bold text-ink-400">🚉 {station}</p>
     )}
 
-    {spot.tips.length > 0 && (
+    {tips.length > 0 && (
       <ul class="mt-5 space-y-1.5">
-        {spot.tips.map((tip) => (
+        {tips.map((tip) => (
           <li class="flex gap-2 text-sm text-ink-600 dark:text-ink-300">
             <span style={`color:${accent}`}>·</span>
             <span>{tip}</span>
@@ -144,8 +165,8 @@ const attractions = await Promise.all(
     {(spot.cafes.length > 0 || spot.restaurants.length > 0) && (
       <div class="mt-6 grid gap-5 sm:grid-cols-2">
         {[
-          { title: '카페', items: spot.cafes },
-          { title: '맛집', items: spot.restaurants },
+          { title: '카페', items: cafes },
+          { title: '맛집', items: restaurants },
         ].filter((g) => g.items.length > 0).map((group) => (
           <div>
             <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{group.title}</p>

@@ -7,6 +7,7 @@ import type { CollectionEntry } from 'astro:content';
 import { SEASON_META, PEAK_LABELS } from '../lib/season';
 import { guideYear } from '../lib/holidays';
 import { DEFAULT_LOCALE, cityName, localePath, seasonText, useTranslations } from '../lib/i18n';
+import { tr } from '../lib/content-i18n';
 import type { Locale } from '../lib/i18n';
 
 interface Props {
@@ -19,7 +20,8 @@ const { city, guide, locale = DEFAULT_LOCALE } = Astro.props;
 const t = useTranslations(locale);
 const cityLabel = cityName(city.id, locale, city.data.name);
 const seasonLabel = seasonText(guide.data.type, locale).label;
-const { title, type, timeline, timelineNote, spots, events, updated } = guide.data;
+const { type, timeline, timelineNote, spots, events, updated } = guide.data;
+const title = tr(guide.data, locale, 'title');
 
 const meta = SEASON_META[type];
 const peakLabels = PEAK_LABELS[type] ?? ['시작', '절정', '마무리'];
@@ -109,7 +111,7 @@ const jsonLd = {
         </h2>
         <div class="grid gap-5">
           {group.items.map((event) => (
-            <EventCard event={event} accent={meta.accent} />
+            <EventCard event={event} accent={meta.accent} locale={locale} />
           ))}
         </div>
       </section>
@@ -122,7 +124,7 @@ const jsonLd = {
         </h2>
         <div class="grid gap-5">
           {group.items.map((spot) => (
-            <SpotCard spot={spot} cityName={city.data.name} accent={meta.accent} peakLabels={peakLabels} />
+            <SpotCard spot={spot} cityName={city.data.name} accent={meta.accent} peakLabels={peakLabels} locale={locale} />
           ))}
         </div>
       </section>

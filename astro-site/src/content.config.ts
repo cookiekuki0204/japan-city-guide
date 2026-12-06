@@ -17,12 +17,14 @@ const cities = defineCollection({
 
 /** 스팟 근처의 볼거리 / 먹을거리 — 이름과 한 줄 설명은 공통, 평점·링크는 식당류만 갖는다 */
 const placeSchema = z.object({
+  i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   name: z.string(),
   description: z.string(),
   image: z.string().optional(),
 });
 
 const eaterySchema = z.object({
+  i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   name: z.string(),
   description: z.string(),
   score: z.string().optional(),
@@ -33,6 +35,8 @@ const eaterySchema = z.object({
 });
 
 const spotSchema = z.object({
+  /** 언어별 번역. 없는 필드는 한국어 원문으로 떨어진다 */
+  i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   id: z.string(),
   /** best = 대표 명소, famous = 유명 명소, suburb = 근교 */
   tier: z.enum(['best', 'famous', 'suburb']),
@@ -63,6 +67,8 @@ const spotSchema = z.object({
  * 스팟과 필드가 다르다. 억지로 합치지 않고 따로 둔다.
  */
 const eventSchema = z.object({
+  /** 언어별 번역. 없는 필드는 한국어 원문으로 떨어진다 */
+  i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   id: z.string(),
   category: z.enum(['matsuri', 'hanabi', 'snow', 'illumination', 'tradition']),
   name: z.string(),
@@ -120,6 +126,9 @@ const seasonGuides = defineCollection({
     cityId: z.string(),
     type: z.enum(['sakura', 'matsuri', 'koyo', 'winter']),
     title: z.string(),
+    /** 언어별 번역. 없는 필드는 한국어 원문으로 떨어진다 */
+    i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
+
     updated: z.string(),
     timeline: z
       .array(

@@ -118,7 +118,35 @@
           "score": "3.6",
           "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13019185/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Ueno Park",
+          "area": "Ueno",
+          "tagline": "Tokyo’s oldest and most storied hanami ground",
+          "description": "Tokyo’s largest cherry blossom park, in use since the Edo period. Museums and a zoo sit inside the grounds, so culture and nature come in one visit.",
+          "tips": [
+            "Arrive before 8am to beat the crowds",
+            "The Starbucks plaza mid-park is the best place to rest"
+          ],
+          "station": "Ueno Station",
+          "vibe": "Traditional",
+          "crowd": "Very busy"
+        },
+        "ja": {
+          "name": "上野公園",
+          "area": "上野",
+          "tagline": "江戸から続く東京随一の花見の名所",
+          "description": "江戸時代から続く東京最大の桜の公園。博物館や動物園が集まり、文化と自然をいちどに楽しめます。",
+          "tips": [
+            "午前8時前の訪問がおすすめ",
+            "公園中央のスターバックス広場が休憩の特等席"
+          ],
+          "station": "上野駅",
+          "vibe": "伝統的",
+          "crowd": "非常に混雑"
+        }
+      }
     },
     {
       "id": "hanzomon",
@@ -220,7 +248,35 @@
           "score": "4.1",
           "link": "https://tabelog.com/kr/tokyo/A1301/A130103/13005003/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Chidorigafuchi",
+          "area": "Hanzomon",
+          "tagline": "Blossoms leaning over the palace moat",
+          "description": "An elegant blossom walk along the Imperial Palace moat. Rowboats passing under branches that hang to the water are a symbol of spring in Tokyo.",
+          "tips": [
+            "For the boats, arrive before 9am",
+            "The evening illumination is unusually refined"
+          ],
+          "station": "Kudanshita Station",
+          "vibe": "Elegant",
+          "crowd": "Busy"
+        },
+        "ja": {
+          "name": "千鳥ヶ淵",
+          "area": "半蔵門",
+          "tagline": "お濠の上に枝垂れる桜",
+          "description": "皇居のお濠沿いに続く優美な桜並木。水面に垂れた枝の下をボートが行き交う光景は、東京の春の象徴です。",
+          "tips": [
+            "ボートは午前9時前の到着を強くおすすめします",
+            "夜のライトアップはとりわけ品があります"
+          ],
+          "station": "九段下駅",
+          "vibe": "優雅",
+          "crowd": "混雑"
+        }
+      }
     },
     {
       "id": "roppongi",
@@ -322,7 +378,35 @@
           "score": "3.7",
           "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13210588/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Midtown Garden",
+          "area": "Roppongi",
+          "tagline": "City blossoms under a white illumination",
+          "description": "The most polished of Tokyo’s blossom spots, where contemporary architecture meets the trees. After dark the white illumination fizzes like champagne.",
+          "tips": [
+            "Book a garden terrace seat for the best view",
+            "Pair it with the Mori Tower observation deck"
+          ],
+          "station": "Roppongi Station",
+          "vibe": "Modern",
+          "crowd": "Moderate"
+        },
+        "ja": {
+          "name": "ミッドタウン・ガーデン",
+          "area": "六本木",
+          "tagline": "都心を彩る白いライトアップ",
+          "description": "現代建築と桜が溶け合う、もっとも洗練された名所。夜はシャンパンの泡のように輝く白いライトアップが広がります。",
+          "tips": [
+            "ガーデンテラスの席を予約すると特等席が確保できます",
+            "森タワー展望台の眺めと合わせてどうぞ"
+          ],
+          "station": "六本木駅",
+          "vibe": "モダン",
+          "crowd": "ふつう"
+        }
+      }
     },
     {
       "id": "shinjuku",
@@ -424,7 +508,35 @@
           "score": "4.0",
           "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13125862/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Shinjuku Gyoen",
+          "area": "Shinjuku",
+          "tagline": "A vast lawn made for picnics",
+          "description": "An imperial garden turned national park. French, English and Japanese gardens sit side by side in one enormous refuge inside the city.",
+          "tips": [
+            "Alcohol is not allowed, which keeps it calm",
+            "The Starbucks inside the garden is one of Tokyo’s best seats"
+          ],
+          "station": "Shinjuku-gyoenmae Station",
+          "vibe": "Serene",
+          "crowd": "Busy"
+        },
+        "ja": {
+          "name": "新宿御苑",
+          "area": "新宿",
+          "tagline": "ピクニックのための広大な芝生",
+          "description": "皇室庭園から国民公園になった場所。フランス式・イギリス式・日本庭園が調和する、都心の大きな安らぎの場です。",
+          "tips": [
+            "酒類の持ち込みが禁止のため、とても落ち着いています",
+            "園内のスターバックスは東京屈指の特等席"
+          ],
+          "station": "新宿御苑前駅",
+          "vibe": "静謐",
+          "crowd": "混雑"
+        }
+      }
     },
     {
       "id": "sumida",
@@ -526,7 +638,35 @@
           "score": "4.0",
           "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13024859/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Sumida Park",
+          "area": "Asakusa",
+          "tagline": "Blossoms framed by Skytree",
+          "description": "A blossom walk along both banks of the Sumida River — the easiest place in Tokyo to photograph cherry trees with Tokyo Skytree behind them.",
+          "tips": [
+            "The river bus gives a different view of the trees",
+            "Combine it with Senso-ji in Asakusa"
+          ],
+          "station": "Asakusa Station",
+          "vibe": "Lively",
+          "crowd": "Very busy"
+        },
+        "ja": {
+          "name": "隅田公園",
+          "area": "浅草",
+          "tagline": "スカイツリーを背にした桜",
+          "description": "隅田川の両岸に続く桜並木。東京スカイツリーを背景に桜を撮るなら、ここがいちばん収まりがよい場所です。",
+          "tips": [
+            "水上バスから眺める桜もおすすめ",
+            "浅草寺の観光と合わせてどうぞ"
+          ],
+          "station": "浅草駅",
+          "vibe": "賑やか",
+          "crowd": "非常に混雑"
+        }
+      }
     },
     {
       "id": "inokashira",
@@ -628,7 +768,35 @@
           "score": "3.7",
           "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13260154/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Inokashira Park",
+          "area": "Kichijoji",
+          "tagline": "Swan boats under a pond of petals",
+          "description": "Branches lean over the pond and double in the water. This is the heart of the neighborhood Tokyoites most often say they would like to live in.",
+          "tips": [
+            "The tunnel of blossoms is best seen from a boat",
+            "Pair it with the restaurants around Kichijoji"
+          ],
+          "station": "Kichijoji Station",
+          "vibe": "Charming",
+          "crowd": "Busy"
+        },
+        "ja": {
+          "name": "井の頭公園",
+          "area": "吉祥寺",
+          "tagline": "池に映る桜とスワンボート",
+          "description": "池にせり出した枝が水面に映り込みます。東京で「住みたい街」に挙げられ続ける吉祥寺の中心です。",
+          "tips": [
+            "桜のトンネルはボートから見るのがいちばん",
+            "吉祥寺の食べ歩きと合わせてどうぞ"
+          ],
+          "station": "吉祥寺駅",
+          "vibe": "情緒的",
+          "crowd": "混雑"
+        }
+      }
     },
     {
       "id": "rikugien",
@@ -730,7 +898,35 @@
           "score": "3.5",
           "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13189172/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Rikugien Garden",
+          "area": "Komagome",
+          "tagline": "A weeping cherry that falls like water",
+          "description": "One of the two great gardens of the Edo period. The 15-metre weeping cherry, lit at night, pours down like a waterfall.",
+          "tips": [
+            "Book the evening ticket for the weeping cherry in advance",
+            "Take a break at the matcha teahouse"
+          ],
+          "station": "Komagome Station",
+          "vibe": "Contemplative",
+          "crowd": "Moderate"
+        },
+        "ja": {
+          "name": "六義園",
+          "area": "駒込",
+          "tagline": "滝のように枝垂れる一本桜",
+          "description": "江戸二大庭園のひとつ。高さ15mのしだれ桜が滝のように流れ落ちる夜景が圧巻です。",
+          "tips": [
+            "しだれ桜の夜間公開は事前予約がおすすめ",
+            "抹茶の茶屋でひと息つくのもよいです"
+          ],
+          "station": "駒込駅",
+          "vibe": "趣深い",
+          "crowd": "ふつう"
+        }
+      }
     },
     {
       "id": "kawaguchi",
@@ -832,7 +1028,35 @@
           "score": "3.7",
           "link": "https://tabelog.com/kanagawa/A1410/A141001/14068497/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Oishi Park",
+          "area": "Lake Kawaguchi",
+          "tagline": "Mount Fuji behind the blossoms",
+          "description": "Cherry trees line the shore of Lake Kawaguchi with Mount Fuji standing behind them — the best place to hold Japan’s two defining views in a single frame.",
+          "tips": [
+            "Go early on a clear morning; Fuji hides later in the day",
+            "The Fuji Kaiyu limited express from Shinjuku is the easiest way in"
+          ],
+          "station": "Kawaguchiko Station",
+          "vibe": "Breathtaking",
+          "crowd": "Very busy"
+        },
+        "ja": {
+          "name": "大石公園",
+          "area": "河口湖",
+          "tagline": "富士山を背にした湖畔の桜",
+          "description": "河口湖の湖畔に桜が並び、その奥に富士山がそびえます。日本を象徴するふたつの風景を一枚に収められる場所です。",
+          "tips": [
+            "晴れた日の早朝がおすすめ。昼を過ぎると富士山は隠れがちです",
+            "新宿からは特急〈富士回遊〉が便利です"
+          ],
+          "station": "河口湖駅",
+          "vibe": "圧巻",
+          "crowd": "非常に混雑"
+        }
+      }
     },
     {
       "id": "kamakura",
@@ -933,7 +1157,35 @@
           "score": "3.8",
           "link": "https://tabelog.com/kanagawa/A1404/A140402/14058636/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Tsurugaoka Hachimangu",
+          "area": "Kamakura",
+          "tagline": "A blossom approach through an old capital",
+          "description": "The historic shrine at the centre of the Kamakura shogunate. The Dankazura path running from the station to the shrine becomes a tunnel of several hundred trees.",
+          "tips": [
+            "Dankazura is one-way, so walk it from the station end",
+            "Ride the Enoden to see the sea and the blossoms together"
+          ],
+          "station": "Kamakura Station",
+          "vibe": "Classical",
+          "crowd": "Busy"
+        },
+        "ja": {
+          "name": "鶴岡八幡宮",
+          "area": "鎌倉",
+          "tagline": "古都の香りが残る桜の参道",
+          "description": "鎌倉幕府の中心だった由緒ある神社。駅から神社へ続く段葛は、数百本の桜のトンネルに変わります。",
+          "tips": [
+            "段葛は一方通行なので駅側から歩いてください",
+            "江ノ電に乗れば海と桜を一度に楽しめます"
+          ],
+          "station": "鎌倉駅",
+          "vibe": "古典的",
+          "crowd": "混雑"
+        }
+      }
     },
     {
       "id": "kawagoe",
@@ -1035,7 +1287,35 @@
           "score": "3.7",
           "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000150/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Shingashi River",
+          "area": "Kawagoe",
+          "tagline": "Spring drifting along an old canal",
+          "description": "A waterway where the Edo period still lingers. When the canal behind Hikawa Shrine fills with blossom, petal-raft boat rides turn it into a spectacle.",
+          "tips": [
+            "Boat rides need a morning reservation",
+            "Do not miss Kashiya Yokocho, the old sweet-shop lane"
+          ],
+          "station": "Kawagoe Station",
+          "vibe": "Nostalgic",
+          "crowd": "Moderate"
+        },
+        "ja": {
+          "name": "新河岸川",
+          "area": "川越",
+          "tagline": "水路を流れていく春",
+          "description": "江戸の風情が残る水辺。氷川神社裏の水路が桜で埋まると、花筏の舟遊びが行われ壮観です。",
+          "tips": [
+            "舟から眺めるなら午前の予約が必須です",
+            "菓子屋横丁もぜひ立ち寄ってください"
+          ],
+          "station": "川越駅",
+          "vibe": "郷愁",
+          "crowd": "ふつう"
+        }
+      }
     },
     {
       "id": "yokohama",
@@ -1137,7 +1417,35 @@
           "score": "3.8",
           "link": "https://tabelog.com/kr/kanagawa/A1401/A140103/14000037/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Minato Mirai 21",
+          "area": "Yokohama",
+          "tagline": "A harbour city’s polished blossom walk",
+          "description": "Yokohama’s signature spot, where modern towers meet the water. The 500-metre Sakura-dori turns romantic at night alongside the Ferris wheel.",
+          "tips": [
+            "The view down from the Cosmo World Ferris wheel is the highlight",
+            "Walk on to the Red Brick Warehouse"
+          ],
+          "station": "Sakuragicho Station",
+          "vibe": "Romantic",
+          "crowd": "Busy"
+        },
+        "ja": {
+          "name": "みなとみらい21",
+          "area": "横浜",
+          "tagline": "港町の洗練された桜並木",
+          "description": "横浜を代表する名所。現代建築と海が調和し、約500mのさくら通りは夜になると観覧車とともにロマンチックな景色になります。",
+          "tips": [
+            "コスモワールドの観覧車から見下ろす桜が見どころ",
+            "赤レンガ倉庫まで歩くコースもおすすめ"
+          ],
+          "station": "桜木町駅",
+          "vibe": "ロマンチック",
+          "crowd": "混雑"
+        }
+      }
     },
     {
       "id": "futako",
@@ -1239,7 +1547,43 @@
           "score": "3.7",
           "link": "https://tabelog.com/kr/tokyo/A1317/A131715/13257321/"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Tamagawa Riverside",
+          "area": "Futakotamagawa",
+          "tagline": "Riverside ease with shopping next door",
+          "description": "A wide riverbank beside a polished shopping district. Picnicking under the long line of cherry trees along the water is a Tokyo ideal.",
+          "tips": [
+            "Buy a book at Tsutaya Electrics and walk with it",
+            "Bring a picnic mat and claiming a spot is easy"
+          ],
+          "station": "Futako-tamagawa Station",
+          "vibe": "Relaxed",
+          "crowd": "Moderate"
+        },
+        "ja": {
+          "name": "多摩川河川敷",
+          "area": "二子玉川",
+          "tagline": "川辺のゆとりと買い物を一度に",
+          "description": "広々とした河川敷と洗練された商業地区が隣り合う場所。川沿いに長く続く桜の下でのピクニックは、東京の人たちの憧れです。",
+          "tips": [
+            "蔦屋家電で本を一冊買って歩くのがおすすめ",
+            "レジャーシートがあれば場所を取りやすいです"
+          ],
+          "station": "二子玉川駅",
+          "vibe": "のんびり",
+          "crowd": "ふつう"
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Tokyo Cherry Blossom Spots"
+    },
+    "ja": {
+      "title": "東京の桜名所"
+    }
+  }
 }

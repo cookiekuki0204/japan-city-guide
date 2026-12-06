@@ -2,15 +2,30 @@
 import type { CollectionEntry } from 'astro:content';
 import { cycleNote, fixedDateNote, isMajorYear } from '../lib/event-cycle';
 import { guideYear } from '../lib/holidays';
+import { tr } from '../lib/content-i18n';
+import { DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
 
 type Event = CollectionEntry<'seasonGuides'>['data']['events'][number];
 
 interface Props {
   event: Event;
   accent: string;
+  locale?: Locale;
 }
 
-const { event, accent } = Astro.props;
+const { event, accent, locale = DEFAULT_LOCALE } = Astro.props;
+
+const name = tr(event, locale, 'name');
+const dateLabel = tr(event, locale, 'dateLabel');
+const summary = tr(event, locale, 'summary');
+const highlights = tr(event, locale, 'highlights');
+const tips = tr(event, locale, 'tips');
+const crowd = tr(event, locale, 'crowd');
+const whatToWear = tr(event, locale, 'whatToWear');
+const budget = tr(event, locale, 'budget');
+const scale = tr(event, locale, 'scale');
+const venueName = event.venue.nameJa && locale === 'ja' ? event.venue.nameJa : event.venue.name;
 
 const YEAR = guideYear();
 
@@ -23,9 +38,12 @@ if (event.cycle) {
 }
 if (event.fixedDate) notes.push({ text: fixedDateNote(event.fixedDate, YEAR), emphasis: false });
 
+const mapPlaces = (list: typeof event.bestSpots) =>
+  list.map((x) => ({ ...x, name: tr(x, locale, 'name'), description: tr(x, locale, 'description') }));
+
 const detailSections = [
-  { label: '관람 포인트', items: event.bestSpots },
-  { label: '먹거리', items: event.food },
+  { label: '관람 포인트', items: mapPlaces(event.bestSpots) },
+  { label: '먹거리', items: mapPlaces(event.food) },
 ].filter((s) => s.items.length > 0);
 ---
 
@@ -33,11 +51,11 @@ const detailSections = [
   <div class="p-6 sm:p-7">
     <div class="flex flex-wrap items-center gap-2">
       <span class="rounded-full px-3 py-1 text-[11px] font-black" style={`background:${accent}1a;color:${accent}`}>
-        📅 {event.dateLabel}
+        📅 {dateLabel}
       </span>
-      {event.scale && (
+      {scale && (
         <span class="rounded-full bg-ink-100 px-3 py-1 text-[11px] font-black text-ink-500 dark:bg-white/10 dark:text-ink-400">
-          {event.scale}
+          {scale}
         </span>
       )}
       {event.unescoHeritage && (
@@ -47,10 +65,10 @@ const detailSections = [
       )}
     </div>
 
-    <h3 class="font-display mt-3 text-2xl ">{event.name}</h3>
+    <h3 class="font-display mt-3 text-2xl ">{name}</h3>
     {event.nameJa && <p class="mt-0.5 text-sm text-ink-400">{event.nameJa}</p>}
-    {event.summary && (
-      <p class="mt-3 text-sm font-bold text-ink-600 dark:text-ink-300">{event.summary}</p>
+    {summary && (
+      <p class="mt-3 text-sm font-bold text-ink-600 dark:text-ink-300">{summary}</p>
     )}
 
     {notes.map((n) => (
@@ -65,7 +83,7 @@ const detailSections = [
     ))}
 
     <div class="mt-5 rounded-xl bg-ink-50 px-4 py-3 dark:bg-white/5">
-      <p class="text-sm font-black">📍 {event.venue.name}</p>
+      <p class="text-sm font-black">📍 {venueName}</p>
       {event.venue.access && (
         <p class="mt-1 text-xs leading-relaxed text-ink-500 dark:text-ink-400">
           🚉 {event.venue.access}
@@ -73,9 +91,9 @@ const detailSections = [
       )}
     </div>
 
-    {event.highlights.length > 0 && (
+    {highlights.length > 0 && (
       <ul class="mt-5 space-y-1.5">
-        {event.highlights.map((h) => (
+        {highlights.map((h) => (
           <li class="flex gap-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">
             <span style={`color:${accent}`}>·</span>
             <span>{h}</span>
@@ -84,18 +102,18 @@ const detailSections = [
       </ul>
     )}
 
-    {event.crowd && (
+    {crowd && (
       <div class="mt-5">
         <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">혼잡도</p>
-        <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{event.crowd}</p>
+        <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{crowd}</p>
       </div>
     )}
 
-    {event.tips.length > 0 && (
+    {tips.length > 0 && (
       <div class="mt-5">
         <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">알아두면 좋은 팁</p>
         <ul class="mt-2 space-y-1.5">
-          {event.tips.map((tip) => (
+          {tips.map((tip) => (
             <li class="flex gap-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">
               <span style={`color:${accent}`}>·</span>
               <span>{tip}</span>
@@ -125,18 +143,18 @@ const detailSections = [
       </div>
     )}
 
-    {(event.whatToWear || event.budget) && (
+    {(whatToWear || budget) && (
       <div class="mt-6 grid gap-3 sm:grid-cols-2">
-        {event.whatToWear && (
+        {whatToWear && (
           <div class="rounded-xl border border-ink-200 px-4 py-3 dark:border-white/10">
             <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">복장</p>
-            <p class="mt-1 text-xs leading-relaxed text-ink-600 dark:text-ink-300">{event.whatToWear}</p>
+            <p class="mt-1 text-xs leading-relaxed text-ink-600 dark:text-ink-300">{whatToWear}</p>
           </div>
         )}
-        {event.budget && (
+        {budget && (
           <div class="rounded-xl border border-ink-200 px-4 py-3 dark:border-white/10">
             <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">예산</p>
-            <p class="mt-1 text-xs leading-relaxed text-ink-600 dark:text-ink-300">{event.budget}</p>
+            <p class="mt-1 text-xs leading-relaxed text-ink-600 dark:text-ink-300">{budget}</p>
           </div>
         )}
       </div>

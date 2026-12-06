@@ -112,6 +112,34 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   if (missing.length) add('error', '이미지', `존재하지 않는 이미지 참조 ${missing.length}건`, missing.slice(0, 10));
 }
 
+/* ── 3b. 번역 진행률 ──────────────────────────────────────
+   영어·일본어 페이지에서 본문이 한국어로 떨어지는 비율을 본다.
+   폴백이 걸려 있어 화면은 깨지지 않지만, 섞여 보이는 정도를 알아야 한다. */
+{
+  const rows = [];
+  let doneAll = 0;
+  let totalAll = 0;
+  for (const f of walk(path.join(CONTENT, 'season-guides')).sort()) {
+    const d = read(f);
+    const items = [...(d.spots ?? []), ...(d.events ?? [])];
+    if (!items.length) continue;
+    for (const locale of ['en', 'ja']) {
+      const done = items.filter((i) => i.i18n?.[locale]?.name).length;
+      doneAll += done;
+      totalAll += items.length;
+      if (done < items.length) {
+        rows.push(`\`${path.basename(f, '.json')}\` ${locale} — ${done}/${items.length}`);
+      }
+    }
+  }
+  if (totalAll) {
+    const pct = Math.round((doneAll / totalAll) * 100);
+    if (pct < 100) {
+      add('info', '번역', `콘텐츠 번역 ${pct}% (${doneAll}/${totalAll} 항목)`, rows.slice(0, 8));
+    }
+  }
+}
+
 /* ── 4. 외부 핫링크 ──────────────────────────────────────── */
 {
   const hot = [];
