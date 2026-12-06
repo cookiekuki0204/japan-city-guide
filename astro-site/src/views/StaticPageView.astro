@@ -22,9 +22,9 @@ const description = content.description.replace('{year}', String(guideYear()));
 
 <BaseLayout title={content.title} description={description} locale={locale}>
   <main class="mx-auto max-w-2xl px-6 pb-24 pt-16">
-    <h1 class="text-3xl font-black tracking-tight">{content.heading}</h1>
+    <h1 class="font-display text-3xl tracking-tight">{content.heading}</h1>
 
-    <div class="mt-8 space-y-6 leading-relaxed text-slate-600 dark:text-slate-300">
+    <div class="mt-8 space-y-6 leading-relaxed text-ink-600 dark:text-ink-300">
       {content.sections.map((sec) => (
         <div>
           {sec.heading && (
@@ -32,9 +32,9 @@ const description = content.description.replace('{year}', String(guideYear()));
           )}
           {sec.paragraphs.map((text) => (
             <p class={sec.boxed
-              ? 'rounded-2xl border border-slate-200 bg-white px-5 py-4 text-center font-medium dark:border-white/10 dark:bg-white/5'
+              ? 'rounded-2xl border border-ink-200 bg-white px-5 py-4 text-center font-medium dark:border-white/10 dark:bg-white/5'
               : sec.muted
-                ? 'text-sm text-slate-400'
+                ? 'text-sm text-ink-400'
                 : ''}>{text}</p>
           ))}
         </div>

@@ -42,22 +42,22 @@ const isWeekend = (date: string) => ['토', '일'].includes(weekdayOf(date));
 >
   <main class="mx-auto max-w-3xl px-6 pb-24 pt-16">
     <p class="text-xs font-black uppercase tracking-[0.25em] text-rose-500">Japan Holidays</p>
-    <h1 class="mt-3 text-4xl font-black tracking-tight sm:text-5xl">{t('holiday.title', { year: YEAR })}</h1>
-    <p class="mt-4 max-w-xl leading-relaxed text-slate-600 dark:text-slate-300">
+    <h1 class="font-display mt-3 text-4xl tracking-tight sm:text-5xl">{t('holiday.title', { year: YEAR })}</h1>
+    <p class="mt-4 max-w-xl leading-relaxed text-ink-600 dark:text-ink-300">
       {t('holiday.lede')}
     </p>
 
     <section class="mt-14">
-      <h2 class="mb-4 text-sm font-black uppercase tracking-wider text-slate-400">
+      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
         {t('holiday.periods')}
       </h2>
       <div class="grid gap-4">
         {travelPeriods.map((p) => (
           <article
-            class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/5"
+            class="rounded-2xl border border-ink-200 bg-white p-6 dark:border-white/10 dark:bg-white/5"
           >
             <div class="flex flex-wrap items-center gap-2">
-              <h3 class="text-lg font-black">{p.name}</h3>
+              <h3 class="font-display text-lg ">{p.name}</h3>
               <span
                 class={`rounded-full px-2.5 py-1 text-[11px] font-black ${
                   p.impact === 'high'
@@ -68,11 +68,11 @@ const isWeekend = (date: string) => ['토', '일'].includes(weekdayOf(date));
                 {p.impact === 'high' ? t('holiday.busyHigh') : t('holiday.busy')}
               </span>
             </div>
-            <p class="mt-1 text-sm font-bold tabular-nums text-slate-500 dark:text-slate-400">
+            <p class="mt-1 text-sm font-bold tabular-nums text-ink-500 dark:text-ink-400">
               {p.range}
             </p>
-            <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{p.summary}</p>
-            <p class="mt-3 rounded-xl bg-slate-50 px-4 py-3 text-sm leading-relaxed text-slate-600 dark:bg-white/5 dark:text-slate-300">
+            <p class="mt-3 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{p.summary}</p>
+            <p class="mt-3 rounded-xl bg-ink-50 px-4 py-3 text-sm leading-relaxed text-ink-600 dark:bg-white/5 dark:text-ink-300">
               {p.advice}
             </p>
           </article>
@@ -81,43 +81,43 @@ const isWeekend = (date: string) => ['토', '일'].includes(weekdayOf(date));
     </section>
 
     <section class="mt-16">
-      <h2 class="mb-4 text-sm font-black uppercase tracking-wider text-slate-400">
+      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
         {t('holiday.all', { year: YEAR, n: holidays.length })}
       </h2>
 
-      <div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-white/10">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 dark:border-white/10">
         {months.map((month, mi) => (
-          <div class={mi > 0 ? 'border-t border-slate-200 dark:border-white/10' : ''}>
-            <p class="bg-slate-50 px-5 py-2 text-xs font-black text-slate-400 dark:bg-white/5">
+          <div class={mi > 0 ? 'border-t border-ink-200 dark:border-white/10' : ''}>
+            <p class="bg-ink-50 px-5 py-2 text-xs font-black text-ink-400 dark:bg-white/5">
               {t('holiday.month', { n: month })}
             </p>
             <ul>
               {byMonth[month].map((h, hi) => (
                 <li
                   class={`flex flex-wrap items-center gap-x-3 gap-y-1 px-5 py-3 ${
-                    hi > 0 ? 'border-t border-slate-100 dark:border-white/5' : ''
+                    hi > 0 ? 'border-t border-ink-100 dark:border-white/5' : ''
                   }`}
                 >
                   <span
                     class={`w-16 shrink-0 text-sm font-black tabular-nums ${
                       isWeekend(h.date)
                         ? 'text-rose-500'
-                        : 'text-slate-800 dark:text-slate-100'
+                        : 'text-ink-800 dark:text-ink-100'
                     }`}
                   >
                     {Number(h.date.slice(5, 7))}/{Number(h.date.slice(8, 10))}
                   </span>
                   <span
                     class={`w-6 shrink-0 text-sm font-bold ${
-                      isWeekend(h.date) ? 'text-rose-500' : 'text-slate-400'
+                      isWeekend(h.date) ? 'text-rose-500' : 'text-ink-400'
                     }`}
                   >
                     {weekdayOf(h.date)}
                   </span>
-                  <span class="text-sm font-bold text-slate-800 dark:text-slate-100">{holidayName(h)}</span>
-                  <span class="text-xs text-slate-400">{holidaySub(h)}</span>
+                  <span class="text-sm font-bold text-ink-800 dark:text-ink-100">{holidayName(h)}</span>
+                  <span class="text-xs text-ink-400">{holidaySub(h)}</span>
                   {h.derived && (
-                    <span class="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-black text-slate-500 dark:bg-white/10 dark:text-slate-400">
+                    <span class="rounded-full bg-ink-100 px-2 py-0.5 text-[10px] font-black text-ink-500 dark:bg-white/10 dark:text-ink-400">
                       {h.derived === 'substitute' ? t('holiday.substitute') : t('holiday.bridge')}
                     </span>
                   )}
@@ -128,7 +128,7 @@ const isWeekend = (date: string) => ['토', '일'].includes(weekdayOf(date));
         ))}
       </div>
 
-      <div class="mt-5 space-y-2 text-xs leading-relaxed text-slate-400">
+      <div class="mt-5 space-y-2 text-xs leading-relaxed text-ink-400">
         <p set:html={`ℹ️ ${t('holiday.noteDerived').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')}`} />
         <p>ℹ️ {t('holiday.noteEquinox')}</p>
         <p>ℹ️ {t('holiday.noteObon')}</p>
