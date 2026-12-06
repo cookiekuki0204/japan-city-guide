@@ -1,16 +1,32 @@
 ---
 import { SEASON_META, SEASON_TYPES } from '../lib/season';
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localePath, seasonText, stripLocale, useTranslations } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+
+interface Props { locale?: Locale }
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const t = useTranslations(locale);
 
 const seasonLinks = SEASON_TYPES.map((type) => ({
-  href: `/${type}`,
-  label: SEASON_META[type].label,
+  href: localePath(`/${type}`, locale),
+  label: seasonText(type, locale).label,
   emoji: SEASON_META[type].emoji,
+}));
+
+/* 언어 전환은 보고 있던 페이지의 다른 언어판으로 간다 */
+const basePath = stripLocale(Astro.url.pathname).replace(/\/$/, '') || '/';
+const langLinks = LOCALES.map((l) => ({
+  locale: l,
+  href: localePath(basePath, l),
+  label: LOCALE_META[l].label,
+  native: LOCALE_META[l].native,
+  current: l === locale,
 }));
 ---
 
 <header class="sticky top-0 z-50 px-4 sm:px-6">
   <nav class="mx-auto mt-4 flex max-w-6xl items-center justify-between gap-3 rounded-full border border-white/50 bg-white/70 px-4 py-2.5 shadow-sm backdrop-blur-md dark:border-white/10 dark:bg-slate-900/70">
-    <a href="/" class="flex shrink-0 items-center gap-2 no-underline">
+    <a href={localePath("/", locale)} class="flex shrink-0 items-center gap-2 no-underline">
       <span class="text-lg font-black tracking-tight text-rose-500 uppercase">
         Japan City <span class="text-rose-600">Guide</span>
       </span>
@@ -39,10 +55,47 @@ const seasonLinks = SEASON_TYPES.map((type) => ({
           </a>
         ))}
       </div>
+      <div class="relative" id="lang-switch">
+        <button
+          type="button"
+          id="lang-button"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-label={t('nav.language')}
+          class="flex h-9 items-center gap-1 rounded-full border border-slate-200 bg-white/60 px-2.5 text-[11px] font-black text-slate-600 transition-colors hover:bg-white dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-4" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+          </svg>
+          {LOCALE_META[locale].label}
+        </button>
+        <ul
+          id="lang-menu"
+          class="absolute right-0 z-50 mt-2 hidden min-w-[9rem] overflow-hidden rounded-2xl border border-slate-200 bg-white py-1 shadow-lg dark:border-white/10 dark:bg-slate-900"
+        >
+          {langLinks.map((l) => (
+            <li>
+              <a
+                href={l.href}
+                hreflang={LOCALE_META[l.locale].htmlLang}
+                aria-current={l.current ? 'true' : undefined}
+                class={`flex items-center justify-between gap-3 px-4 py-2 text-sm no-underline transition-colors hover:bg-slate-50 dark:hover:bg-white/5 ${
+                  l.current ? 'font-black text-rose-500' : 'text-slate-700 dark:text-slate-200'
+                }`}
+              >
+                {l.native}
+                <span class="text-[10px] font-black text-slate-400">{l.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
       <button
         id="theme-toggle"
         type="button"
-        aria-label="다크모드 전환"
+        aria-label={t('nav.theme')}
         class="flex size-9 items-center justify-center rounded-full border border-slate-200 bg-white/60 text-slate-600 transition-colors hover:bg-white active:scale-90 dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
       >
         <span id="theme-icon">🌙</span>
@@ -67,4 +120,27 @@ const seasonLinks = SEASON_TYPES.map((type) => ({
   });
 
   sync();
+
+  /* 언어 메뉴 */
+  const langBtn = document.getElementById('lang-button');
+  const langMenu = document.getElementById('lang-menu');
+
+  function closeLang() {
+    langMenu?.classList.add('hidden');
+    langBtn?.setAttribute('aria-expanded', 'false');
+  }
+
+  langBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = langMenu?.classList.toggle('hidden') === false;
+    langBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  document.addEventListener('click', (e) => {
+    const target = e.target instanceof Node ? e.target : null;
+    if (!target || !document.getElementById('lang-switch')?.contains(target)) closeLang();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLang();
+  });
 </script>

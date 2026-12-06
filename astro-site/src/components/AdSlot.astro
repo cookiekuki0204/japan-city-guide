@@ -1,14 +1,18 @@
 ---
 import { ADSENSE_CLIENT, slotFor } from '../lib/ads';
+import { DEFAULT_LOCALE, useTranslations } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
 
 interface Props {
   /** ads.ts 의 AD_SLOTS 키 */
   name: string;
   /** 라벨 등 여백을 포함해 미리 확보할 높이 — 레이아웃 흔들림(CLS)을 막는다 */
   minHeight?: number;
+  locale?: Locale;
 }
 
-const { name, minHeight = 140 } = Astro.props;
+const { name, minHeight = 140, locale = DEFAULT_LOCALE } = Astro.props;
+const t = useTranslations(locale);
 const slot = slotFor(name);
 ---
 
@@ -23,10 +27,10 @@ const slot = slotFor(name);
   <aside
     class="ad-slot mx-auto my-12 w-full max-w-3xl px-6"
     style={`min-height:${minHeight}px`}
-    aria-label="광고"
+    aria-label={t('ad.sponsored')}
   >
     <p class="mb-2 text-center text-[10px] font-black uppercase tracking-[0.2em] text-slate-300 dark:text-slate-600">
-      Sponsored
+      {t('ad.sponsored')}
     </p>
     <ins
       class="adsbygoogle block w-full"

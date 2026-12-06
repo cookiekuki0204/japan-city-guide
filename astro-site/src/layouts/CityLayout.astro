@@ -3,18 +3,24 @@ import BaseLayout from './BaseLayout.astro';
 import type { CollectionEntry } from 'astro:content';
 import AdSlot from '../components/AdSlot.astro';
 import { SEASON_META, SEASON_TYPES } from '../lib/season';
+import { DEFAULT_LOCALE, cityName, localePath, seasonText, useTranslations } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
 
 interface Props {
   city: CollectionEntry<'cities'>;
   seasonGuides: CollectionEntry<'seasonGuides'>[];
   neighborhoods: CollectionEntry<'neighborhoods'>[];
+  locale?: Locale;
 }
 
-const { city, seasonGuides, neighborhoods } = Astro.props;
-const { name, nameJa, emoji, color, description } = city.data;
+const { city, seasonGuides, neighborhoods, locale = DEFAULT_LOCALE } = Astro.props;
+const { nameJa, emoji, color, description } = city.data;
+const t = useTranslations(locale);
+// 도시 이름은 언어별 표기가 있고, 설명문은 아직 한국어뿐이라 원문으로 떨어진다
+const name = cityName(city.id, locale, city.data.name);
 ---
 
-<BaseLayout title={`${name} 여행 가이드`} description={description}>
+<BaseLayout title={t('city.pageTitle', { city: name })} description={description} locale={locale}>
   <main class="mx-auto max-w-5xl px-6 pb-24 pt-20 text-center">
     <div class="mb-6 text-6xl">{emoji}</div>
     <p class="mb-2 text-xs font-black uppercase tracking-[0.25em]" style={{ color }}>
@@ -29,19 +35,19 @@ const { name, nameJa, emoji, color, description } = city.data;
         const meta = SEASON_META[type];
         return has ? (
           <a
-            href={`/${city.id}/${type}`}
+            href={localePath(`/${city.id}/${type}`, locale)}
             class="flex flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-6 no-underline shadow-sm transition-transform hover:-translate-y-1 dark:border-white/10 dark:bg-white/5"
           >
             <span class="text-2xl">{meta.emoji}</span>
             <span class="text-xs font-black uppercase tracking-wider text-slate-700 dark:text-slate-200">
-              {meta.label}
+              {seasonText(type, locale).label}
             </span>
           </a>
         ) : (
           <div class="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-slate-200 px-4 py-6 opacity-40 dark:border-white/10">
             <span class="text-2xl">{meta.emoji}</span>
-            <span class="text-xs font-black uppercase tracking-wider">{meta.label}</span>
-            <span class="text-[10px] text-slate-400">준비중</span>
+            <span class="text-xs font-black uppercase tracking-wider">{seasonText(type, locale).label}</span>
+            <span class="text-[10px] text-slate-400">{t('season.comingSoon')}</span>
           </div>
         );
       })}
@@ -50,12 +56,12 @@ const { name, nameJa, emoji, color, description } = city.data;
     {neighborhoods.length > 0 && (
       <div class="mt-20 text-left">
         <h2 class="mb-4 text-sm font-black uppercase tracking-wider text-slate-400">
-          {name}의 동네 딥다이브
+          {t('city.neighborhoodSection', { city: name })}
         </h2>
         <div class="grid gap-4 sm:grid-cols-2">
           {neighborhoods.map((n) => (
             <a
-              href={`/neighborhoods/${n.id}`}
+              href={localePath(`/neighborhoods/${n.id}`, locale)}
               class="rounded-2xl border border-slate-200 bg-white p-5 no-underline shadow-sm transition-transform hover:-translate-y-1 dark:border-white/10 dark:bg-white/5"
             >
               <p class="font-black text-slate-900 dark:text-white">{n.data.title}</p>

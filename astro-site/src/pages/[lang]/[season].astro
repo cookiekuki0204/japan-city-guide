@@ -1,0 +1,17 @@
+---
+import SeasonHubView from '../../views/SeasonHubView.astro';
+import { SEASON_TYPES } from '../../lib/season';
+import type { SeasonType } from '../../lib/season';
+import { LOCALES, DEFAULT_LOCALE } from '../../lib/i18n';
+import type { Locale } from '../../lib/i18n';
+
+export async function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).flatMap((lang) =>
+    SEASON_TYPES.map((season) => ({ params: { lang, season } }))
+  );
+}
+
+const locale = Astro.params.lang as Locale;
+const season = Astro.params.season as SeasonType;
+---
+<SeasonHubView season={season} locale={locale} />

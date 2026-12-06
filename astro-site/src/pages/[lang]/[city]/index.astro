@@ -1,0 +1,30 @@
+---
+import CityLayout from '../../../layouts/CityLayout.astro';
+import { getCollection } from 'astro:content';
+import { LOCALES, DEFAULT_LOCALE } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const cities = await getCollection('cities');
+  const seasonGuides = await getCollection('seasonGuides');
+  const neighborhoods = await getCollection('neighborhoods');
+  // 한국어는 접두사 없이 루트에서 제공하므로 여기서는 제외한다
+  const langs = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
+
+  return langs.flatMap((lang) =>
+    cities.map((city) => ({
+      params: { lang, city: city.id },
+      props: {
+        city,
+        seasonGuides: seasonGuides.filter((g) => g.data.cityId === city.id),
+        neighborhoods: neighborhoods.filter((n) => n.data.cityId === city.id),
+      },
+    }))
+  );
+}
+
+const { city, seasonGuides, neighborhoods } = Astro.props;
+const locale = Astro.params.lang as Locale;
+---
+
+<CityLayout city={city} seasonGuides={seasonGuides} neighborhoods={neighborhoods} locale={locale} />

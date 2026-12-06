@@ -1,0 +1,44 @@
+---
+/**
+ * About · Contact · Privacy 처럼 문단만 있는 페이지.
+ * 언어별 문구는 static-pages.ts 에 모아 두고 여기서는 뼈대만 그린다.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+import { STATIC_PAGES } from '../lib/static-pages';
+import type { StaticPageKey } from '../lib/static-pages';
+import { guideYear } from '../lib/holidays';
+
+interface Props {
+  page: StaticPageKey;
+  locale?: Locale;
+}
+
+const { page, locale = DEFAULT_LOCALE } = Astro.props;
+const content = STATIC_PAGES[locale]?.[page] ?? STATIC_PAGES[DEFAULT_LOCALE][page];
+const description = content.description.replace('{year}', String(guideYear()));
+---
+
+<BaseLayout title={content.title} description={description} locale={locale}>
+  <main class="mx-auto max-w-2xl px-6 pb-24 pt-16">
+    <h1 class="text-3xl font-black tracking-tight">{content.heading}</h1>
+
+    <div class="mt-8 space-y-6 leading-relaxed text-slate-600 dark:text-slate-300">
+      {content.sections.map((sec) => (
+        <div>
+          {sec.heading && (
+            <p class="mb-1 font-semibold text-rose-500">{sec.heading}</p>
+          )}
+          {sec.paragraphs.map((text) => (
+            <p class={sec.boxed
+              ? 'rounded-2xl border border-slate-200 bg-white px-5 py-4 text-center font-medium dark:border-white/10 dark:bg-white/5'
+              : sec.muted
+                ? 'text-sm text-slate-400'
+                : ''}>{text}</p>
+          ))}
+        </div>
+      ))}
+    </div>
+  </main>
+</BaseLayout>

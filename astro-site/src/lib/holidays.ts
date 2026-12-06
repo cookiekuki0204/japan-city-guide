@@ -14,6 +14,7 @@ export interface Holiday {
   date: string;
   name: string;
   nameJa: string;
+  nameEn: string;
   /** 대체공휴일·국민의 휴일처럼 규칙으로 파생된 휴일 */
   derived?: 'substitute' | 'bridge';
 }
@@ -24,24 +25,24 @@ export function weekdayOf(date: string): string {
   return WEEKDAY[new Date(`${date}T00:00:00`).getDay()];
 }
 
-const FIXED: Array<{ month: number; day: number; name: string; nameJa: string }> = [
-  { month: 1, day: 1, name: '설날', nameJa: '元日' },
-  { month: 2, day: 11, name: '건국기념의 날', nameJa: '建国記念の日' },
-  { month: 2, day: 23, name: '천황탄생일', nameJa: '天皇誕生日' },
-  { month: 4, day: 29, name: '쇼와의 날', nameJa: '昭和の日' },
-  { month: 5, day: 3, name: '헌법기념일', nameJa: '憲法記念日' },
-  { month: 5, day: 4, name: '녹색의 날', nameJa: 'みどりの日' },
-  { month: 5, day: 5, name: '어린이날', nameJa: 'こどもの日' },
-  { month: 8, day: 11, name: '산의 날', nameJa: '山の日' },
-  { month: 11, day: 3, name: '문화의 날', nameJa: '文化の日' },
-  { month: 11, day: 23, name: '근로감사의 날', nameJa: '勤労感謝の日' },
+const FIXED: Array<{ month: number; day: number; name: string; nameJa: string; nameEn: string }> = [
+  { month: 1, day: 1, name: '설날', nameJa: '元日', nameEn: 'New Year’s Day' },
+  { month: 2, day: 11, name: '건국기념의 날', nameJa: '建国記念の日', nameEn: 'National Foundation Day' },
+  { month: 2, day: 23, name: '천황탄생일', nameJa: '天皇誕生日', nameEn: 'Emperor’s Birthday' },
+  { month: 4, day: 29, name: '쇼와의 날', nameJa: '昭和の日', nameEn: 'Showa Day' },
+  { month: 5, day: 3, name: '헌법기념일', nameJa: '憲法記念日', nameEn: 'Constitution Memorial Day' },
+  { month: 5, day: 4, name: '녹색의 날', nameJa: 'みどりの日', nameEn: 'Greenery Day' },
+  { month: 5, day: 5, name: '어린이날', nameJa: 'こどもの日', nameEn: 'Children’s Day' },
+  { month: 8, day: 11, name: '산의 날', nameJa: '山の日', nameEn: 'Mountain Day' },
+  { month: 11, day: 3, name: '문화의 날', nameJa: '文化の日', nameEn: 'Culture Day' },
+  { month: 11, day: 23, name: '근로감사의 날', nameJa: '勤労感謝の日', nameEn: 'Labor Thanksgiving Day' },
 ];
 
-const HAPPY_MONDAY: Array<{ month: number; nth: number; name: string; nameJa: string }> = [
-  { month: 1, nth: 2, name: '성인의 날', nameJa: '成人の日' },
-  { month: 7, nth: 3, name: '바다의 날', nameJa: '海の日' },
-  { month: 9, nth: 3, name: '경로의 날', nameJa: '敬老の日' },
-  { month: 10, nth: 2, name: '스포츠의 날', nameJa: 'スポーツの日' },
+const HAPPY_MONDAY: Array<{ month: number; nth: number; name: string; nameJa: string; nameEn: string }> = [
+  { month: 1, nth: 2, name: '성인의 날', nameJa: '成人の日', nameEn: 'Coming of Age Day' },
+  { month: 7, nth: 3, name: '바다의 날', nameJa: '海の日', nameEn: 'Marine Day' },
+  { month: 9, nth: 3, name: '경로의 날', nameJa: '敬老の日', nameEn: 'Respect for the Aged Day' },
+  { month: 10, nth: 2, name: '스포츠의 날', nameJa: 'スポーツの日', nameEn: 'Sports Day' },
 ];
 
 /**
@@ -78,17 +79,18 @@ export function holidaysOf(year: number): Holiday[] {
   const equinox = EQUINOX[year];
 
   const base: Holiday[] = [
-    ...FIXED.map((h) => ({ date: iso(year, h.month, h.day), name: h.name, nameJa: h.nameJa })),
+    ...FIXED.map((h) => ({ date: iso(year, h.month, h.day), name: h.name, nameJa: h.nameJa, nameEn: h.nameEn })),
     ...HAPPY_MONDAY.map((h) => ({
       date: iso(year, h.month, nthMondayOf(year, h.month, h.nth)),
       name: h.name,
       nameJa: h.nameJa,
+      nameEn: h.nameEn,
     })),
   ];
 
   if (equinox) {
-    base.push({ date: iso(year, 3, equinox.vernal), name: '춘분의 날', nameJa: '春分の日' });
-    base.push({ date: iso(year, 9, equinox.autumnal), name: '추분의 날', nameJa: '秋分の日' });
+    base.push({ date: iso(year, 3, equinox.vernal), name: '춘분의 날', nameJa: '春分の日', nameEn: 'Vernal Equinox Day' });
+    base.push({ date: iso(year, 9, equinox.autumnal), name: '추분의 날', nameJa: '秋分の日', nameEn: 'Autumnal Equinox Day' });
   }
 
   base.sort((a, b) => a.date.localeCompare(b.date));
@@ -101,7 +103,7 @@ export function holidaysOf(year: number): Holiday[] {
     if (!isSunday(h.date)) continue;
     let candidate = addDays(h.date, 1);
     while (taken.has(candidate)) candidate = addDays(candidate, 1);
-    all.push({ date: candidate, name: `대체공휴일 (${h.name})`, nameJa: '振替休日', derived: 'substitute' });
+    all.push({ date: candidate, name: `대체공휴일 (${h.name})`, nameJa: '振替休日', nameEn: `Substitute Holiday (${h.nameEn})`, derived: 'substitute' });
     taken.add(candidate);
   }
 
@@ -111,7 +113,7 @@ export function holidaysOf(year: number): Holiday[] {
     const after = addDays(h.date, 2);
     if (taken.has(gap) || !taken.has(after)) continue;
     if (isSunday(gap)) continue;
-    all.push({ date: gap, name: '국민의 휴일', nameJa: '国民の休日', derived: 'bridge' });
+    all.push({ date: gap, name: '국민의 휴일', nameJa: '国民の休日', nameEn: 'Citizens’ Holiday', derived: 'bridge' });
     taken.add(gap);
   }
 
@@ -172,7 +174,6 @@ export function travelPeriodsOf(year: number): TravelPeriod[] {
   const holidays = new Set(
     [year - 1, year, year + 1].flatMap((y) => holidaysOf(y).map((h) => h.date))
   );
-  const named = new Map(holidaysOf(year).map((h) => [h.date, h.name]));
   const periods: TravelPeriod[] = [];
 
   /* ── 연말연시 ── */

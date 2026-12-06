@@ -1,0 +1,30 @@
+---
+import NeighborhoodLayout from '../../../layouts/NeighborhoodLayout.astro';
+import { getCollection } from 'astro:content';
+import { LOCALES, DEFAULT_LOCALE, cityName } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const neighborhoods = await getCollection('neighborhoods');
+  const cities = await getCollection('cities');
+  const langs = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
+
+  return langs.flatMap((lang) =>
+    neighborhoods.map((entry) => {
+      const city = cities.find((c) => c.id === entry.data.cityId);
+      return {
+        params: { lang, slug: entry.id },
+        props: {
+          entry,
+          cityName: cityName(entry.data.cityId, lang as Locale, city?.data.name ?? ''),
+        },
+      };
+    })
+  );
+}
+
+const { entry, cityName: name } = Astro.props;
+const locale = Astro.params.lang as Locale;
+---
+
+<NeighborhoodLayout entry={entry} cityName={name} locale={locale} />

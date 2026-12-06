@@ -6,35 +6,43 @@ import AdSlot from '../components/AdSlot.astro';
 import type { CollectionEntry } from 'astro:content';
 import { SEASON_META, PEAK_LABELS } from '../lib/season';
 import { guideYear } from '../lib/holidays';
+import { DEFAULT_LOCALE, cityName, localePath, seasonText, useTranslations } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
 
 interface Props {
   city: CollectionEntry<'cities'>;
   guide: CollectionEntry<'seasonGuides'>;
+  locale?: Locale;
 }
 
-const { city, guide } = Astro.props;
+const { city, guide, locale = DEFAULT_LOCALE } = Astro.props;
+const t = useTranslations(locale);
+const cityLabel = cityName(city.id, locale, city.data.name);
+const seasonLabel = seasonText(guide.data.type, locale).label;
 const { title, type, timeline, timelineNote, spots, events, updated } = guide.data;
 
 const meta = SEASON_META[type];
 const peakLabels = PEAK_LABELS[type] ?? ['시작', '절정', '마무리'];
 
-const countLabel = events.length ? `행사 ${events.length}개` : `명소 ${spots.length}곳`;
+const countLabel = events.length
+  ? t('season.eventCount', { n: events.length })
+  : t('season.spotCount', { n: spots.length });
 const description = events.length
   ? `${guideYear()} ${city.data.name} ${meta.label} 완벽 가이드. 마쓰리·하나비 ${events.length}개 행사의 일정, 관람 포인트, 혼잡도까지.`
   : `${guideYear()} ${city.data.name} ${meta.label} 완벽 가이드. 명소 ${spots.length}곳의 시기, 팁, 주변 카페·맛집까지.`;
 
 const TIER_LABEL = {
-  best: '대표 명소',
-  famous: '유명 명소',
-  suburb: '근교 명소',
+  best: t('tier.best'),
+  famous: t('tier.famous'),
+  suburb: t('tier.suburb'),
 } as const;
 
 const CATEGORY_LABEL = {
-  matsuri: '🎆 마쓰리',
-  hanabi: '🎇 하나비',
-  snow: '⛄ 눈축제',
-  illumination: '✨ 일루미네이션',
-  tradition: '⛩️ 전통 행사',
+  matsuri: `🎆 ${t('cat.matsuri')}`,
+  hanabi: `🎇 ${t('cat.hanabi')}`,
+  snow: `⛄ ${t('cat.snow')}`,
+  illumination: `✨ ${t('cat.illumination')}`,
+  tradition: `⛩️ ${t('cat.tradition')}`,
 } as const;
 
 /** 행사는 종류별로 나누는 편이 찾기 쉽다 */
@@ -64,17 +72,17 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} season={type}>
+<BaseLayout title={title} description={description} season={type} locale={locale}>
   <main class="mx-auto max-w-4xl px-6 pb-24 pt-16">
     <a
-      href={`/${city.id}`}
+      href={localePath(`/${city.id}`, locale)}
       class="text-xs font-black uppercase tracking-wider text-slate-400 no-underline hover:text-rose-500"
     >
-      ← {city.data.name}
+      ← {cityLabel}
     </a>
 
     <p class="mt-6 mb-2 text-xs font-black uppercase tracking-[0.25em]" style={`color:${meta.accent}`}>
-      {meta.emoji} {city.data.nameJa} {meta.label}
+      {meta.emoji} {city.data.nameJa} {seasonLabel}
     </p>
     <h1 class="text-4xl font-black tracking-tight sm:text-5xl">{title}</h1>
     <p class="mt-3 text-slate-500 dark:text-slate-400">{countLabel}</p>

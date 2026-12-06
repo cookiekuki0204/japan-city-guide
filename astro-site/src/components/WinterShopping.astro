@@ -1,4 +1,11 @@
 ---
+import { DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+
+interface Props { locale?: Locale }
+const { locale = DEFAULT_LOCALE } = Astro.props;
+void locale; // 쇼핑 안내문은 아직 한국어뿐 — 번역되면 여기서 갈라낸다
+
 /**
  * 겨울 세일·후쿠부쿠로 정보는 도시마다 다르지 않고 전국이 거의 같은 일정으로 움직인다.
  * 그래서 도시별 가이드에 반복해 넣지 않고 겨울 허브에 한 번만 둔다.

@@ -3,13 +3,17 @@ import BaseLayout from './BaseLayout.astro';
 import { Image } from 'astro:assets';
 import { resolveImage } from '../lib/images';
 import type { CollectionEntry } from 'astro:content';
+import { DEFAULT_LOCALE, localePath, useTranslations } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
 
 interface Props {
   entry: CollectionEntry<'neighborhoods'>;
   cityName: string;
+  locale?: Locale;
 }
 
-const { entry, cityName } = Astro.props;
+const { entry, cityName, locale = DEFAULT_LOCALE } = Astro.props;
+const t = useTranslations(locale);
 const {
   title, nameJa, nameEn, description, intro,
   heroImage, facts, route, seasons, cafes, restaurants, gallery, cards,
@@ -33,17 +37,17 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} image={heroImage}>
+<BaseLayout title={title} description={description} image={heroImage} locale={locale}>
   <main class="neighborhood mx-auto max-w-3xl px-6 pb-24 pt-12">
     <a
-      href={`/${entry.data.cityId}`}
+      href={localePath(`/${entry.data.cityId}`, locale)}
       class="text-xs font-black uppercase tracking-wider text-slate-400 no-underline hover:text-[--accent]"
     >
       ← {cityName}
     </a>
 
     <p class="mt-8 text-[11px] font-black uppercase tracking-[0.25em] text-[--accent]">
-      Neighborhood Deep Dive · {cityName}
+      {t('hood.eyebrow', { city: cityName })}
     </p>
     <h1 class="mt-3 font-serif text-4xl leading-tight sm:text-5xl">{title}</h1>
     <p class="mt-2 font-serif text-lg tracking-[0.15em] text-slate-400">
@@ -85,8 +89,8 @@ const jsonLd = {
 
     {route.length > 0 && (
       <section class="mt-16">
-        <h2 class="font-serif text-2xl">걸어서 도는 순서</h2>
-        <p class="mt-1 text-sm text-slate-400">시간은 참고용입니다. 순서만 따라가도 동선이 겹치지 않습니다.</p>
+        <h2 class="font-serif text-2xl">{t('hood.route')}</h2>
+        <p class="mt-1 text-sm text-slate-400">{t('hood.routeNote')}</p>
         <ol class="mt-6 border-l border-slate-200 dark:border-white/10">
           {route.map((stop, i) => (
             <li class="relative pb-7 pl-7 last:pb-0">
@@ -117,7 +121,7 @@ const jsonLd = {
 
     {seasons.length > 0 && (
       <section class="mt-16">
-        <h2 class="font-serif text-2xl">계절마다 달라지는 얼굴</h2>
+        <h2 class="font-serif text-2xl">{t('hood.seasons')}</h2>
         <div class="mt-6 grid gap-4 sm:grid-cols-2">
           {seasons.map((s) => (
             <div class="rounded-2xl border border-slate-200 p-5 dark:border-white/10">
@@ -131,7 +135,7 @@ const jsonLd = {
 
     {eateries.length > 0 && (
       <section class="mt-16">
-        <h2 class="font-serif text-2xl">먹고 마시기</h2>
+        <h2 class="font-serif text-2xl">{t('hood.eat')}</h2>
         <div class="mt-6 grid gap-8 sm:grid-cols-2">
           {eateries.map((group) => (
             <div>
@@ -173,7 +177,7 @@ const jsonLd = {
 
     {photos.length > 0 && (
       <section class="mt-16">
-        <h2 class="font-serif text-2xl">동네 풍경</h2>
+        <h2 class="font-serif text-2xl">{t('hood.gallery')}</h2>
         <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
           {photos.map((photo, i) => (
             <Image
@@ -193,8 +197,8 @@ const jsonLd = {
 
     {cardImages.length > 0 && (
       <section class="mt-16">
-        <h2 class="font-serif text-2xl">한 장씩 넘겨보기</h2>
-        <p class="mt-1 text-sm text-slate-400">옆으로 밀어서 볼 수 있습니다.</p>
+        <h2 class="font-serif text-2xl">{t('hood.cards')}</h2>
+        <p class="mt-1 text-sm text-slate-400">{t('hood.cardsNote')}</p>
         <div class="-mx-6 mt-6 flex snap-x snap-mandatory gap-3 overflow-x-auto px-6 pb-3">
           {cardImages.map((card, i) => (
             <Image
