@@ -74,6 +74,46 @@
         "majorLabel": "대제(本祭)",
         "minorLabel": "평년 제례",
         "majorNote": "황거 내부를 통과하는 신코사이가 거행됩니다"
+      },
+      "i18n": {
+        "en": {
+          "name": "Sanno Matsuri",
+          "dateLabel": "7–17 June",
+          "summary": "One of Edo’s three great festivals, crossing central Tokyo every other year",
+          "highlights": [
+            "One of the three great festivals of Edo, with Kanda and Fukagawa",
+            "In a major year, about 300 people in Heian-era dress pass through the Imperial Palace grounds",
+            "Shinkosai: more than 50 palanquins travel 8km across the city centre over two days",
+            "A stately procession through Akasaka and Nagatacho, in the middle of the city"
+          ],
+          "tips": [
+            "On procession day (around 15 June) roads around Nagatacho and Akasaka are partly closed — use the Ginza or Namboku subway lines",
+            "Hie Shrine grounds are free to enter. Photography is allowed, but follow staff directions near the palanquins",
+            "Early June is the start of the rainy season in Tokyo — a light folding rain poncho is easier to watch in than an umbrella"
+          ],
+          "crowd": "Busiest from 10am to 3pm on procession day. Seeing the shrine grounds before 8am and then taking a position for the departure works best. Many events fall on weekdays, so it is calmer than a weekend festival.",
+          "whatToWear": "Yukata is fine, but you will stand for long stretches, so flat geta or trainers beat sandals. Mid-June is hot and humid — choose a fabric that handles sweat.",
+          "budget": "Free to enter. Street food runs ¥500–1,000. No paid seating is set up."
+        },
+        "ja": {
+          "name": "山王祭",
+          "dateLabel": "6月7日〜17日",
+          "summary": "2年に一度、都心を横切る江戸三大祭のひとつ",
+          "highlights": [
+            "江戸三大祭のひとつ（山王・神田・深川）",
+            "本祭の年には、平安装束の約300人が皇居内を通る",
+            "神幸祭：50基を超える神輿が都心8kmを2日かけて渡御",
+            "赤坂・永田町という都心のただ中を進む荘厳な行列"
+          ],
+          "tips": [
+            "行列の当日（6月15日前後）は永田町〜赤坂一帯の道路が部分規制されます。地下鉄銀座線・南北線をご利用ください",
+            "日枝神社の境内は入場無料。撮影も自由ですが、神輿に近づく際は係員の案内に従ってください",
+            "6月の東京は梅雨の入り口です。傘より軽い折りたたみのレインポンチョが観覧には便利です"
+          ],
+          "crowd": "行列当日は午前10時から午後3時がもっとも混みます。午前8時前に境内を見てから、行列の出発に合わせて場所を取るのがよいでしょう。平日開催が多く、週末の祭りより落ち着いています。",
+          "whatToWear": "浴衣でも構いませんが、長く立って観覧するため、サンダルより底の平らな下駄かスニーカーが楽です。6月中旬は蒸し暑いので、汗を吸う生地を選んでください。",
+          "budget": "入場無料。屋台の食べ物は500〜1,000円ほど。有料観覧席は設けられません。"
+        }
       }
     },
     {
@@ -136,7 +176,47 @@
       "crowd": "당일 오후 3시부터 강변이 채워지기 시작해요. 200만 명이 몰리는 도쿄 최대 인파 행사 중 하나예요. 이동 시 도보 또는 자전거 활용을 권장하며, 아사쿠사 인근 지하철 역은 오후 4시부터 입출장 규제가 걸릴 수 있어요.",
       "whatToWear": "유카타 착용률이 매우 높은 행사예요. 7월 말 도쿄는 무더우니 속에 기능성 이너를 입는 것 추천. 귀가 시 발이 힘들 수 있으므로 게타보다 운동화 추천.",
       "budget": "무료 관람 가능. 유료 지정석 3,000~6,000엔. 유카타 렌탈 3,000~5,000엔.",
-      "officialUrl": "https://www.sumidagawa-hanabi.com/"
+      "officialUrl": "https://www.sumidagawa-hanabi.com/",
+      "i18n": {
+        "en": {
+          "name": "Sumidagawa Fireworks",
+          "dateLabel": "25 July, from 19:00",
+          "summary": "The king of Tokyo fireworks since the Edo period — 20,000 shells over the Sumida",
+          "highlights": [
+            "Originating in 1733, among the oldest firework displays in Japan",
+            "Site 1 (Sakurabashi) 9,350 shells, Site 2 (Komagatabashi) 10,650",
+            "About 20,000 shells across 90 minutes, fired from both sites"
+          ],
+          "tips": [
+            "For a free spot you need to arrive three or four hours early. Bring a mat, snacks and drinks",
+            "Watching from the Skytree observation deck is a different experience. Book online rather than buying on the day",
+            "Yukata rental near Asakusa Station runs ¥3,000–5,000. Rental shops are busy that day, so go early",
+            "After the finale, Asakusa and Honjo-azumabashi stations back up for over an hour. Waiting 30–60 minutes with food from a stall is easier than queueing"
+          ],
+          "crowd": "The riverbank starts filling from 3pm. One of Tokyo’s largest gatherings, drawing around two million people.",
+          "whatToWear": "A very high proportion of people wear yukata. Late July in Tokyo is severe, so a technical base layer underneath helps.",
+          "budget": "Free to watch. Paid reserved seats ¥3,000–6,000. Yukata rental ¥3,000–5,000."
+        },
+        "ja": {
+          "name": "隅田川花火大会",
+          "dateLabel": "7月25日 19:00〜",
+          "summary": "江戸から続く東京花火の王者、隅田川の2万発",
+          "highlights": [
+            "1733年に始まり、日本でもっとも古い花火大会のひとつ",
+            "第一会場（桜橋）9,350発、第二会場（駒形橋）10,650発",
+            "90分でおよそ2万発を二会場から打ち上げる"
+          ],
+          "tips": [
+            "無料の場所で見るには3〜4時間前の到着が必要です。レジャーシート・軽食・飲み物をご用意ください",
+            "スカイツリーの展望台から見下ろすのも違った体験です。当日券より事前のオンライン予約を",
+            "浴衣のレンタルは浅草駅周辺で3,000〜5,000円。当日は店も混むので午前中に着付けを",
+            "終了後、浅草駅・本所吾妻橋駅は1時間以上滞ります。屋台で何か食べながら30分〜1時間待つほうが楽です"
+          ],
+          "crowd": "当日は15時ごろから川沿いが埋まりはじめます。およそ200万人が集まる、東京でも最大規模の行事です。",
+          "whatToWear": "浴衣の方がとても多い行事です。7月末の東京は厳しい暑さなので、下に機能性インナーを着ると楽です。",
+          "budget": "観覧無料。有料指定席3,000〜6,000円。浴衣レンタル3,000〜5,000円。"
+        }
+      }
     },
     {
       "id": "tokyo-hanabi-02",
@@ -189,7 +269,47 @@
       "summary": "도쿄 동쪽 에도가와 강변을 물들이는 1.4만 발 여름 불꽃",
       "crowd": "8월 첫째 토요일 오후 4시 이후 강변이 채워지기 시작해요. 스미다가와 대비 여유로운 편이지만 불꽃 종료 후 역 혼잡은 피하기 어려워요.",
       "whatToWear": "8월 도쿄 여름 복장. 강변은 바람이 있어 스미다 대비 조금 시원해요. 돗자리 필수.",
-      "budget": "무료 관람 가능. 일부 유료 관람석 있음(수천 엔대)."
+      "budget": "무료 관람 가능. 일부 유료 관람석 있음(수천 엔대).",
+      "i18n": {
+        "en": {
+          "name": "Edogawa Fireworks",
+          "dateLabel": "First Saturday of August",
+          "summary": "14,000 shells over the river on Tokyo’s eastern edge",
+          "highlights": [
+            "About 14,000 shells, around 1.3 million spectators",
+            "Viewable from both the Tokyo and Chiba banks",
+            "Themed star-mine sequences"
+          ],
+          "tips": [
+            "Less crowded than Sumidagawa. If you want to watch for free, this is the smarter choice",
+            "Walkable from Edogawa Station on the Toei Shinjuku Line, or Motoyawata Station",
+            "Smoke can drift across the view depending on the wind — take the wind direction into account when choosing a spot",
+            "Arriving an hour ahead is often enough for a good spot, unlike Sumidagawa"
+          ],
+          "crowd": "The banks fill from about 4pm. More relaxed than Sumidagawa, though stations are congested afterwards.",
+          "whatToWear": "Ordinary August summer clothes. The riverside catches a breeze and is slightly cooler than Sumida. A mat is essential.",
+          "budget": "Free to watch. Some paid seating in the low thousands of yen."
+        },
+        "ja": {
+          "name": "江戸川花火大会",
+          "dateLabel": "8月第1土曜",
+          "summary": "東京の東、江戸川の河川敷を染める1万4千発",
+          "highlights": [
+            "およそ14,000発、来場者およそ130万人",
+            "東京・千葉の両岸から観覧できる",
+            "テーマ演出のスターマイン"
+          ],
+          "tips": [
+            "隅田川花火より混雑が少なめです。無料で見るならこちらが賢い選択です",
+            "都営新宿線の江戸川駅、または本八幡駅から徒歩で行けます",
+            "当日の風向きによっては煙が視界を遮ります。風向きを考えて場所を決めてください",
+            "1時間前の到着でもよい場所を確保できることが多く、隅田川ほど場所争いはありません"
+          ],
+          "crowd": "16時ごろから河川敷が埋まりはじめます。隅田川に比べると余裕がありますが、終了後の駅は混雑します。",
+          "whatToWear": "8月の東京の夏服で。河川敷は風があり隅田川より少し涼しく感じます。レジャーシートは必須です。",
+          "budget": "観覧無料。一部に有料観覧席あり（数千円台）。"
+        }
+      }
     },
     {
       "id": "tokyo-hanabi-03",
@@ -242,7 +362,45 @@
       "crowd": "스미다가와보다 규모가 작아 비교적 여유로운 편이에요. 유료석은 일찍 매진되므로 관심 있다면 사전 구매 필수.",
       "whatToWear": "8월 도쿄 여름 복장. 도심 행사이므로 유카타보다 세련된 여름 옷이 분위기에 잘 어울려요.",
       "budget": "무료 관람 가능. 유료석 3,000~8,000엔대. 인근 레스토랑 패키지 10,000엔~",
-      "officialUrl": "https://www.jinguhanabi.com/"
+      "officialUrl": "https://www.jinguhanabi.com/",
+      "i18n": {
+        "en": {
+          "name": "Jingu Gaien Fireworks",
+          "dateLabel": "Mid-August",
+          "summary": "A polished city-centre evening of fireworks over the shrine’s outer gardens",
+          "highlights": [
+            "Fireworks and a city skyline together, in the middle of Tokyo",
+            "Sequences choreographed to music",
+            "One of the largest displays held in central Tokyo"
+          ],
+          "tips": [
+            "Smaller than Sumidagawa or Edogawa, but the central-city setting is its own thing",
+            "Restaurants in Aoyama and Omotesando sell view-and-dinner packages — book ahead",
+            "Gaienmae is the nearest station but is heavily congested afterwards. Walking towards Akasaka-mitsuke avoids the worst"
+          ],
+          "crowd": "Smaller than Sumidagawa and correspondingly calmer. Paid seats sell out early, so buy ahead if you want one.",
+          "whatToWear": "August summer clothes. As a city-centre event, smart summer dress suits it better than yukata.",
+          "budget": "Free viewing available. Paid seats ¥3,000–8,000. Restaurant packages priced separately."
+        },
+        "ja": {
+          "name": "神宮外苑花火大会",
+          "dateLabel": "8月中旬",
+          "summary": "都心の外苑で楽しむ、洗練された東京の夏の夜",
+          "highlights": [
+            "都心のただ中で夜景と花火を一度に楽しめる",
+            "音楽に合わせた演出花火",
+            "都心で開かれる花火大会としては最大級"
+          ],
+          "tips": [
+            "隅田川や江戸川より規模は小さいものの、都心のただ中という雰囲気が独特です",
+            "青山・表参道のレストランでは眺めと食事のセットがあります。事前予約をおすすめします",
+            "外苑前駅がもっとも近いですが終了後は大変混みます。赤坂見附方面へ少し歩くと混雑を避けられます"
+          ],
+          "crowd": "隅田川より規模が小さいぶん落ち着いています。有料席は早く売り切れるので、希望があれば事前購入を。",
+          "whatToWear": "8月の夏服で。都心の行事なので、浴衣より洗練された夏服のほうが雰囲気に合います。",
+          "budget": "観覧無料。有料席3,000〜8,000円台。周辺レストランのセットは別料金。"
+        }
+      }
     },
     {
       "id": "tokyo-matsuri-02",
@@ -312,6 +470,46 @@
         "majorLabel": "본 마츠리",
         "minorLabel": "레이타이사이",
         "majorNote": "물을 끼얹으며 미코시를 메는 대규모 행렬"
+      },
+      "i18n": {
+        "en": {
+          "name": "Fukagawa Hachiman Matsuri",
+          "dateLabel": "Around 15 August",
+          "summary": "Tokyo’s most physical festival — water thrown over the bearers, once every three years",
+          "highlights": [
+            "One of the three great festivals of Edo",
+            "The full festival runs once every three years",
+            "The \"water-throwing festival\": spectators douse the procession",
+            "Around 120 mikoshi make the procession"
+          ],
+          "tips": [
+            "When the water goes up it reaches tens of metres — bring a waterproof bag and a change of clothes",
+            "The procession starts at 6am, and the water scene at Eitaibashi happens in the morning. Do not sleep in",
+            "Monzen-nakacho Station is extremely crowded that day. Cycling in, or staying nearby, is easier than the subway"
+          ],
+          "crowd": "On 15 August the Monzen-nakacho area is extremely crowded. Between 5am and 8am is the most bearable window. Afternoons are the worst.",
+          "whatToWear": "Expect to get soaked. Light shorts and a t-shirt with sandals or waterproof shoes. Yukata is a poor choice here.",
+          "budget": "Free to enter. Street food ¥500–1,200. No paid seating."
+        },
+        "ja": {
+          "name": "深川八幡祭り",
+          "dateLabel": "8月15日前後",
+          "summary": "3年に一度、水を浴びながら担ぐ東京随一の迫力の祭り",
+          "highlights": [
+            "江戸三大祭のひとつ",
+            "本祭りは3年に一度",
+            "担ぎ手に水を浴びせる「水掛け祭り」",
+            "120基ほどの神輿が渡御する"
+          ],
+          "tips": [
+            "水が上がると数十メートル先まで飛びます。防水バッグと着替えを必ずご用意ください",
+            "行列は午前6時から始まります。永代橋の水掛けは午前中なので寝坊は禁物です",
+            "門前仲町駅は当日きわめて混雑します。地下鉄より自転車か近隣の宿泊が楽です"
+          ],
+          "crowd": "8月15日当日は門前仲町一帯がきわめて混雑します。午前5時から8時がいくらか楽な時間帯です。午後がもっとも混みます。",
+          "whatToWear": "濡れる前提で。軽い短パンとTシャツに、サンダルか防水の靴を。浴衣は向きません。",
+          "budget": "入場無料。屋台の食べ物は500〜1,200円。有料観覧席はありません。"
+        }
       }
     },
     {
@@ -378,7 +576,55 @@
       "crowd": "양일 모두 100만 명 이상이 방문하는 초대형 축제예요. 저녁 7~9시가 피크. 고엔지역은 귀가 시 극도로 혼잡하므로 공연 종료 30분 전에 자리를 떠서 인근 카페에서 혼잡이 빠질 때까지 기다리는 것을 추천해요.",
       "whatToWear": "유카타 입고 참가 가능하며 오히려 분위기에 잘 어울려요. 장시간 걸어다니므로 조리(게타)보다 운동화 권장. 8월 도쿄는 밤에도 30도 가까이 되니 얇은 소재 유카타가 좋아요.",
       "budget": "무료 관람 가능. 유료 지정석 2,000~3,500엔. 포장마차 음식 500~1,000엔.",
-      "officialUrl": "https://koenji-awa.com/"
+      "officialUrl": "https://koenji-awa.com/",
+      "i18n": {
+        "en": {
+          "name": "Koenji Awa Odori",
+          "dateLabel": "22–23 August",
+          "summary": "A fierce night of Awa Odori dancing through Tokyo in midsummer",
+          "highlights": [
+            "Tokushima’s Awa Odori, carried on in a Tokyo form",
+            "Over 10,000 dancers and around 600,000 spectators",
+            "Street performances by seasoned teams (ren)"
+          ],
+          "tips": [
+            "The dancing is at its best between 7pm and 10pm. Arriving around 5pm and starting with the food stalls is a good route",
+            "Four routes run at once around Koenji Station — move between them rather than staying on one",
+            "Paid seats sell out weeks ahead on the official site. Free viewing works well, but a seat is far more comfortable",
+            "Both 22 and 23 August. The final day draws bigger crowds and has more of a finale feel"
+          ],
+          "crowd": "Over a million visitors across the two days. Peak is 7–9pm. Koenji Station is extremely congested on the way home.",
+          "whatToWear": "Yukata is welcome and suits the occasion. You will walk a lot, so trainers beat geta.",
+          "budget": "Free to watch. Reserved seats ¥2,000–3,500. Street food from around ¥500."
+        },
+        "ja": {
+          "name": "高円寺阿波おどり",
+          "dateLabel": "8月22日〜23日",
+          "summary": "真夏の東京の夜を熱くする阿波おどり",
+          "highlights": [
+            "徳島の阿波おどりを東京のかたちで受け継ぐ",
+            "踊り手1万人以上、観客およそ60万人",
+            "実力ある連による街なかの演舞"
+          ],
+          "tips": [
+            "演舞は19時から22時がもっとも見応えがあります。17時ごろに着いて屋台から楽しむ道順がおすすめです",
+            "高円寺駅周辺の4つの演舞場で同時に行われます。ひとつに留まらず移動してご覧ください",
+            "有料席は公式サイトで数週間前に売り切れます。無料でも十分楽しめますが、席があるとかなり楽です",
+            "8月22日・23日の二日間。最終日のほうが人出が多く、フィナーレの空気があります"
+          ],
+          "crowd": "二日間で100万人以上が訪れる大規模な祭りです。ピークは19〜21時。帰りの高円寺駅はきわめて混雑します。",
+          "whatToWear": "浴衣での参加も歓迎で、むしろ雰囲気によく合います。長く歩くので下駄よりスニーカーが楽です。",
+          "budget": "観覧無料。有料指定席2,000〜3,500円。屋台の食べ物は500円ほどから。"
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Tokyo Summer Festivals & Fireworks"
+    },
+    "ja": {
+      "title": "東京の夏祭り・花火"
+    }
+  }
 }

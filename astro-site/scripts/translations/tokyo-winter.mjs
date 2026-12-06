@@ -1,0 +1,50 @@
+/** 도쿄 겨울 가이드 번역 */
+export const guide = {
+  en: { title: 'Tokyo Winter Lights & Events' },
+  ja: { title: '東京の冬・イルミネーション' },
+};
+
+export const events = {
+  'marunouchi-illumination': {
+    en: { name: 'Marunouchi Illumination', dateLabel: 'Mid-November – mid-February',
+      summary: 'Champagne gold along the avenue behind Tokyo Station',
+      highlights: ['About 1.2km of street trees lit in a single champagne-gold tone',
+        'Runs to mid-February, so it covers the whole winter',
+        'Pairs well with the floodlit Marunouchi facade of Tokyo Station'],
+      tips: ['See the station facade from the Marunouchi plaza first, then walk into Nakadori',
+        'Weekday evenings are busy too, but the street is wide enough to walk comfortably'] },
+    ja: { name: '丸の内イルミネーション', dateLabel: '11月中旬〜2月中旬',
+      summary: '東京駅前の並木をシャンパンゴールドに染める都心の代表的なイルミネーション',
+      highlights: ['約1.2kmの並木をシャンパンゴールドの一色で統一して点灯',
+        '2月中旬まで続き、冬のあいだずっと見られる',
+        '東京駅丸の内駅舎のライトアップと合わせて見るとよい'],
+      tips: ['丸の内広場から駅舎を眺めてから仲通りに入る順路がおすすめです',
+        '平日の夜も人は多いですが、道幅が広く歩きにくいほどではありません'] },
+  },
+  'roppongi-keyakizaka': {
+    en: { name: 'Roppongi Keyakizaka Illumination', dateLabel: 'Mid-November – late December',
+      summary: 'Tokyo’s best-known winter photograph, with Tokyo Tower at the end of the street',
+      highlights: ['Tokyo Tower sits at the foot of the sloping avenue — the composition is unique to this spot',
+        'Blue and white lights together give it a distinctly cold-season feel'],
+      tips: ['Look down the hill from the upper end to get Tokyo Tower in frame',
+        'A queue forms at the photo spot on weekend evenings; weekdays are easier'] },
+    ja: { name: '六本木けやき坂イルミネーション', dateLabel: '11月中旬〜12月下旬',
+      summary: '東京タワーを背にした、東京でもっとも知られた冬の撮影地',
+      highlights: ['下り坂の並木の先に東京タワーが収まる構図は、ここならではのもの',
+        '青と白を混ぜた灯りが冬らしい空気をつくる'],
+      tips: ['坂の上から下を向いて見ると東京タワーが一緒に収まります',
+        '週末の夜は撮影場所に列ができます。平日のほうがゆとりがあります'] },
+  },
+  'tokyo-midtown-illumination': {
+    en: { name: 'Tokyo Midtown Illumination', dateLabel: 'Mid-November – 25 December',
+      summary: 'A staged illumination that uses the whole lawn as a set',
+      highlights: ['The theme changes each year and the whole lawn is treated as a stage',
+        'Within walking distance of Roppongi Keyakizaka, so the two go together'],
+      tips: ['It often ends on Christmas Day, so check the dates if visiting in late December'] },
+    ja: { name: '東京ミッドタウン イルミネーション', dateLabel: '11月中旬〜12月25日',
+      summary: '芝生広場全体を舞台のように使う大型の演出型イルミネーション',
+      highlights: ['毎年テーマを変え、広場全体を舞台のように演出する',
+        '六本木けやき坂から歩ける距離なので合わせてまわれる'],
+      tips: ['クリスマスで終了する年が多いため、12月下旬の訪問は期間をご確認ください'] },
+  },
+};
