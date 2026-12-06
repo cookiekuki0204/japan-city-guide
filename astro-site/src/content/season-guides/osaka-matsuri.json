@@ -56,7 +56,51 @@
       "summary": "오사카 여름의 시작을 알리는 가장 오래된 러브신 마츠리",
       "crowd": "도쿄·교토 주요 마츠리에 비해 관광객이 적어 비교적 여유로워요. 저녁 5~7시가 가장 활기차요.",
       "whatToWear": "참배객이 많으므로 유카타도 자연스러워요. 6월 말~7월 초 오사카는 장마와 더위가 겹치므로 얇은 소재 권장.",
-      "budget": "입장 무료. 오마모리·에마 등 500~1,000엔대."
+      "budget": "입장 무료. 오마모리·에마 등 500~1,000엔대.",
+      "i18n": {
+        "en": {
+          "name": "Aizen Matsuri",
+          "dateLabel": "30 June – 2 July",
+          "scale": "Medium",
+          "summary": "The oldest of Osaka’s love-themed festivals, opening the city’s summer",
+          "highlights": [
+            "The curtain-raiser on Osaka’s summer festivals",
+            "Dedicated to Aizen Myo-o, deity of love and marriage",
+            "The hoekago palanquin procession",
+            "A yukata parade"
+          ],
+          "tips": [
+            "The deity here is one of love and connection. Visiting alone or as a couple is said to lead to a good match",
+            "It runs 30 June to 2 July, with the palanquin procession on the final day",
+            "Ten minutes on foot from either JR or subway Tennoji Station",
+            "The Aizen omamori charms sold in the grounds are a popular souvenir"
+          ],
+          "crowd": "Fewer tourists than the big Tokyo and Kyoto festivals, so it stays relatively easy. Liveliest between 5pm and 7pm.",
+          "whatToWear": "Plenty of worshippers, so yukata fits in naturally. Late June and early July in Osaka combine rain and heat — choose light fabric.",
+          "budget": "Free to enter. Charms and votive plaques ¥500–1,000."
+        },
+        "ja": {
+          "name": "愛染まつり",
+          "dateLabel": "6月30日〜7月2日",
+          "scale": "中規模",
+          "summary": "大阪の夏の始まりを告げる、もっとも古い愛の祭り",
+          "highlights": [
+            "大阪の夏祭りの幕開け",
+            "縁結びの神・愛染明王をまつる",
+            "宝恵駕籠（ほえかご）の行列",
+            "浴衣の女性たちのパレード"
+          ],
+          "tips": [
+            "縁を結ぶ神さまをまつる行事です。ひとりでも恋人とでも、参拝するとよい縁がつながるといわれます",
+            "6月30日から7月2日の三日間。最終日に宝恵駕籠の行列が行われます",
+            "JR・地下鉄いずれの天王寺駅からも徒歩10分です",
+            "境内で売られる愛染のお守りは人気のおみやげです"
+          ],
+          "crowd": "東京や京都の大きな祭りに比べて観光客が少なく、比較的ゆったりしています。17時から19時がもっとも賑わいます。",
+          "whatToWear": "参拝の方が多く、浴衣でも自然です。6月末から7月初めの大阪は梅雨と暑さが重なるので、薄い生地をおすすめします。",
+          "budget": "入場無料。お守り・絵馬などは500〜1,000円台。"
+        }
+      }
     },
     {
       "id": "osaka-hanabi-01",
@@ -109,7 +153,45 @@
       "crowd": "텐진 마츠리 당일(7/25) 오사카 전체가 혼잡해요. 귀가 시 지하철은 한 시간 이상 대기가 예상되므로 미리 숙소 방향 이동 루트를 계획하세요.",
       "whatToWear": "7월 말 오사카는 극도로 더워요. 얇은 옷과 부채·소형 선풍기 필수.",
       "budget": "무료 관람 가능. 유료 유람선 수만 엔. 포장마차 500~1,000엔.",
-      "officialUrl": "https://www.tenjinmatsuri.com/"
+      "officialUrl": "https://www.tenjinmatsuri.com/",
+      "i18n": {
+        "en": {
+          "name": "Tenjin Matsuri Dedicatory Fireworks",
+          "dateLabel": "25 July, from 19:30",
+          "summary": "The climax of Tenjin Matsuri — fireworks over the boats on the river",
+          "highlights": [
+            "5,000 shells, doubled in the surface of the Okawa",
+            "Paid boat seating (funaasobi) available",
+            "Runs at the same time as the land and boat processions"
+          ],
+          "tips": [
+            "This is not a standalone display but part of Tenjin Matsuri. Watching it with the boat procession is how you see what it is",
+            "It is central Osaka, so buildings can block the view. Find an open stretch of riverside first",
+            "If you can get onto a paid pleasure boat, you watch from the water"
+          ],
+          "crowd": "All of Osaka is congested on 25 July. Subway waits of over an hour are likely afterwards — plan your route back in advance.",
+          "whatToWear": "Late July in Osaka is severe. Light clothes, a fan and a handheld cooler are essential.",
+          "budget": "Free to watch. Pleasure boats in the tens of thousands of yen. Street food ¥500–1,000."
+        },
+        "ja": {
+          "name": "天神祭奉納花火",
+          "dateLabel": "7月25日 19:30〜",
+          "summary": "天神祭のクライマックス、川の船の上に上がる奉納花火",
+          "highlights": [
+            "大川の水面に映る5,000発",
+            "船上の特別席（船遊び）あり",
+            "陸渡御・船渡御と同時に進行する"
+          ],
+          "tips": [
+            "単独の花火大会ではなく天神祭の奉納行事です。船渡御とあわせて見るのが、この花火の本当の姿です",
+            "大阪の中心部のためビルに遮られることがあります。開けた川沿いをあらかじめ確かめてください",
+            "有料の遊覧船に乗れれば、川の上から直に楽しめます"
+          ],
+          "crowd": "7月25日は大阪全体が混雑します。帰りの地下鉄は1時間以上待つことが見込まれるため、宿までの経路を前もって決めておいてください。",
+          "whatToWear": "7月末の大阪は厳しい暑さです。薄着に扇子や携帯扇風機が欠かせません。",
+          "budget": "観覧無料。遊覧船は数万円。屋台は500〜1,000円。"
+        }
+      }
     },
     {
       "id": "osaka-matsuri-01",
@@ -176,7 +258,51 @@
       "crowd": "7/25 오후 6시 이후 극도로 혼잡해요. 불꽃이 끝나는 밤 10시 전후 귀가 러시가 심각하니 불꽃 종료 20분 전 자리를 뜨거나, 끝난 후 인근 술집에서 1시간 정도 기다리는 것을 추천해요.",
       "whatToWear": "7월 말 오사카는 극도로 덥고 습해요. 유카타를 입는다면 흡습속건 소재를 추천해요. 강변은 저녁에도 더우니 부채·소형 선풍기 필수.",
       "budget": "입장 무료. 유료 선상 관람 티켓 10,000~30,000엔(선박 등급에 따라 다름). 포장마차 음식 500~1,000엔.",
-      "officialUrl": "https://www.tenjinmatsuri.com/"
+      "officialUrl": "https://www.tenjinmatsuri.com/",
+      "i18n": {
+        "en": {
+          "name": "Tenjin Matsuri",
+          "dateLabel": "24–25 July",
+          "scale": "Large",
+          "summary": "The largest of Osaka’s three great festivals — a procession on the river",
+          "highlights": [
+            "One of the three great festivals of Japan",
+            "A land procession of 3,000 people (rikutogyo)",
+            "A boat procession of more than 100 vessels (funatogyo)",
+            "Dedicatory fireworks over the Okawa at the same time"
+          ],
+          "tips": [
+            "The boat procession and the fireworks run together on the evening of 25 July — take a riverside spot before 4pm",
+            "A ticket for one of the paid pleasure boats puts you on the water among the procession. They sell out weeks ahead",
+            "24 July is the eve, and much quieter. If you only want the stalls and the atmosphere near the shrine, that is the easier day",
+            "Convenience stores around Temmabashi Station are packed from midday with locals buying food in advance"
+          ],
+          "crowd": "Extremely crowded after 6pm on 25 July. The rush home around 10pm is severe — either leave 20 minutes before the finale or wait it out.",
+          "whatToWear": "Late July in Osaka is extremely hot and humid. If you wear yukata, choose a quick-drying fabric. The riverside stays warm into the evening.",
+          "budget": "Free to attend. Boat viewing tickets ¥10,000–30,000 depending on the vessel. Street food from ¥500."
+        },
+        "ja": {
+          "name": "天神祭",
+          "dateLabel": "7月24日〜25日",
+          "scale": "大規模",
+          "summary": "大阪三大祭のなかで最大、川の上を進む華やかな行列",
+          "highlights": [
+            "日本三大祭のひとつ",
+            "3,000人の陸渡御（りくとぎょ）",
+            "100隻を超える船渡御（ふなとぎょ）",
+            "大川の奉納花火が同時に行われる"
+          ],
+          "tips": [
+            "7月25日の夕方は船渡御と奉納花火が同時に進むため、16時までに川沿いの場所を取ることをおすすめします",
+            "有料の遊覧船のチケットがあれば、川の上から行列と花火を直に楽しめます。数週間前に売り切れます",
+            "7月24日は宵宮で比較的すいています。神社まわりの屋台と雰囲気だけなら、この日のほうがゆとりがあります",
+            "天満橋駅まわりのコンビニは、昼から買い出しの地元の方で混み合います"
+          ],
+          "crowd": "7月25日の18時以降はきわめて混雑します。花火の終わる22時前後の帰宅ラッシュが激しいため、終了20分前に離れるか、落ち着くまで待つのがよいです。",
+          "whatToWear": "7月末の大阪はきわめて蒸し暑くなります。浴衣なら吸湿速乾の生地を。川沿いも夕方まで暑さが残ります。",
+          "budget": "入場無料。船上観覧チケットは10,000〜30,000円（船の等級による）。屋台は500円ほどから。"
+        }
+      }
     },
     {
       "id": "osaka-hanabi-02",
@@ -229,7 +355,47 @@
       "summary": "요도가와 강변에서 즐기는 오사카 시민 최애 여름 불꽃",
       "crowd": "텐진 불꽃보다 덜 붐비는 편이지만 당일 강변은 상당히 혼잡해요.",
       "whatToWear": "8월 오사카 여름 복장. 강변 장시간 착석이므로 돗자리 필수.",
-      "budget": "무료 관람 가능. 일부 유료 관람석 있음."
+      "budget": "무료 관람 가능. 일부 유료 관람석 있음.",
+      "i18n": {
+        "en": {
+          "name": "Naniwa Yodogawa Fireworks",
+          "dateLabel": "August (confirm the date each year)",
+          "summary": "The display Osaka locals are fondest of, on the banks of the Yodo",
+          "highlights": [
+            "About 10,000 shells",
+            "A Niagara curtain of fire poured from the bridge",
+            "Viewable from both banks of the Yodo"
+          ],
+          "tips": [
+            "For people who live in Osaka this feels more like the neighbourhood display than Tenjin does",
+            "Ten thousand shells, but many low star-mine volleys, which makes it feel close",
+            "The riverside near the Hanshin line is known as the best free viewing",
+            "An August event — confirm the date before you go"
+          ],
+          "crowd": "Less crowded than the Tenjin fireworks, though the banks still fill up considerably on the day.",
+          "whatToWear": "August summer clothes. You will sit on the bank for a long stretch, so a mat is essential.",
+          "budget": "Free to watch. Some paid seating available."
+        },
+        "ja": {
+          "name": "なにわ淀川花火大会",
+          "dateLabel": "8月（日程は毎年ご確認ください）",
+          "summary": "淀川の河川敷で楽しむ、大阪の人がいちばん親しむ夏の花火",
+          "highlights": [
+            "およそ10,000発",
+            "橋から流れ落ちるナイアガラ",
+            "淀川の両岸から見られる"
+          ],
+          "tips": [
+            "大阪に暮らす人にとっては、天神祭より身近な「町の花火」という感覚の行事です",
+            "1万発ですが低く広がるスターマインの連発が多く、迫力があります",
+            "阪神電車の沿線に近い河川敷が観覧の穴場として知られています",
+            "8月の行事です。日付を確かめてからお出かけください"
+          ],
+          "crowd": "天神祭の花火よりは混みませんが、当日の河川敷はかなり混雑します。",
+          "whatToWear": "8月の夏服で。河川敷に長く座るのでレジャーシートが欠かせません。",
+          "budget": "観覧無料。一部に有料観覧席あり。"
+        }
+      }
     },
     {
       "id": "osaka-hanabi-03",
@@ -282,7 +448,47 @@
       "summary": "일본 최다 12만 발, 비교 자체가 불가능한 PL 불꽃의 스케일",
       "crowd": "도미타바야시 일대 전체가 혼잡해요. 대중교통 이용을 강력 권장. 자동차 진입은 거의 불가.",
       "whatToWear": "8/1은 더워요. 가볍고 통기성 좋은 복장과 부채 필수.",
-      "budget": "일반인 무료 원경 관람. 인근 음식·음료 예산만 준비하면 돼요."
+      "budget": "일반인 무료 원경 관람. 인근 음식·음료 예산만 준비하면 돼요.",
+      "i18n": {
+        "en": {
+          "name": "PL Fireworks Art",
+          "dateLabel": "1 August, from 20:00",
+          "summary": "Japan’s largest at 120,000 shells — a scale that resists comparison",
+          "highlights": [
+            "About 120,000 shells in a single hour — the largest in Japan",
+            "Held every 1 August as the founding anniversary of the PL religious order",
+            "Distinctive themed sequences; extremely crowded, so arrive early"
+          ],
+          "tips": [
+            "This is a religious event of the PL order. Entry to the grounds is in principle restricted without an introduction from a member. For general visitors, watching from a lookout in Tondabayashi or from a distance is the realistic option",
+            "Walkable from Kintetsu Tondabayashi Station",
+            "The peak of the 120,000 shells falls between 8pm and 9pm. Gauging the scale deliberately from a distance is its own experience",
+            "Many locals buy food at nearby shops and watch from an open spot further out"
+          ],
+          "crowd": "The whole Tondabayashi area is congested. Public transport is strongly advised; arriving by car is close to impossible.",
+          "whatToWear": "1 August is hot. Light, breathable clothes and a fan.",
+          "budget": "Free to watch from a distance. Budget only for food and drink nearby."
+        },
+        "ja": {
+          "name": "PL花火芸術",
+          "dateLabel": "8月1日 20:00〜",
+          "summary": "日本最多の12万発、比べようのないPL花火の規模",
+          "highlights": [
+            "1時間でおよそ120,000発 — 日本最大規模",
+            "PL教団の創立記念行事として毎年8月1日に開催",
+            "独創的なテーマ演出。大変混雑するため早めの到着を"
+          ],
+          "tips": [
+            "PL教団の宗教行事です。会場での観覧は信者の方の紹介がないと原則として制限されます。一般の方は富田林市内の展望地や遠景からの観覧が現実的です",
+            "近鉄富田林駅から徒歩で行けます",
+            "12万発の山場は20時から21時のあいだです。あえて遠くから規模を感じるのも違った体験になります",
+            "近くの店で食べ物を買い、少し離れた場所から眺める地元の方が多くいます"
+          ],
+          "crowd": "富田林一帯が混雑します。公共交通のご利用を強くおすすめします。車での進入はほぼ不可能です。",
+          "whatToWear": "8月1日は暑くなります。軽く通気性のよい服装と扇子を。",
+          "budget": "遠景からの観覧は無料。近くでの飲食の予算だけご用意ください。"
+        }
+      }
     },
     {
       "id": "osaka-matsuri-03",
@@ -340,7 +546,57 @@
       "crowd": "본 마츠리 날 낮 12시~오후 5시가 가장 혼잡해요. 오전 중 이동해서 자리를 잡는 것을 추천해요.",
       "whatToWear": "9월이지만 오사카는 여전히 더워요. 가볍고 기동성 있는 복장 권장. 단지리 달리는 구간 근처에서는 물건이 튈 수 있으므로 안전에 주의.",
       "budget": "입장 무료. 유료 지정석 있음(수천 엔대). 포장마차 500~1,000엔.",
-      "officialUrl": "https://www.city.kishiwada.osaka.jp/soshiki/68/danjiri.html"
+      "officialUrl": "https://www.city.kishiwada.osaka.jp/soshiki/68/danjiri.html",
+      "i18n": {
+        "en": {
+          "name": "Kishiwada Danjiri Matsuri",
+          "dateLabel": "Third weekend of September",
+          "scale": "Large",
+          "summary": "Huge wooden floats run at speed — Kishiwada’s fiercest festival",
+          "highlights": [
+            "Four hundred years of hauling wooden floats at a run",
+            "Yarimawashi — turning a corner at full speed — is the spectacle",
+            "An Intangible Folk Cultural Property of Osaka Prefecture"
+          ],
+          "tips": [
+            "Yarimawashi, the high-speed corner turn, is the highlight. Take a position at a corner on the main route",
+            "Standing outside the marked areas while the floats run is genuinely dangerous. Follow the marshals",
+            "The main festival falls on a September weekend, but confirm the dates each year",
+            "Five minutes on foot from Nankai Kishiwada Station"
+          ],
+          "crowd": "Busiest from noon to 5pm on the main day. Arriving in the morning to take a position is advisable.",
+          "whatToWear": "September in Osaka is still hot. Light clothes you can move in. Things can fly near the running route.",
+          "budget": "Free to attend. Paid seating available in the low thousands of yen. Street food ¥500–1,000."
+        },
+        "ja": {
+          "name": "岸和田だんじり祭",
+          "dateLabel": "9月第3土・日",
+          "scale": "大規模",
+          "summary": "巨大な地車が走り抜ける、迫力のある岸和田最大の祭り",
+          "highlights": [
+            "400年にわたり地車を走らせてきた祭り",
+            "全速力で角を曲がる「やりまわし」が見どころ",
+            "大阪府の無形民俗文化財"
+          ],
+          "tips": [
+            "やりまわし（高速の方向転換）がこの祭りの見どころです。本ルートの角に場所を取ってください",
+            "地車が走っているあいだに指定区域の外へ出るのはたいへん危険です。係員の指示に必ず従ってください",
+            "本祭りは9月の土日ですが、日付は毎年ご確認ください",
+            "南海岸和田駅から徒歩5分です"
+          ],
+          "crowd": "本祭りの日は12時から17時がもっとも混雑します。午前中に移動して場所を取ることをおすすめします。",
+          "whatToWear": "9月でも大阪はまだ暑く、軽くて動きやすい服装をおすすめします。地車が走る区間の近くでは物が飛ぶことがあります。",
+          "budget": "入場無料。有料指定席あり（数千円台）。屋台は500〜1,000円。"
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Osaka Summer Festivals & Fireworks"
+    },
+    "ja": {
+      "title": "大阪の夏祭り・花火"
+    }
+  }
 }

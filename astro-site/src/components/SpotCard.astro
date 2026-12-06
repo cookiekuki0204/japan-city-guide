@@ -75,6 +75,12 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
     />
   )}
 
+  {spot.credit && (
+    <p class="px-6 pt-2 text-right text-[10px] text-ink-400">
+      📷 {spot.credit.photographer} / {spot.credit.source}
+    </p>
+  )}
+
   <div class="p-6 sm:p-7">
     <div class="flex flex-wrap items-center gap-2">
       <span class="rounded-full px-3 py-1 text-[11px] font-black" style={`background:${accent}1a;color:${accent}`}>

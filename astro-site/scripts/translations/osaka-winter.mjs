@@ -1,0 +1,52 @@
+/** 오사카 겨울 가이드 번역 */
+export const guide = {
+  en: { title: 'Osaka Winter Lights & Events' },
+  ja: { title: '大阪の冬・イルミネーション' },
+};
+
+export const events = {
+  'osaka-hikari-renaissance': {
+    en: { name: 'Osaka Hikari Renaissance', dateLabel: 'Mid–late December',
+      summary: 'A festival of light built around projection mapping onto the Central Public Hall',
+      highlights: ['Video is projected across the whole facade of the Central Public Hall, an Important Cultural Property',
+        'Light tunnels and food stalls run along the Nakanoshima riverside',
+        'It overlaps with the Midosuji Illumination, so the two can be seen together'],
+      tips: ['The projection mapping runs at set times — check the schedule so you do not arrive between showings',
+        'View it from across the river to take in the whole front of the hall'] },
+    ja: { name: '大阪・光の饗宴 光のルネサンス', dateLabel: '12月中旬〜12月下旬',
+      summary: '中央公会堂の壁面をスクリーンにしたプロジェクションマッピングが中心の光の祭典',
+      highlights: ['重要文化財である中央公会堂の外壁全体に映像を投影する',
+        '中之島の川沿いに光のトンネルと屋台が続く',
+        '御堂筋イルミネーションと同じ時期で、あわせて楽しめる'],
+      tips: ['プロジェクションマッピングは決まった時刻に上映されます。時間表を確かめて行くと無駄足になりません',
+        '川の向こう岸から見ると公会堂の正面が一望できます'] },
+  },
+  'midosuji-illumination': {
+    en: { name: 'Midosuji Illumination', dateLabel: 'Early November – end of December',
+      summary: 'The ginkgo along Osaka’s main north–south avenue, lit end to end',
+      highlights: ['About 4km of street trees lit continuously from Umeda to Namba',
+        'The colour changes by section, so the mood shifts as you walk'],
+      tips: ['Walking the full length takes over an hour. The Shinsaibashi–Namba section alone is enough'] },
+    ja: { name: '御堂筋イルミネーション', dateLabel: '11月初旬〜12月末',
+      summary: '大阪を南北に貫く大通りのいちょうを端から端まで灯す',
+      highlights: ['梅田から難波まで約4kmの並木を連続して点灯する',
+        '区間ごとに色が変わり、歩くにつれて雰囲気が移る'],
+      tips: ['全区間を歩くと1時間を超えます。心斎橋〜難波の区間だけでも十分です'] },
+  },
+  'osaka-hatsumode': {
+    en: { name: 'Sumiyoshi Taisha Hatsumode', dateLabel: '1–3 January',
+      summary: 'The largest New Year shrine visit in Kansai',
+      highlights: ['Over two million people across the first three days of the year — the biggest hatsumode site in Kansai',
+        'Crossing the steep arched Sorihashi bridge to pray is what the shrine is known for'],
+      tips: ['Dawn on 1 January is the busiest. To avoid the worst, go on the afternoon of 3 January',
+        'Entry to the approach is restricted at certain times'],
+      crowd: 'Over the first three days of the year, reaching the hall of worship can take more than an hour.' },
+    ja: { name: '住吉大社 初詣', dateLabel: '1月1日〜1月3日',
+      summary: '関西最大規模の初詣',
+      highlights: ['正月三が日で200万人以上が訪れる、関西最大の初詣の名所',
+        '反り橋（太鼓橋）を渡って参拝するのがこの社の象徴'],
+      tips: ['1月1日の未明がもっとも混みます。混雑を避けるなら1月3日の昼がよいです',
+        '参道への進入に入場規制がかかる時間帯があります'],
+      crowd: '正月三が日は参拝まで1時間以上かかることがあります。' },
+  },
+};

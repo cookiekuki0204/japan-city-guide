@@ -39,6 +39,10 @@ const eaterySchema = z.object({
 });
 
 const spotSchema = z.object({
+  /** 외부에서 받은 사진의 출처 */
+  credit: z
+    .object({ photographer: z.string(), source: z.string(), url: z.string().url().optional() })
+    .optional(),
   /** 언어별 번역. 없는 필드는 한국어 원문으로 떨어진다 */
   i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   id: z.string(),
