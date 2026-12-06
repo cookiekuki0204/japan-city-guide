@@ -95,7 +95,37 @@
           "score": "4.0",
           "mapQuery": "永観堂 茶店"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Philosopher’s Path",
+          "area": "Sakyo",
+          "tagline": "A tunnel of blossom along the canal",
+          "description": "About 2km of canal path running from Ginkakuji down towards Nanzenji. It takes its name from the philosopher Kitaro Nishida, who walked it while he thought.",
+          "tips": [
+            "Come before 7am if you want the canal without people in the frame",
+            "Say hello to the stray cats that turn up along the way",
+            "Starting at the Ginkakuji end and walking down towards Nanzenji is the easier direction"
+          ],
+          "station": "Ginkakuji-michi (bus)",
+          "vibe": "Contemplative",
+          "crowd": "Very busy"
+        },
+        "ja": {
+          "name": "哲学の道",
+          "area": "左京区",
+          "tagline": "疏水沿いに続く桜のトンネル",
+          "description": "銀閣寺から南禅寺のあたりまで続く約2kmの疏水沿いの道。哲学者・西田幾多郎がこの道を歩きながら思索にふけったことから名づけられました。",
+          "tips": [
+            "人の写り込まない疏水を撮るなら朝7時前にお越しください",
+            "道のところどころに現れる猫たちにも挨拶を",
+            "銀閣寺側から南禅寺の方へ下る順路がいちばん歩きやすいです"
+          ],
+          "station": "銀閣寺道（バス）",
+          "vibe": "思索的",
+          "crowd": "非常に混雑"
+        }
+      }
     },
     {
       "id": "kiyomizu",
@@ -174,7 +204,37 @@
           "score": "4.2",
           "mapQuery": "湯豆腐 噴水"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Kiyomizu-dera",
+          "area": "Higashiyama",
+          "tagline": "A sea of pink below the cliff-side stage",
+          "description": "A UNESCO World Heritage site, known for a wooden stage built without a single nail. In spring 1,500 cherry trees wrap around the temple.",
+          "tips": [
+            "Check the dates of the special evening opening — the blue light at night against the blossom is remarkable",
+            "Linking it with the Ninenzaka and Sannenzaka lanes makes the best route, but there are many steps, so wear comfortable shoes",
+            "Areas open only in spring change each year; check the boards on site"
+          ],
+          "station": "Kiyomizu-michi (bus)",
+          "vibe": "Grand",
+          "crowd": "Extremely busy"
+        },
+        "ja": {
+          "name": "清水寺",
+          "area": "東山",
+          "tagline": "崖の上の舞台から見下ろす桜の海",
+          "description": "ユネスコ世界文化遺産。釘を一本も使わずに建てられた木造の舞台で知られます。春には1,500本の桜が境内を包みます。",
+          "tips": [
+            "夜間特別拝観の期間をご確認ください。夜の青い光と桜が重なる眺めは格別です",
+            "二年坂・三年坂とあわせて歩く順路が最良ですが、階段が多いので歩きやすい靴でお越しください",
+            "春だけ公開される区域は年ごとに変わります。現地の案内板をご確認ください"
+          ],
+          "station": "清水道（バス）",
+          "vibe": "壮大",
+          "crowd": "極めて混雑"
+        }
+      }
     },
     {
       "id": "arashiyama",
@@ -253,7 +313,37 @@
           "score": "4.5",
           "mapQuery": "우나기 히로카와"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Togetsukyo & Kameyama Park",
+          "area": "Arashiyama",
+          "tagline": "A whole mountain turning pink",
+          "description": "Togetsukyo — the bridge the moon crosses — set against the surrounding hills. A retreat for the nobility since the Heian period, and the finest landscape in Kyoto.",
+          "tips": [
+            "Booking the Sagano Romantic Train ahead puts you closest to the blossom in the Hozu gorge",
+            "Rent a boat from the riverside and take the blossom slowly with Togetsukyo behind you",
+            "The bamboo grove has no cherry trees but is a short walk away — well worth adding"
+          ],
+          "station": "Arashiyama Station (Hankyu / Randen)",
+          "vibe": "Natural",
+          "crowd": "Very busy"
+        },
+        "ja": {
+          "name": "渡月橋・亀山公園",
+          "area": "嵐山",
+          "tagline": "山がまるごと淡紅に染まる",
+          "description": "月が渡る橋という名の渡月橋と、まわりの山々が織りなす景勝地。平安のころから貴族に愛された、京都随一の風景の名所です。",
+          "tips": [
+            "嵯峨野トロッコ列車を予約しておくと、保津川の渓谷に咲く桜をもっとも近くで眺められます",
+            "川辺で舟を借り、渡月橋を背にゆっくり花見をするのもおすすめです",
+            "竹林に桜はありませんが徒歩ですぐなので、あわせてまわる順路を強くおすすめします"
+          ],
+          "station": "嵐山駅（阪急・嵐電）",
+          "vibe": "自然",
+          "crowd": "非常に混雑"
+        }
+      }
     },
     {
       "id": "maruyama",
@@ -320,7 +410,33 @@
           "score": "4.1",
           "mapQuery": "祇園 藤寅"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Maruyama Park",
+          "area": "Gion",
+          "tagline": "Kyoto’s queen — a vast weeping cherry",
+          "description": "Kyoto’s oldest park. The great weeping cherry at its centre, lit at night, looks like a firework caught mid-burst.",
+          "tips": [
+            "Buying yakisoba or dango from the stalls and sitting outdoors is what people come here for",
+            "Weeping cherries open slightly earlier than ordinary ones — worth noting when you plan",
+            "Yasaka Shrine is directly adjacent, so the two go together"
+          ],
+          "station": "Gion-Shijo Station"
+        },
+        "ja": {
+          "name": "円山公園",
+          "area": "祇園",
+          "tagline": "京都の女王、巨大なしだれ桜",
+          "description": "京都でもっとも古い公園。中央の大きなしだれ桜は、夜に照らされると花火が開いた瞬間のように見えます。",
+          "tips": [
+            "屋台で焼きそばや団子を買い、外の席で味わうのがこの公園の楽しみ方です",
+            "しだれ桜は普通の桜より少し早く咲きます。日程を決める際の目安にしてください",
+            "八坂神社がすぐ隣なので、あわせてまわれます"
+          ],
+          "station": "祇園四条駅"
+        }
+      }
     },
     {
       "id": "nijo",
@@ -387,7 +503,33 @@
           "score": "4.2",
           "mapQuery": "牛カツ京都勝牛 三条河原町店"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Nijo Castle",
+          "area": "Nakagyo",
+          "tagline": "Evening blossom along the castle walls",
+          "description": "The castle built by Tokugawa Ieyasu. More than 50 cherry varieties are planted here, so the flowering season runs unusually long.",
+          "tips": [
+            "During the evening event, the projection mapping onto the castle walls is among the best things to see in Kyoto",
+            "Listen for the \"nightingale floor\" that sings as you walk the corridor",
+            "Seiryu-en, the garden inside, is the best place for photographs of blossom and garden together"
+          ],
+          "station": "Nijojo-mae Station"
+        },
+        "ja": {
+          "name": "二条城",
+          "area": "中京区",
+          "tagline": "城壁沿いに流れる華やかな夜桜",
+          "description": "徳川家康が築いた城。50種類を超える桜が植えられており、花の時期がとても長く続きます。",
+          "tips": [
+            "夜間のライトアップでは、城壁に投影されるプロジェクションマッピングが京都でも屈指の見どころです",
+            "廊下を歩くときに鳴る「鶯張り」の音をぜひ聞いてみてください",
+            "城内の庭園・清流園は、桜と庭が調和するいちばんの撮影地です"
+          ],
+          "station": "二条城前駅"
+        }
+      }
     },
     {
       "id": "daigoji",
@@ -442,7 +584,33 @@
           "score": "4.2",
           "mapQuery": "Sous Le Cerisier"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Daigo-ji Temple",
+          "area": "Fushimi",
+          "tagline": "The blossom Toyotomi Hideyoshi loved",
+          "description": "Known as the place where Toyotomi Hideyoshi held his last great blossom party, and home to the oldest five-storey pagoda in Japan.",
+          "tips": [
+            "The Sanboin garden is among the most beautiful pairings of blossom and pond in Kyoto",
+            "The grounds are very large — the combined ticket at the entrance is better value",
+            "Reaching Upper Daigo means a climb. If you would rather take it easy, stay around Lower Daigo"
+          ],
+          "station": "Daigo Station"
+        },
+        "ja": {
+          "name": "醍醐寺",
+          "area": "伏見",
+          "tagline": "豊臣秀吉が愛した桜",
+          "description": "豊臣秀吉が最後の盛大な花見を催した場所として知られ、日本最古の五重塔が残ります。",
+          "tips": [
+            "三宝院の庭園は、桜と池の調和が京都でもっとも美しい場所のひとつです",
+            "敷地がとても広いので、入口で共通拝観券を買うほうがお得です",
+            "上醍醐まで行くには山道を登ります。気軽にまわりたい方は下醍醐を中心にどうぞ"
+          ],
+          "station": "醍醐駅"
+        }
+      }
     },
     {
       "id": "uji",
@@ -503,7 +671,41 @@
           "score": "4.3",
           "mapQuery": "平等院表参道 竹林"
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "name": "Byodoin & the Uji River",
+          "area": "Uji",
+          "tagline": "Ease in the home of green tea",
+          "description": "Home of the Phoenix Hall that appears on the back of the ten-yen coin, with a peaceful blossom walk along the Uji River.",
+          "tips": [
+            "Uji is the heart of Japanese green tea. Wherever you go, have the matcha ice cream or the matcha udon",
+            "Nakanoshima, the island mid-river, is the best place for a picnic",
+            "The Hoshokan museum inside Byodoin pairs modern architecture with national treasures"
+          ],
+          "station": "Uji Station (JR)"
+        },
+        "ja": {
+          "name": "平等院・宇治川",
+          "area": "宇治",
+          "tagline": "茶どころで過ごすゆとり",
+          "description": "十円硬貨の裏に描かれた鳳凰堂がある場所。宇治川沿いに咲く桜の道がとても穏やかです。",
+          "tips": [
+            "宇治は日本茶のふるさとです。どこへ行っても抹茶アイスや抹茶うどんをぜひ",
+            "川の中ほどの中の島はピクニックに最適の場所です",
+            "平等院の鳳翔館は、現代建築と国宝級の宝物をあわせて見られます"
+          ],
+          "station": "宇治駅（JR）"
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Kyoto Cherry Blossom Spots"
+    },
+    "ja": {
+      "title": "京都の桜名所"
+    }
+  }
 }

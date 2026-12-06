@@ -49,7 +49,45 @@
       "summary": "가모가와 강변에서 즐기는 교토식 여름 납량 불꽃",
       "crowd": "기온 마츠리 기간과 겹쳐 매우 혼잡해요.",
       "whatToWear": "7월 교토 여름 복장. 유카타와 분위기가 잘 어울려요.",
-      "budget": "무료 관람 가능. 납량 테라스 레스토랑 1인 5,000~15,000엔."
+      "budget": "무료 관람 가능. 납량 테라스 레스토랑 1인 5,000~15,000엔.",
+      "i18n": {
+        "en": {
+          "name": "Kamogawa Noryo Fireworks",
+          "dateLabel": "Late July (during Gion Matsuri)",
+          "summary": "A Kyoto-style evening of cool air and fireworks on the Kamo",
+          "highlights": [
+            "A small display on the Kamo during the Gion Matsuri period",
+            "River breeze and yukata — the essence of a Kyoto summer evening",
+            "Set against the city’s teahouses and the riverside noryo-yuka platforms"
+          ],
+          "tips": [
+            "It overlaps Gion Matsuri, so accommodation and crowds across Kyoto peak. Book months ahead for this period",
+            "The scale is modest, but the riverside atmosphere is particular to Kyoto",
+            "Walking on into Gion afterwards makes the most of the evening"
+          ],
+          "crowd": "Very crowded, as it coincides with Gion Matsuri.",
+          "whatToWear": "July summer clothes. Yukata suits the setting.",
+          "budget": "Free to watch. Riverside terrace restaurants ¥5,000–15,000 per person."
+        },
+        "ja": {
+          "name": "鴨川納涼花火",
+          "dateLabel": "7月下旬（祇園祭の期間）",
+          "summary": "鴨川のほとりで楽しむ、京都らしい納涼の花火",
+          "highlights": [
+            "祇園祭の時期に鴨川で催される小ぶりな納涼の花火",
+            "川風と浴衣、京都の夏の夜そのもの",
+            "町なかの茶屋や納涼床と溶け合う景色"
+          ],
+          "tips": [
+            "祇園祭と重なるため、京都全体で宿も人出も集中します。この時期は数か月前のご予約を",
+            "規模は大きくありませんが、川辺の空気とあわせた京都ならではの納涼です",
+            "花火のあと祇園の町を歩くと、夏の夜をいっそう楽しめます"
+          ],
+          "crowd": "祇園祭と重なるためたいへん混雑します。",
+          "whatToWear": "7月の夏服で。浴衣が景色によく合います。",
+          "budget": "観覧無料。納涼床のお店は一人5,000〜15,000円。"
+        }
+      }
     },
     {
       "id": "kyoto-hanabi-03",
@@ -96,7 +134,45 @@
       "summary": "요도가와 강물에 비치는 교토 야외 납량 여름밤 불꽃",
       "crowd": "일부 구간은 혼잡하지만 강변이 넓어 분산이 잘 돼요.",
       "whatToWear": "7월 말~8월 교토 여름 복장. 강변 바람이 있어 가벼운 겉옷도 챙기세요.",
-      "budget": "무료 관람 가능."
+      "budget": "무료 관람 가능.",
+      "i18n": {
+        "en": {
+          "name": "Yodogawa Noryo Fireworks (southern Kyoto)",
+          "dateLabel": "Late July – August",
+          "summary": "A summer evening on the Yodo, south of the city",
+          "highlights": [
+            "A modest display that locals are fond of",
+            "Held on the riverside near Yodo racecourse",
+            "Easy to reach from central Kyoto"
+          ],
+          "tips": [
+            "Held between late July and August, with the date differing year to year. Confirm the official schedule before going",
+            "The Yodo is on the border with Osaka, so allow travel time from central Kyoto",
+            "The banks are wide, so finding a spot is relatively easy"
+          ],
+          "crowd": "Some sections get busy, but the banks are wide enough to spread people out.",
+          "whatToWear": "Late July to August summer clothes. There is a breeze off the river, so bring a light layer.",
+          "budget": "Free to watch."
+        },
+        "ja": {
+          "name": "淀川納涼花火（京都南部）",
+          "dateLabel": "7月下旬〜8月",
+          "summary": "淀川の水面に映る、京都南部の夏の夜の花火",
+          "highlights": [
+            "地元の人に親しまれている素朴な花火大会",
+            "淀競馬場近くの河川敷で開催",
+            "京都市街からも行きやすい"
+          ],
+          "tips": [
+            "7月下旬から8月に開催され、日付は年ごとに異なります。お出かけ前に公式の日程をご確認ください",
+            "淀川は大阪との境にあたるため、京都の中心部からは移動時間がかかります",
+            "河川敷が広く、場所の確保は比較的かんたんです"
+          ],
+          "crowd": "一部の区間は混みますが、河川敷が広いため人が分散します。",
+          "whatToWear": "7月下旬から8月の夏服で。川風があるので薄い羽織ものがあると安心です。",
+          "budget": "観覧無料。"
+        }
+      }
     },
     {
       "id": "kyoto-matsuri-01",
@@ -163,7 +239,51 @@
       "crowd": "7/17·24 순행 당일 오전 9시~오후 1시가 연간 교토에서 가장 혼잡한 시간대 중 하나예요. 요이야마 기간(14~16일 저녁)도 매우 혼잡하지만 순행 당일보다는 나아요.",
       "whatToWear": "유카타는 요이야마 저녁에 입기 좋지만, 낮 순행 관람은 폭염 대비 기능성 의류가 현실적이에요. 운동화 필수.",
       "budget": "무료 관람 가능. 유료 관람석(유리석) 2,000~4,000엔. 수레 장식 그림엽서·소품 기념품 다수.",
-      "officialUrl": "https://www.gionmatsuri.or.jp/"
+      "officialUrl": "https://www.gionmatsuri.or.jp/",
+      "i18n": {
+        "en": {
+          "name": "Gion Matsuri",
+          "dateLabel": "1–31 July (Yamaboko Junko: 17 and 24 July)",
+          "scale": "Large",
+          "summary": "Eleven centuries old, and it fills the whole of Kyoto’s July",
+          "highlights": [
+            "One of the three great festivals of Japan, and UNESCO Intangible Cultural Heritage",
+            "Thirty-four yama and hoko floats, each over two tonnes, hauled through the streets",
+            "Yoiyama street evenings (14–16 and 21–23 July)",
+            "Ceremonies run across the entire month of July"
+          ],
+          "tips": [
+            "Paid grandstand seats for the float procession go on sale online from April. The best seats disappear quickly — book as soon as your dates are fixed",
+            "July in Kyoto is among the hottest places in Japan. Watching outdoors around midday on procession day is punishing. Water, salt tablets, a fan and a parasol are essential",
+            "You can see the floats up close on non-procession days too. The tapestries hung on them are fine European textiles, which is why it is called a moving museum",
+            "Kyoto accommodation during Gion Matsuri starts filling a year ahead. Book at least six months out"
+          ],
+          "crowd": "From 9am to 1pm on 17 and 24 July is among the most crowded times anywhere in Kyoto all year. Yoiyama evenings are busy too.",
+          "whatToWear": "Yukata suits the Yoiyama evenings, but for the daytime procession technical clothing for the heat is wiser.",
+          "budget": "Free to watch. Paid grandstand seats ¥2,000–4,000."
+        },
+        "ja": {
+          "name": "祇園祭",
+          "dateLabel": "7月1日〜31日（山鉾巡行：7月17日・24日）",
+          "scale": "大規模",
+          "summary": "1,100年の歴史をもち、京都の7月をまるごと満たす祭り",
+          "highlights": [
+            "日本三大祭のひとつ、ユネスコ無形文化遺産",
+            "2トンを超える山・鉾34基が街を進む",
+            "宵山（7月14〜16日、21〜23日）の夜の賑わい",
+            "7月のひと月を通してさまざまな神事が続く"
+          ],
+          "tips": [
+            "山鉾巡行の有料観覧席は4月からオンラインで売り出されます。よい席はすぐに埋まるため、日程が決まり次第ご予約ください",
+            "7月の京都は日本でも指折りの暑さです。巡行当日の昼ごろの屋外観覧は体力を大きく消耗します。水・塩あめ・扇子・日傘が欠かせません",
+            "巡行のない日でも各山鉾を間近に見られます。掛けられた懸装品はヨーロッパ渡りの織物で、「動く美術館」と呼ばれます",
+            "祇園祭の時期の京都の宿は一年前から埋まりはじめます。遅くとも半年前のご予約を"
+          ],
+          "crowd": "7月17日・24日の9時から13時は、一年の京都でもっとも混雑する時間帯のひとつです。宵山の夜も混み合います。",
+          "whatToWear": "宵山の夜は浴衣がよく似合いますが、昼の巡行観覧は暑さ対策の機能性素材のほうが安全です。",
+          "budget": "観覧無料。有料観覧席は2,000〜4,000円。"
+        }
+      }
     },
     {
       "id": "kyoto-matsuri-03",
@@ -217,7 +337,49 @@
       "crowd": "기온 마츠리만큼 붐비지 않아 비교적 여유로워요. 주말 오후 2~4시가 가장 혼잡하고, 평일 저녁은 조용한 편이에요.",
       "whatToWear": "신사 연못에 발을 담그는 행사이므로 샌들 또는 쉽게 벗을 수 있는 신발 필수. 유카타와도 잘 어울리는 행사예요.",
       "budget": "신사 입장 무료. 아시츠케 신지 참가비 300엔.",
-      "officialUrl": "https://www.shimogamo-jinja.or.jp/"
+      "officialUrl": "https://www.shimogamo-jinja.or.jp/",
+      "i18n": {
+        "en": {
+          "name": "Mitarashi Festival",
+          "dateLabel": "Four days around the midsummer Day of the Ox",
+          "scale": "Small",
+          "summary": "Wading barefoot in the shrine’s spring — Kyoto’s best relief from the heat",
+          "highlights": [
+            "Walking barefoot into the Mitarashi pond in the grounds, praying for health",
+            "Floating candle lanterns on the water",
+            "The best-known of Kyoto’s summer purification rites"
+          ],
+          "tips": [
+            "Wading in the pond (ashitsuke shinji) costs ¥300. You take a candle from the shrine, walk through the water and offer it at the hall",
+            "Evening, between 5pm and 7pm, is cooler than the afternoon in late July",
+            "Shops nearby are said to be the birthplace of mitarashi dango — worth trying",
+            "Ten minutes on foot from Keihan Demachiyanagi Station"
+          ],
+          "crowd": "Far less crowded than Gion Matsuri. Weekend afternoons between 2pm and 4pm are busiest; weekday evenings are quiet.",
+          "whatToWear": "You will be stepping into water, so sandals or shoes you can slip off are essential.",
+          "budget": "Free to enter the shrine. The wading rite costs ¥300."
+        },
+        "ja": {
+          "name": "みたらし祭",
+          "dateLabel": "土用の丑の前後4日間",
+          "scale": "小規模",
+          "summary": "御手洗池に足を浸す、京都の夏いちばんの涼",
+          "highlights": [
+            "境内の御手洗池に素足で入り、無病息災を祈る",
+            "ろうそくを水に灯して供える神事",
+            "京都の夏の厄払いの行事として広く知られる"
+          ],
+          "tips": [
+            "足つけ神事の初穂料は300円です。神社でろうそくを受け取り、水のなかを歩いて社前に供えます",
+            "7月末は昼より17時から19時のほうが涼しく過ごせます",
+            "近くにみたらし団子発祥とされる店があります。ぜひ召し上がってみてください",
+            "京阪出町柳駅から徒歩10分です"
+          ],
+          "crowd": "祇園祭ほどは混みません。週末の14時から16時がもっとも混み、平日の夕方は静かです。",
+          "whatToWear": "池に足を入れる行事なので、サンダルか脱ぎやすい靴が欠かせません。",
+          "budget": "境内の参拝は無料。足つけ神事の初穂料は300円。"
+        }
+      }
     },
     {
       "id": "kyoto-hanabi-02",
@@ -274,7 +436,47 @@
       "summary": "우지가와 강물 위로 피어나는 교토 남쪽의 여름 밤 불꽃",
       "crowd": "교토 도심보다 덜 붐벼요. 우지역 접근성은 좋지만 귀가 시 역이 혼잡해져요.",
       "whatToWear": "8월 초 교토 여름 복장. 강변이라 모기 기피제 권장.",
-      "budget": "무료 관람 가능."
+      "budget": "무료 관람 가능.",
+      "i18n": {
+        "en": {
+          "name": "Ujigawa Fireworks",
+          "dateLabel": "Early August",
+          "summary": "A summer night over the Uji river, south of Kyoto",
+          "highlights": [
+            "About 5,000 shells, near the World Heritage Ujigami Shrine",
+            "Viewable from both banks, with a range of paid seating",
+            "The largest display in southern Kyoto"
+          ],
+          "tips": [
+            "Walkable from either JR Uji or Keihan Uji Station",
+            "Uji is the home of matcha. A matcha café before or after is worth building in",
+            "Five thousand shells is modest, but the river is narrow, so it feels close and forceful",
+            "Visit Byodoin and Ujigami Shrine during the day rather than on the evening itself"
+          ],
+          "crowd": "Less crowded than central Kyoto. Uji Station is easy to reach but congested on the way home.",
+          "whatToWear": "Early August summer clothes. Insect repellent is advisable by the river.",
+          "budget": "Free to watch."
+        },
+        "ja": {
+          "name": "宇治川花火大会",
+          "dateLabel": "8月初旬",
+          "summary": "宇治川の水面に咲く、京都南部の夏の夜の花火",
+          "highlights": [
+            "およそ5,000発、世界遺産の宇治上神社の近くで開催",
+            "両岸から観覧でき、有料席も多様",
+            "京都南部で最大の花火大会"
+          ],
+          "tips": [
+            "JR宇治駅・京阪宇治駅のいずれからも徒歩で行けます",
+            "宇治は抹茶のふるさとです。花火の前後に抹茶のカフェをぜひ",
+            "5,000発と規模は小ぶりですが、川幅が狭く近くで見られるぶん迫力があります",
+            "平等院や宇治上神社は当日の昼のうちに訪ねておくことをおすすめします"
+          ],
+          "crowd": "京都の中心部ほどは混みません。宇治駅へのアクセスはよいものの、帰りは駅が混雑します。",
+          "whatToWear": "8月初旬の夏服で。川辺なので虫よけがあると安心です。",
+          "budget": "観覧無料。"
+        }
+      }
     },
     {
       "id": "kyoto-matsuri-02",
@@ -337,7 +539,59 @@
       "crowd": "점화 전 오후 6~8시가 가장 혼잡해요. 점화 후 귀가 인파도 심각하므로 지하철보다 도보·자전거 귀가를 권장.",
       "whatToWear": "8월 교토 밤도 여전히 더워요. 얇은 소재 여름 옷과 부채 필수. 유카타 입고 관람해도 분위기가 잘 어울려요.",
       "budget": "무료 관람 가능. 뷰 레스토랑·호텔 루프탑 관람 패키지는 1인 5,000~20,000엔대.",
-      "officialUrl": "https://www.kyokanko.or.jp/okuribi/"
+      "officialUrl": "https://www.kyokanko.or.jp/okuribi/",
+      "i18n": {
+        "en": {
+          "name": "Gozan no Okuribi",
+          "dateLabel": "16 August, from 20:00",
+          "scale": "Large",
+          "summary": "Giant characters drawn in fire on five mountains — the sight of the Kyoto summer",
+          "highlights": [
+            "A rite that sends ancestral spirits back at the close of Obon",
+            "Lit in order on five mountains: Dai → Myo/Ho → Funagata → Hidari-Daimonji → Toriigata",
+            "The Kamo riverbank is the best place to watch from",
+            "All five can be seen at once from Kyoto Tower (reservation required)"
+          ],
+          "tips": [
+            "Lighting begins at 8pm with the Dai character. Each mountain follows one to five minutes apart, so check the order beforehand",
+            "Seeing all five from one spot is not possible. Either concentrate on Daimonji alone or plan a route between them",
+            "Riverside spots fill two or three hours ahead. Arriving around 5pm and eating takeaway on the bank while you wait works well",
+            "A sudden shower before lighting can delay the rite. Check the official site for the day’s weather"
+          ],
+          "crowd": "Busiest between 6pm and 8pm before lighting. The crowd going home afterwards is severe — walking or cycling beats the subway.",
+          "whatToWear": "August nights in Kyoto are still hot. Light fabrics and a fan. Yukata is fine for watching.",
+          "budget": "Free to watch. Restaurant and hotel rooftop packages from about ¥5,000 per person."
+        },
+        "ja": {
+          "name": "五山送り火",
+          "dateLabel": "8月16日 20:00〜",
+          "scale": "大規模",
+          "summary": "五つの山に火で描く巨大な文字、京都の夏の夜の極み",
+          "highlights": [
+            "お盆に祖先の霊を送り返す行事",
+            "五山に順に点火：大→妙法→船形→左大文字→鳥居形",
+            "鴨川の河原がもっともよい観覧地",
+            "京都タワーからは五山を同時に見られる（要予約）"
+          ],
+          "tips": [
+            "点火は20時、「大」から始まります。山ごとに1〜5分ずつずれるため、順番を先に確かめてください",
+            "一か所から五山すべてを見ることはできません。「大文字」一つに絞るか、移動の順路を決めておくとよいです",
+            "河原の場所は点火の2〜3時間前から埋まります。17時ごろに着き、持ち帰りの食事をとりながら待つのがおすすめです",
+            "点火前ににわか雨が降ると延期されることがあります。公式サイトで当日の天候をご確認ください"
+          ],
+          "crowd": "点火前の18時から20時がもっとも混雑します。終了後の帰宅も激しく、地下鉄より徒歩や自転車をおすすめします。",
+          "whatToWear": "8月の京都は夜も暑さが残ります。薄い生地の夏服と扇子を。浴衣での観覧も問題ありません。",
+          "budget": "観覧無料。眺めのよいレストランやホテル屋上のプランは一人5,000円ほどから。"
+        }
+      }
     }
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Kyoto Summer Festivals & Fireworks"
+    },
+    "ja": {
+      "title": "京都の夏祭り・花火"
+    }
+  }
 }
