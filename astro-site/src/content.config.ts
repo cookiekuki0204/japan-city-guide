@@ -72,6 +72,25 @@ const eventSchema = z.object({
   /** 정렬용 */
   month: z.number(),
   note: z.string().optional(),
+  /**
+   * 몇 년에 한 번 큰 행사가 열리는 마쓰리가 있다. 연도를 문장에 적어 두면
+   * 해가 바뀌는 순간 틀린 정보가 되므로, 주기만 적고 문구는 빌드 때 계산한다.
+   */
+  cycle: z
+    .object({
+      kind: z.enum(['even', 'odd', 'everyN']),
+      /** everyN 일 때 주기와 기준 연도 */
+      n: z.number().optional(),
+      base: z.number().optional(),
+      /** 큰 행사와 평년 행사의 이름 */
+      majorLabel: z.string(),
+      minorLabel: z.string().optional(),
+      /** 큰 행사 해에만 덧붙일 설명 */
+      majorNote: z.string().optional(),
+    })
+    .optional(),
+  /** 날짜가 고정된 행사 — 'MM-DD'. 그해 요일을 계산해 안내한다 */
+  fixedDate: z.string().regex(/^\d{2}-\d{2}$/).optional(),
   venue: z.object({
     name: z.string(),
     nameJa: z.string().optional(),

@@ -118,6 +118,17 @@ export function holidaysOf(year: number): Holiday[] {
   return all.sort((a, b) => a.date.localeCompare(b.date));
 }
 
+/**
+ * 사이트가 보여줄 기준 연도.
+ *
+ * 정적 사이트라 빌드 시점 연도가 박힌다. 해가 바뀌어도 지난해 일정이 남지 않도록
+ * 날짜에서 계산하고, 빌드를 주기적으로 돌려 갱신한다.
+ * 11월부터는 이듬해 여행을 계획하는 시기라 다음 해를 기준으로 삼는다.
+ */
+export function guideYear(today: Date = new Date()): number {
+  return today.getMonth() >= 10 ? today.getFullYear() + 1 : today.getFullYear();
+}
+
 export interface TravelPeriod {
   name: string;
   range: string;
@@ -127,41 +138,114 @@ export interface TravelPeriod {
   advice: string;
 }
 
+const WEEKDAY_OFF = (date: string, holidays: Set<string>) => {
+  const dow = new Date(`${date}T00:00:00`).getDay();
+  return dow === 0 || dow === 6 || holidays.has(date);
+};
+
+/** 주어진 날짜를 포함하는 연속 휴무 구간(주말+공휴일)을 찾는다 */
+function runAround(date: string, holidays: Set<string>): { start: string; end: string; days: number } | null {
+  if (!WEEKDAY_OFF(date, holidays)) return null;
+  let start = date;
+  let end = date;
+  while (WEEKDAY_OFF(addDays(start, -1), holidays)) start = addDays(start, -1);
+  while (WEEKDAY_OFF(addDays(end, 1), holidays)) end = addDays(end, 1);
+  const days = Math.round(
+    (new Date(`${end}T00:00:00`).getTime() - new Date(`${start}T00:00:00`).getTime()) / 86400000
+  ) + 1;
+  return { start, end, days };
+}
+
+const md = (iso: string) => `${Number(iso.slice(5, 7))}.${Number(iso.slice(8, 10))}`;
+const fmtRange = (a: string, b: string) =>
+  a.slice(0, 4) === b.slice(0, 4)
+    ? `${a.slice(0, 4)}.${md(a)} ~ ${md(b)}`
+    : `${a.slice(0, 4)}.${md(a)} ~ ${b.slice(0, 4)}.${md(b)}`;
+
 /**
  * 공휴일 하나하나보다 여행자에게 실제로 영향이 큰 건 연휴 구간이다.
+ * 구간을 직접 적지 않고 그해 공휴일에서 계산하므로 연도가 바뀌어도 맞는다.
  * 오봉은 법정 공휴일이 아니지만 이동량이 가장 많은 시기라 함께 다룬다.
  */
-export const TRAVEL_PERIODS_2026: TravelPeriod[] = [
-  {
+export function travelPeriodsOf(year: number): TravelPeriod[] {
+  // 연말연시 구간은 해를 넘기므로 앞뒤 해의 공휴일까지 모아 둔다
+  const holidays = new Set(
+    [year - 1, year, year + 1].flatMap((y) => holidaysOf(y).map((h) => h.date))
+  );
+  const named = new Map(holidaysOf(year).map((h) => [h.date, h.name]));
+  const periods: TravelPeriod[] = [];
+
+  /* ── 연말연시 ── */
+  /* 법정 공휴일은 1월 1일 하나뿐이라 공휴일만으로 구간을 잡으면 하루로 나온다.
+     실제로는 12/29~1/3에 문을 닫는 곳이 많으므로 그 관례 구간을 바닥에 깔고,
+     양옆에 붙은 주말까지 늘려 여행자가 체감하는 길이를 보여준다. */
+  let nyStart = `${year - 1}-12-29`;
+  let nyEnd = `${year}-01-03`;
+  while (WEEKDAY_OFF(addDays(nyStart, -1), holidays)) nyStart = addDays(nyStart, -1);
+  while (WEEKDAY_OFF(addDays(nyEnd, 1), holidays)) nyEnd = addDays(nyEnd, 1);
+  periods.push({
     name: '연말연시',
-    range: '2025.12.27 ~ 2026.1.4',
+    range: fmtRange(nyStart, nyEnd),
     summary: '설날(1/1)을 낀 최대 명절 연휴. 귀성 이동이 집중된다.',
     impact: 'high',
     advice:
-      '신칸센과 국내선이 가장 붐비는 시기입니다. 개인 상점과 식당은 12/31~1/3에 문을 닫는 곳이 많으니 영업 여부를 미리 확인하세요. 반대로 신사·사찰은 하쓰모데로 붐빕니다.',
-  },
-  {
-    name: '골든위크',
-    range: '2026.4.29 ~ 5.6',
-    summary: '쇼와의 날부터 시작해 5/2(토)~5/6(수)이 5일 연휴로 이어진다.',
-    impact: 'high',
-    advice:
-      '2026년은 헌법기념일(5/3)이 일요일이라 5/6이 대체공휴일이 되어 연휴가 길어집니다. 항공·숙박 요금이 연중 최고 수준이니 두세 달 전 예약을 권합니다.',
-  },
-  {
+      '신칸센과 국내선이 가장 붐비는 시기입니다. 달력상 공휴일은 1/1 하나지만 관례적으로 12/29~1/3은 문을 닫는 개인 상점과 식당이 많으니 영업 여부를 미리 확인하세요. 반대로 신사·사찰은 하쓰모데로 붐빕니다.',
+  });
+
+  /* ── 골든위크 ── */
+  const gwRun = runAround(`${year}-05-03`, holidays);
+  if (gwRun) {
+    // 4/29 쇼와의 날이 구간에 가까우면 함께 묶어 안내한다
+    const showa = `${year}-04-29`;
+    const showaSeparate = new Date(`${gwRun.start}T00:00:00`).getTime() -
+      new Date(`${showa}T00:00:00`).getTime() > 86400000;
+    const hasSubstitute = holidaysOf(year).some(
+      (h) => h.derived === 'substitute' && h.date >= gwRun.start && h.date <= gwRun.end
+    );
+    periods.push({
+      name: '골든위크',
+      range: showaSeparate ? `${year}.4.29 · ${fmtRange(gwRun.start, gwRun.end)}` : fmtRange(gwRun.start, gwRun.end),
+      summary: `쇼와의 날(4/29)로 시작해 ${gwRun.days}일 연휴가 이어진다.`,
+      impact: 'high',
+      advice: hasSubstitute
+        ? `${year}년은 연휴 중 공휴일이 일요일과 겹쳐 대체공휴일이 생기면서 쉬는 날이 늘었습니다. 항공·숙박 요금이 연중 최고 수준이니 두세 달 전 예약을 권합니다.`
+        : '항공·숙박 요금이 연중 최고 수준으로 오릅니다. 두세 달 전 예약을 권합니다.',
+    });
+  }
+
+  /* ── 오봉 ── */
+  periods.push({
     name: '오봉',
-    range: '2026.8.13 ~ 8.16',
+    range: `${year}.8.13 ~ 8.16`,
     summary: '법정 공휴일은 아니지만 대부분의 회사가 쉬는 최대 귀성 시즌.',
     impact: 'high',
     advice:
       '공휴일이 아니어서 달력에는 빨간 날이 없지만 실제로는 연중 가장 붐빕니다. 신칸센 지정석은 한 달 전 발매 직후 매진되는 구간이 많습니다.',
-  },
-  {
-    name: '실버위크',
-    range: '2026.9.19 ~ 9.23',
-    summary: '경로의 날(9/21)과 추분(9/23) 사이에 낀 9/22가 국민의 휴일이 되어 5일 연휴.',
-    impact: 'medium',
-    advice:
-      '이 연휴는 매년 생기지 않고 요일이 맞아떨어지는 해에만 나타납니다. 2026년이 그 해라 가을 초입 여행 수요가 몰립니다.',
-  },
-];
+  });
+
+  /* ── 실버위크 ── 요일이 맞아떨어지는 해에만 생긴다 */
+  const autumnEquinox = holidaysOf(year).find((h) => h.name === '추분의 날');
+  const swRun = autumnEquinox ? runAround(autumnEquinox.date, holidays) : null;
+  if (swRun && swRun.days >= 4) {
+    const bridge = holidaysOf(year).find(
+      (h) => h.derived === 'bridge' && h.date >= swRun.start && h.date <= swRun.end
+    );
+    periods.push({
+      name: '실버위크',
+      range: fmtRange(swRun.start, swRun.end),
+      summary: bridge
+        ? `경로의 날과 추분 사이 ${md(bridge.date)}에 국민의 휴일이 생겨 ${swRun.days}일 연휴.`
+        : `가을 공휴일이 이어져 ${swRun.days}일 연휴가 된다.`,
+      impact: 'medium',
+      advice:
+        '이 연휴는 매년 생기지 않고 요일이 맞아떨어지는 해에만 나타납니다. 생기는 해에는 가을 초입 여행 수요가 몰립니다.',
+    });
+  }
+
+  return periods;
+}
+
+/**
+ * 공휴일 하나하나보다 여행자에게 실제로 영향이 큰 건 연휴 구간이다.
+ * 오봉은 법정 공휴일이 아니지만 이동량이 가장 많은 시기라 함께 다룬다.
+ */

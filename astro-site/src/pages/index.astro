@@ -3,13 +3,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SeasonHero from '../components/SeasonHero.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { getCollection } from 'astro:content';
+import { guideYear } from '../lib/holidays';
 
 const cities = (await getCollection('cities')).sort((a, b) => a.data.order - b.data.order);
+// 연도를 적어 두지 않는다 — 해가 바뀌면 월 1회 자동 재배포가 갱신한다
+const YEAR = guideYear();
 ---
 
 <BaseLayout
-  title="2026 일본 여행 마스터 가이드"
-  description="2026 일본 여행 완벽 가이드. 도쿄·오사카·교토·후쿠오카 등 6개 도시의 벚꽃·마쓰리·하나비·단풍·겨울 정보와 동네 딥다이브까지 한번에."
+  title={`${YEAR} 일본 여행 마스터 가이드`}
+  description={`${YEAR} 일본 여행 완벽 가이드. 도쿄·오사카·교토·후쿠오카 등 6개 도시의 벚꽃·마쓰리·하나비·단풍·겨울 정보와 동네 딥다이브까지 한번에.`}
 >
   <main class="mx-auto max-w-6xl px-6 pb-24 pt-20">
     <div class="text-center">

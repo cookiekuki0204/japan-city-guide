@@ -1,0 +1,285 @@
+export const LOCALES = ['ko', 'en', 'ja'] as const;
+export type Locale = (typeof LOCALES)[number];
+export const DEFAULT_LOCALE: Locale = 'ko';
+
+export const LOCALE_META: Record<Locale, { label: string; native: string; htmlLang: string }> = {
+  ko: { label: 'KO', native: '한국어', htmlLang: 'ko' },
+  en: { label: 'EN', native: 'English', htmlLang: 'en' },
+  ja: { label: 'JA', native: '日本語', htmlLang: 'ja' },
+};
+
+/**
+ * 기본 언어(한국어)는 접두사 없이 `/tokyo`, 나머지는 `/en/tokyo` 처럼 붙는다.
+ * 기존 한국어 URL이 그대로 유지되어 색인과 리디렉트가 깨지지 않는다.
+ */
+export function localePath(path: string, locale: Locale): string {
+  const clean = path.startsWith('/') ? path : `/${path}`;
+  if (locale === DEFAULT_LOCALE) return clean;
+  return clean === '/' ? `/${locale}` : `/${locale}${clean}`;
+}
+
+/** URL에서 언어를 읽는다 */
+export function localeFromPath(pathname: string): Locale {
+  const seg = pathname.split('/').filter(Boolean)[0];
+  return (LOCALES as readonly string[]).includes(seg ?? '') ? (seg as Locale) : DEFAULT_LOCALE;
+}
+
+/** 언어 접두사를 뗀 경로 — 언어 전환기가 같은 페이지의 다른 언어를 가리킬 때 쓴다 */
+export function stripLocale(pathname: string): string {
+  const parts = pathname.split('/').filter(Boolean);
+  if ((LOCALES as readonly string[]).includes(parts[0] ?? '')) parts.shift();
+  return `/${parts.join('/')}`;
+}
+
+type Dict = Record<string, string>;
+
+const ko: Dict = {
+  'nav.language': '언어',
+  'nav.theme': '다크모드 전환',
+
+  'home.title': '2026 일본 여행 마스터 가이드',
+  'home.description': '2026 일본 여행 완벽 가이드. 도쿄·오사카·교토·후쿠오카 등 6개 도시의 벚꽃·마쓰리·단풍·겨울 정보를 한번에.',
+  'home.heading': '어디로 떠나시나요?',
+  'home.sub': '도시별 사계절 가이드를 한 곳에서.',
+  'home.cities': '도시',
+  'home.seasonNow': '지금은 {season} 시즌',
+  'home.seasonCta': '{season} 가이드 보기',
+
+  'season.guideTitle': '일본 {season} 가이드',
+  'season.viewGuide': '{season} 가이드 보기',
+  'season.comingSoon': '준비중',
+  'season.spotCount': '명소 {n}곳',
+  'season.eventCount': '행사 {n}개',
+
+  'city.seasonSection': '{city}의 시즌 가이드',
+  'city.neighborhoodSection': '{city}의 동네 딥다이브',
+
+  'spot.nearby': '주변 볼거리',
+  'spot.cafes': '카페',
+  'spot.restaurants': '맛집',
+  'spot.crowd': '혼잡도 {v}',
+  'spot.tips': '알아두면 좋은 팁',
+
+  'event.crowd': '혼잡도',
+  'event.viewPoints': '관람 포인트',
+  'event.food': '먹거리',
+  'event.wear': '복장',
+  'event.budget': '예산',
+  'event.official': '공식 사이트 →',
+  'event.unesco': '유네스코 무형유산',
+
+  'tier.best': '대표 명소',
+  'tier.famous': '유명 명소',
+  'tier.suburb': '근교 명소',
+  'cat.matsuri': '마쓰리',
+  'cat.hanabi': '하나비',
+  'cat.snow': '눈축제',
+  'cat.illumination': '일루미네이션',
+  'cat.tradition': '전통 행사',
+
+  'peak.sakura.0': '개화',
+  'peak.sakura.1': '만개',
+  'peak.sakura.2': '엔딩',
+  'peak.koyo.0': '물들기 시작',
+  'peak.koyo.1': '절정',
+  'peak.koyo.2': '낙엽',
+
+  'hood.eyebrow': 'Neighborhood Deep Dive · {city}',
+  'hood.route': '걸어서 도는 순서',
+  'hood.routeNote': '시간은 참고용입니다. 순서만 따라가도 동선이 겹치지 않습니다.',
+  'hood.seasons': '계절마다 달라지는 얼굴',
+  'hood.eat': '먹고 마시기',
+  'hood.gallery': '동네 풍경',
+  'hood.cards': '한 장씩 넘겨보기',
+  'hood.cardsNote': '옆으로 밀어서 볼 수 있습니다.',
+  'hood.index': '동네 딥다이브',
+
+  'holiday.title': '{year} 일본 공휴일',
+  'holiday.description': '{year}년 일본 공휴일 전체 일정과 골든위크·오봉·실버위크 등 연휴 시기. 여행 계획 전에 붐비는 기간을 미리 확인하세요.',
+  'holiday.lede': '항공권과 숙소 값이 뛰고 어디를 가도 붐비는 시기가 있습니다. 날짜를 정하기 전에 먼저 확인하세요.',
+  'holiday.periods': '피하거나, 알고 가야 할 연휴',
+  'holiday.all': '{year}년 공휴일 전체 · {n}일',
+  'holiday.busyHigh': '매우 혼잡',
+  'holiday.busy': '혼잡',
+  'holiday.substitute': '대체공휴일',
+  'holiday.bridge': '연휴 사이 휴일',
+
+  'notFound.title': '페이지를 찾을 수 없습니다',
+  'notFound.body': '사이트 구조가 바뀌면서 주소가 달라졌을 수 있습니다. 아래에서 다시 찾아보세요.',
+  'notFound.seasons': '시즌',
+
+  'ad.sponsored': 'Sponsored',
+  'footer.holidays': '공휴일',
+};
+
+const en: Dict = {
+  'nav.language': 'Language',
+  'nav.theme': 'Toggle dark mode',
+
+  'home.title': 'Japan Travel Guide 2026',
+  'home.description': 'A complete 2026 guide to Japan — cherry blossoms, summer festivals, autumn leaves and winter across Tokyo, Osaka, Kyoto, Fukuoka, Sapporo and Nagoya.',
+  'home.heading': 'Where are you headed?',
+  'home.sub': 'Four seasons, six cities, one guide.',
+  'home.cities': 'Cities',
+  'home.seasonNow': "It's {season} season",
+  'home.seasonCta': 'See the {season} guide',
+
+  'season.guideTitle': 'Japan {season} Guide',
+  'season.viewGuide': 'View {season} guide',
+  'season.comingSoon': 'Coming soon',
+  'season.spotCount': '{n} spots',
+  'season.eventCount': '{n} events',
+
+  'city.seasonSection': 'Seasonal guides in {city}',
+  'city.neighborhoodSection': 'Neighborhood deep dives in {city}',
+
+  'spot.nearby': 'Nearby',
+  'spot.cafes': 'Cafés',
+  'spot.restaurants': 'Restaurants',
+  'spot.crowd': 'Crowds: {v}',
+  'spot.tips': 'Good to know',
+
+  'event.crowd': 'Crowds',
+  'event.viewPoints': 'Where to watch',
+  'event.food': 'What to eat',
+  'event.wear': 'What to wear',
+  'event.budget': 'Budget',
+  'event.official': 'Official site →',
+  'event.unesco': 'UNESCO Intangible Heritage',
+
+  'tier.best': 'Top spots',
+  'tier.famous': 'Popular spots',
+  'tier.suburb': 'Day trips',
+  'cat.matsuri': 'Matsuri',
+  'cat.hanabi': 'Hanabi',
+  'cat.snow': 'Snow festivals',
+  'cat.illumination': 'Illuminations',
+  'cat.tradition': 'Traditional events',
+
+  'peak.sakura.0': 'First bloom',
+  'peak.sakura.1': 'Full bloom',
+  'peak.sakura.2': 'Falling',
+  'peak.koyo.0': 'Turning',
+  'peak.koyo.1': 'Peak',
+  'peak.koyo.2': 'Falling',
+
+  'hood.eyebrow': 'Neighborhood Deep Dive · {city}',
+  'hood.route': 'A walking route',
+  'hood.routeNote': 'Times are a guide. Follow the order and you will not double back.',
+  'hood.seasons': 'How it changes by season',
+  'hood.eat': 'Eat and drink',
+  'hood.gallery': 'Around the neighborhood',
+  'hood.cards': 'Swipe through',
+  'hood.cardsNote': 'Scroll sideways to see more.',
+  'hood.index': 'Neighborhood deep dives',
+
+  'holiday.title': 'Japanese Public Holidays {year}',
+  'holiday.description': 'Every {year} public holiday in Japan, plus Golden Week, Obon and Silver Week. Check the busy periods before you pick your dates.',
+  'holiday.lede': 'Some weeks send flight and hotel prices soaring and fill every station. Check them before you choose your dates.',
+  'holiday.periods': 'Holiday periods to plan around',
+  'holiday.all': 'All {year} holidays · {n} days',
+  'holiday.busyHigh': 'Very busy',
+  'holiday.busy': 'Busy',
+  'holiday.substitute': 'Substitute holiday',
+  'holiday.bridge': 'Bridge holiday',
+
+  'notFound.title': 'Page not found',
+  'notFound.body': 'The site structure changed, so this address may have moved. Try one of these instead.',
+  'notFound.seasons': 'Seasons',
+
+  'ad.sponsored': 'Sponsored',
+  'footer.holidays': 'Holidays',
+};
+
+const ja: Dict = {
+  'nav.language': '言語',
+  'nav.theme': 'ダークモード切替',
+
+  'home.title': '2026 日本旅行マスターガイド',
+  'home.description': '2026年の日本旅行完全ガイド。東京・大阪・京都・福岡・札幌・名古屋の桜、夏祭り、紅葉、冬の情報をまとめて。',
+  'home.heading': 'どこへ行きますか？',
+  'home.sub': '六つの都市の四季を、ひとつのガイドで。',
+  'home.cities': '都市',
+  'home.seasonNow': 'いまは{season}のシーズン',
+  'home.seasonCta': '{season}ガイドを見る',
+
+  'season.guideTitle': '日本の{season}ガイド',
+  'season.viewGuide': '{season}ガイドを見る',
+  'season.comingSoon': '準備中',
+  'season.spotCount': '名所{n}か所',
+  'season.eventCount': '行事{n}件',
+
+  'city.seasonSection': '{city}のシーズンガイド',
+  'city.neighborhoodSection': '{city}の街歩きガイド',
+
+  'spot.nearby': '周辺の見どころ',
+  'spot.cafes': 'カフェ',
+  'spot.restaurants': '食事',
+  'spot.crowd': '混雑度 {v}',
+  'spot.tips': '知っておきたいこと',
+
+  'event.crowd': '混雑度',
+  'event.viewPoints': '観覧ポイント',
+  'event.food': '食べもの',
+  'event.wear': '服装',
+  'event.budget': '予算',
+  'event.official': '公式サイト →',
+  'event.unesco': 'ユネスコ無形文化遺産',
+
+  'tier.best': '代表的な名所',
+  'tier.famous': '人気の名所',
+  'tier.suburb': '近郊の名所',
+  'cat.matsuri': '祭り',
+  'cat.hanabi': '花火',
+  'cat.snow': '雪まつり',
+  'cat.illumination': 'イルミネーション',
+  'cat.tradition': '伝統行事',
+
+  'peak.sakura.0': '開花',
+  'peak.sakura.1': '満開',
+  'peak.sakura.2': '散り始め',
+  'peak.koyo.0': '色づき始め',
+  'peak.koyo.1': '見頃',
+  'peak.koyo.2': '落葉',
+
+  'hood.eyebrow': 'Neighborhood Deep Dive · {city}',
+  'hood.route': '歩いてまわる順路',
+  'hood.routeNote': '時間は目安です。順番どおりに歩けば道が重なりません。',
+  'hood.seasons': '季節ごとに変わる表情',
+  'hood.eat': '食べる・飲む',
+  'hood.gallery': '街の風景',
+  'hood.cards': '一枚ずつ見る',
+  'hood.cardsNote': '横にスワイプできます。',
+  'hood.index': '街歩きガイド',
+
+  'holiday.title': '{year}年 日本の祝日',
+  'holiday.description': '{year}年の日本の祝日一覧と、ゴールデンウィーク・お盆・シルバーウィークなどの連休。日程を決める前に混雑時期をご確認ください。',
+  'holiday.lede': '航空券も宿も高くなり、どこへ行っても混み合う時期があります。日程を決める前にご確認ください。',
+  'holiday.periods': '押さえておきたい連休',
+  'holiday.all': '{year}年の祝日 全{n}日',
+  'holiday.busyHigh': '非常に混雑',
+  'holiday.busy': '混雑',
+  'holiday.substitute': '振替休日',
+  'holiday.bridge': '国民の休日',
+
+  'notFound.title': 'ページが見つかりません',
+  'notFound.body': 'サイト構成の変更でURLが変わった可能性があります。下からお探しください。',
+  'notFound.seasons': 'シーズン',
+
+  'ad.sponsored': 'Sponsored',
+  'footer.holidays': '祝日',
+};
+
+const DICTS: Record<Locale, Dict> = { ko, en, ja };
+
+/**
+ * UI 문구를 가져온다. `{name}` 자리는 vars 로 채운다.
+ * 번역이 비어 있으면 한국어로 떨어져 화면이 비지 않는다.
+ */
+export function useTranslations(locale: Locale) {
+  return function t(key: string, vars?: Record<string, string | number>): string {
+    const raw = DICTS[locale]?.[key] ?? DICTS[DEFAULT_LOCALE][key] ?? key;
+    if (!vars) return raw;
+    return raw.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? `{${k}}`));
+  };
+}

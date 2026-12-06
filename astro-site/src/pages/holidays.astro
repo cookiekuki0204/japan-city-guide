@@ -1,9 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { holidaysOf, weekdayOf, TRAVEL_PERIODS_2026 } from '../lib/holidays';
+import { holidaysOf, weekdayOf, travelPeriodsOf, guideYear } from '../lib/holidays';
 
-const YEAR = 2026;
+/* 연도를 적어 두지 않고 빌드 시점 날짜로 정한다 — 해가 바뀌어도 지난해 일정이 남지 않는다.
+   정적 사이트라 빌드를 돌려야 갱신되므로, 월 1회 자동 재배포가 함께 걸려 있다. */
+const YEAR = guideYear();
 const holidays = holidaysOf(YEAR);
+const travelPeriods = travelPeriodsOf(YEAR);
 
 /** 월별로 묶어 달력처럼 훑을 수 있게 한다 */
 const byMonth = holidays.reduce<Record<number, typeof holidays>>((acc, h) => {
@@ -35,7 +38,7 @@ const isWeekend = (date: string) => ['토', '일'].includes(weekdayOf(date));
         피하거나, 알고 가야 할 연휴
       </h2>
       <div class="grid gap-4">
-        {TRAVEL_PERIODS_2026.map((p) => (
+        {travelPeriods.map((p) => (
           <article
             class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/5"
           >

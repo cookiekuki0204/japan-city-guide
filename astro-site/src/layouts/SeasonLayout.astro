@@ -5,6 +5,7 @@ import EventCard from '../components/EventCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import type { CollectionEntry } from 'astro:content';
 import { SEASON_META, PEAK_LABELS } from '../lib/season';
+import { guideYear } from '../lib/holidays';
 
 interface Props {
   city: CollectionEntry<'cities'>;
@@ -19,8 +20,8 @@ const peakLabels = PEAK_LABELS[type] ?? ['시작', '절정', '마무리'];
 
 const countLabel = events.length ? `행사 ${events.length}개` : `명소 ${spots.length}곳`;
 const description = events.length
-  ? `2026 ${city.data.name} ${meta.label} 완벽 가이드. 마쓰리·하나비 ${events.length}개 행사의 일정, 관람 포인트, 혼잡도까지.`
-  : `2026 ${city.data.name} ${meta.label} 완벽 가이드. 명소 ${spots.length}곳의 시기, 팁, 주변 카페·맛집까지.`;
+  ? `${guideYear()} ${city.data.name} ${meta.label} 완벽 가이드. 마쓰리·하나비 ${events.length}개 행사의 일정, 관람 포인트, 혼잡도까지.`
+  : `${guideYear()} ${city.data.name} ${meta.label} 완벽 가이드. 명소 ${spots.length}곳의 시기, 팁, 주변 카페·맛집까지.`;
 
 const TIER_LABEL = {
   best: '대표 명소',

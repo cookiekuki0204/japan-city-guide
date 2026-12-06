@@ -1,5 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { cycleNote, fixedDateNote, isMajorYear } from '../lib/event-cycle';
+import { guideYear } from '../lib/holidays';
 
 type Event = CollectionEntry<'seasonGuides'>['data']['events'][number];
 
@@ -9,6 +11,17 @@ interface Props {
 }
 
 const { event, accent } = Astro.props;
+
+const YEAR = guideYear();
+
+/* 몇 년에 한 번 크게 열리는 행사와 날짜 고정 행사는 그해 사정을 계산해 알려준다.
+   데이터에 연도를 적어 두면 해가 바뀔 때 틀린 안내가 남는다. */
+const notes: Array<{ text: string; emphasis: boolean }> = [];
+if (event.note) notes.push({ text: event.note, emphasis: true });
+if (event.cycle) {
+  notes.push({ text: cycleNote(event.cycle, YEAR), emphasis: isMajorYear(event.cycle, YEAR) });
+}
+if (event.fixedDate) notes.push({ text: fixedDateNote(event.fixedDate, YEAR), emphasis: false });
 
 const detailSections = [
   { label: '관람 포인트', items: event.bestSpots },
@@ -40,14 +53,16 @@ const detailSections = [
       <p class="mt-3 text-sm font-bold text-slate-600 dark:text-slate-300">{event.summary}</p>
     )}
 
-    {event.note && (
+    {notes.map((n) => (
       <p
-        class="mt-4 rounded-xl px-4 py-3 text-sm font-bold"
-        style={`background:${accent}12;color:${accent}`}
+        class={`mt-4 rounded-xl px-4 py-3 text-sm ${n.emphasis ? 'font-bold' : ''}`}
+        style={n.emphasis
+          ? `background:${accent}12;color:${accent}`
+          : 'background:rgb(148 163 184 / 0.12)'}
       >
-        ⚠️ {event.note}
+        {n.emphasis ? '⚠️' : 'ℹ️'} {n.text}
       </p>
-    )}
+    ))}
 
     <div class="mt-5 rounded-xl bg-slate-50 px-4 py-3 dark:bg-white/5">
       <p class="text-sm font-black">📍 {event.venue.name}</p>
