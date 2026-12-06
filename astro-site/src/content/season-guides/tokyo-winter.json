@@ -67,6 +67,13 @@
           "venueName": "丸の内仲通り",
           "venueAccess": "東京駅丸の内出口 徒歩3分"
         }
+      },
+      "image": "images/marunouchi_illumi.jpg",
+      "credit": {
+        "photographer": "掬茶",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AChristmas%20light%20of%20the%20Marunouchi%20Nakadori%20Street%20Dec%202019.jpg"
       }
     },
     {
@@ -128,6 +135,13 @@
           "venueName": "六本木ヒルズ けやき坂通り",
           "venueAccess": "六本木駅 徒歩5分"
         }
+      },
+      "image": "images/keyakizaka_illumi.jpg",
+      "credit": {
+        "photographer": "Kakidai",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ARoppongi%20Hills%20Keyakizaka%20Illumination%202024%20(3).jpg"
       }
     },
     {
@@ -185,6 +199,13 @@
           "venueName": "東京ミッドタウン 芝生広場",
           "venueAccess": "六本木駅直結"
         }
+      },
+      "image": "images/midtown_illumi.jpg",
+      "credit": {
+        "photographer": "掬茶",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ATokyo%20Midtown%20Garden%20Christmas%20Illumination%2020131225-2.jpg"
       }
     }
   ],

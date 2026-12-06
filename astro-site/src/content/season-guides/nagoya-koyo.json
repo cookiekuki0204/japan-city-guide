@@ -25,7 +25,7 @@
       "name": "고란케이",
       "area": "도요타시",
       "tagline": "4천 그루가 물드는 주부 최고의 단풍 명소",
-      "image": "",
+      "image": "images/korankei_koyo.jpg",
       "vibe": "압도적",
       "crowd": "매우 높음",
       "description": "도모에강을 따라 약 4천 그루의 단풍나무가 이어지는 주부 지역 최고의 단풍 명소입니다. 절정기에는 계곡 전체가 붉게 물들고, 밤이면 라이트업으로 강물에 단풍이 비치는 풍경이 펼쳐집니다.",
@@ -66,6 +66,12 @@
           "vibe": "圧巻",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "gundam2345",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E9%A6%99%E5%B5%90%E6%B8%93%E3%81%AE%E7%B4%85%E8%91%89%20(%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E8%B6%B3%E5%8A%A9%E7%94%BA)%20-%20panoramio%20-%20gundam2345%20(2).jpg"
       }
     },
     {
@@ -120,7 +126,7 @@
       "name": "나고야성 니노마루 정원",
       "area": "나카구",
       "tagline": "성곽과 함께 보는 단풍",
-      "image": "",
+      "image": "images/nagoyajo_ninomaru.jpg",
       "vibe": "역사적",
       "crowd": "보통",
       "description": "니노마루 정원의 단풍과 성곽·해자가 어우러진 풍경을 볼 수 있습니다. 혼마루 고텐 관람과 묶어 반나절 코스로 구성하기 좋습니다.",
@@ -158,6 +164,12 @@
           "vibe": "歴史的",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "Tomio344456",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ANagoya%20Castle%20Ni-no-maru%20Garden%2C%20Ninomaru%20Naka%20Ward%20Nagoya%202021.jpg"
       }
     },
     {

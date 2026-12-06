@@ -118,6 +118,13 @@
           "venueName": "日枝神社・皇居周辺",
           "venueAccess": "赤坂見附駅・永田町駅 徒歩3分"
         }
+      },
+      "image": "images/sanno_matsuri.jpg",
+      "credit": {
+        "photographer": "江戸村のとくぞう (Edomura no Tokuzo)",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AHie%20jinjya-4.jpg"
       }
     },
     {
@@ -224,6 +231,13 @@
           "venueName": "隅田川河川敷（浅草〜両国）",
           "venueAccess": "浅草駅、本所吾妻橋駅"
         }
+      },
+      "image": "images/sumidagawa_hanabi.jpg",
+      "credit": {
+        "photographer": "Noriko YAMAMOTO from Tokyo, JAPAN",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A%20(14756769872).jpg"
       }
     },
     {
@@ -321,6 +335,13 @@
           "venueName": "江戸川河川敷（東京・千葉境）",
           "venueAccess": "市川駅、本八幡駅"
         }
+      },
+      "image": "images/edogawa_hanabi.jpg",
+      "credit": {
+        "photographer": "Shun Shirai",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A%E3%83%BB%E5%B8%82%E5%B7%9D%E5%B8%82%E6%B0%91%E7%B4%8D%E6%B6%BC%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A2019.jpg"
       }
     },
     {
@@ -416,6 +437,13 @@
           "venueName": "明治神宮外苑",
           "venueAccess": "外苑前駅、青山一丁目駅"
         }
+      },
+      "image": "images/jingu_gaien_hanabi.jpg",
+      "credit": {
+        "photographer": "ITA-ATU",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AJingu%20Fireworks%20Festival%202015%20in%20Jingu%20softball%20ground%2001.JPG"
       }
     },
     {
@@ -530,6 +558,13 @@
           "venueName": "富岡八幡宮",
           "venueAccess": "門前仲町駅 徒歩3分"
         }
+      },
+      "image": "images/fukagawa_hachiman.jpg",
+      "credit": {
+        "photographer": "Daderot",
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AFukagawa%20Matsuri%20-%20Tokyo%2C%20Japan%20-%20DSC05135.jpg"
       }
     },
     {
@@ -640,6 +675,13 @@
           "venueName": "高円寺駅周辺商店街",
           "venueAccess": "高円寺駅（JR中央線）"
         }
+      },
+      "image": "images/koenji_awa_odori.jpg",
+      "credit": {
+        "photographer": "ajari from Japan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AAwa-odori%20K%C5%8Denji%2001.jpg"
       }
     }
   ],

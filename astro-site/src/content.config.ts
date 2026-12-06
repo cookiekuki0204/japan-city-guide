@@ -19,7 +19,13 @@ const cities = defineCollection({
 const placeSchema = z.object({
   /** 외부에서 받은 사진의 출처. 표기 의무가 없어도 밝혀 둔다 */
   credit: z
-    .object({ photographer: z.string(), source: z.string(), url: z.string().url().optional() })
+    .object({
+      photographer: z.string(),
+      source: z.string(),
+      /** CC BY 계열은 라이선스 이름을 함께 밝혀야 한다 */
+      license: z.string().optional(),
+      url: z.string().url().optional(),
+    })
     .optional(),
   i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   name: z.string(),
@@ -41,7 +47,13 @@ const eaterySchema = z.object({
 const spotSchema = z.object({
   /** 외부에서 받은 사진의 출처 */
   credit: z
-    .object({ photographer: z.string(), source: z.string(), url: z.string().url().optional() })
+    .object({
+      photographer: z.string(),
+      source: z.string(),
+      /** CC BY 계열은 라이선스 이름을 함께 밝혀야 한다 */
+      license: z.string().optional(),
+      url: z.string().url().optional(),
+    })
     .optional(),
   /** 언어별 번역. 없는 필드는 한국어 원문으로 떨어진다 */
   i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
@@ -77,6 +89,17 @@ const spotSchema = z.object({
 const eventSchema = z.object({
   /** 언어별 번역. 없는 필드는 한국어 원문으로 떨어진다 */
   i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
+  /** `images/foo.jpg` 형태의 경로. 없으면 카드가 사진 없이 그려진다 */
+  image: z.string().optional(),
+  /** 외부에서 받은 사진의 출처 */
+  credit: z
+    .object({
+      photographer: z.string(),
+      source: z.string(),
+      license: z.string().optional(),
+      url: z.string().url().optional(),
+    })
+    .optional(),
   id: z.string(),
   category: z.enum(['matsuri', 'hanabi', 'snow', 'illumination', 'tradition']),
   name: z.string(),

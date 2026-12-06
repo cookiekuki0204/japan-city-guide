@@ -199,6 +199,13 @@
           "venueName": "大川 天満橋付近",
           "venueAccess": "天満橋駅 徒歩5分"
         }
+      },
+      "image": "images/tenjin_hanabi.jpg",
+      "credit": {
+        "photographer": "Mr.ちゅらさん",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AFire%20Works%20of%20Tenjin%20Matsuri%20Festival%202024%202.jpg"
       }
     },
     {
@@ -314,6 +321,13 @@
           "venueName": "大阪天満宮・大川",
           "venueAccess": "南森町駅 徒歩5分"
         }
+      },
+      "image": "images/tenjin_matsuri.jpg",
+      "credit": {
+        "photographer": "Ogiyoshisan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ATenjinmatsuri%202009%20Rakugobune%20DSCN7217%2020090725.JPG"
       }
     },
     {
@@ -411,6 +425,13 @@
           "venueName": "淀川河川敷 新北野地区",
           "venueAccess": "阪急十三駅 徒歩15分"
         }
+      },
+      "image": "images/naniwa_yodogawa_hanabi.jpg",
+      "credit": {
+        "photographer": "jetsun",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A1%20Chome%20Shinkitano%2C%20Yodogawa-ku%2C%20%C5%8Csaka-shi%2C%20%C5%8Csaka-fu%20532-0025%2C%20Japan%20-%20panoramio%20-%20jetsun%20(29).jpg"
       }
     },
     {
@@ -612,6 +633,13 @@
           "venueName": "岸和田市内一円",
           "venueAccess": "岸和田駅（南海本線）"
         }
+      },
+      "image": "images/kishiwada_danjiri.jpg",
+      "credit": {
+        "photographer": "Kounosu",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AKishiwada-Danjiri-Matsuri%20Osaka%20Japan.jpg"
       }
     }
   ],

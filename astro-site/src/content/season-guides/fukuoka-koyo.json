@@ -74,7 +74,7 @@
       "name": "오호리 공원 일본정원",
       "area": "주오구",
       "tagline": "호수 옆 일본정원의 단풍",
-      "image": "",
+      "image": "images/ohori_nihon_teien.jpg",
       "vibe": "차분함",
       "crowd": "보통",
       "description": "큰 호수를 둘러싼 공원 안에 자리한 일본정원으로, 단풍이 물들면 연못과 정원석이 어우러진 정갈한 가을 풍경이 완성됩니다. 지하철역에서 가까워 도심 일정에 넣기 좋습니다.",
@@ -115,6 +115,12 @@
           "vibe": "落ち着き",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "STA3816",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AOhori%20Park%202011-11%2004.jpg"
       }
     },
     {

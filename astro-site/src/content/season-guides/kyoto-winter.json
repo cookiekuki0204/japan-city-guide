@@ -67,6 +67,13 @@
           "venueName": "八坂神社",
           "venueAccess": "祇園四条駅 徒歩5分"
         }
+      },
+      "image": "images/yasaka_okera.jpg",
+      "credit": {
+        "photographer": "tanohei",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AOkera1.jpg"
       }
     },
     {
@@ -131,6 +138,13 @@
           "venueName": "東寺",
           "venueAccess": "東寺駅 徒歩10分"
         }
+      },
+      "image": "images/toji_kobo_ichi.jpg",
+      "credit": {
+        "photographer": "Reggaeman",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AToji%2002.JPG"
       }
     },
     {

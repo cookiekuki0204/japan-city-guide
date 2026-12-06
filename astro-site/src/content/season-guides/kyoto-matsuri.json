@@ -295,6 +295,13 @@
           "venueName": "八坂神社・京都市内中心部",
           "venueAccess": "祇園四条駅 徒歩5分"
         }
+      },
+      "image": "images/gion_matsuri.jpg",
+      "credit": {
+        "photographer": "Mukai",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AState%20of%20the%20night%20Hita%20Gion%20festival%20opposition%20of%20the%20Fuda%20no%20tuji%20street.JPG"
       }
     },
     {
@@ -607,6 +614,13 @@
           "venueName": "京都市内五山（東山ほか）",
           "venueAccess": "鴨川沿い、京都タワーなどから観賞"
         }
+      },
+      "image": "images/gozan_okuribi.jpg",
+      "credit": {
+        "photographer": "佐野宇久井",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AGozanokuribi%20Daimonji3.JPG"
       }
     }
   ],

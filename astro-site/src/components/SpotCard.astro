@@ -4,6 +4,7 @@ import { resolveImage, isRemote } from '../lib/images';
 import type { CollectionEntry } from 'astro:content';
 import { tr } from '../lib/content-i18n';
 import { mapsUrl } from '../lib/maps';
+import PhotoCredit from './PhotoCredit.astro';
 import { DEFAULT_LOCALE } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
@@ -82,11 +83,7 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
     />
   )}
 
-  {spot.credit && (
-    <p class="px-6 pt-2 text-right text-[10px] text-ink-400">
-      📷 {spot.credit.photographer} / {spot.credit.source}
-    </p>
-  )}
+  <PhotoCredit credit={spot.credit} class="px-6 pt-2 text-right" />
 
   <div class="p-6 sm:p-7">
     <div class="flex flex-wrap items-center gap-2">
@@ -174,11 +171,7 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
                 )}
                 <div class="px-3 py-2.5">
                   <p class="text-sm font-black">{a.name}</p>
-                  {a.credit && (
-                    <p class="mt-0.5 text-[10px] text-ink-400">
-                      📷 {a.credit.photographer} / {a.credit.source}
-                    </p>
-                  )}
+                  <PhotoCredit credit={a.credit} class="mt-0.5" />
                   <p class="mt-0.5 text-xs leading-relaxed text-ink-500 dark:text-ink-400">
                     {a.description}
                   </p>

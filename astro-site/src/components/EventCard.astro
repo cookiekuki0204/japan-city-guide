@@ -1,5 +1,8 @@
 ---
+import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
+import { resolveImage, isRemote } from '../lib/images';
+import PhotoCredit from './PhotoCredit.astro';
 import { cycleNote, fixedDateNote, isMajorYear } from '../lib/event-cycle';
 import { guideYear } from '../lib/holidays';
 import { tr } from '../lib/content-i18n';
@@ -51,6 +54,10 @@ if (event.fixedDate) notes.push({ text: fixedDateNote(event.fixedDate, YEAR), em
 const mapPlaces = (list: typeof event.bestSpots) =>
   list.map((x) => ({ ...x, name: tr(x, locale, 'name'), description: tr(x, locale, 'description') }));
 
+/* 템플릿 안에서는 await 를 쓸 수 없으므로 미리 해석해 둔다 */
+const hero = await resolveImage(event.image);
+const heroRemote = isRemote(event.image) ? event.image : null;
+
 const detailSections = [
   { label: '관람 포인트', items: mapPlaces(event.bestSpots) },
   { label: '먹거리', items: mapPlaces(event.food) },
@@ -58,6 +65,24 @@ const detailSections = [
 ---
 
 <article class="overflow-hidden rounded-3xl border border-ink-200 bg-white dark:border-white/10 dark:bg-white/5">
+  {hero && (
+    <Image
+      src={hero}
+      alt={name}
+      widths={[400, 800, 1200]}
+      sizes="(min-width: 896px) 832px, 100vw"
+      quality={68}
+      loading="lazy"
+      decoding="async"
+      class="aspect-[16/9] w-full object-cover"
+    />
+  )}
+  {!hero && heroRemote && (
+    <img src={heroRemote} alt={name} loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" />
+  )}
+
+  <PhotoCredit credit={event.credit} class="px-6 pt-2 text-right" />
+
   <div class="p-6 sm:p-7">
     <div class="flex flex-wrap items-center gap-2">
       <span class="rounded-full px-3 py-1 text-[11px] font-black" style={`background:${accent}1a;color:${accent}`}>

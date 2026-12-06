@@ -1,0 +1,32 @@
+---
+/**
+ * 사진 출처 표기.
+ *
+ * CC BY 계열 라이선스는 촬영자와 라이선스를 밝히는 것이 사용 조건이다.
+ * 표기를 빠뜨리면 사용 허락 자체가 성립하지 않으므로, 사진을 넣은 모든
+ * 자리에서 이 컴포넌트를 함께 쓴다.
+ */
+interface Props {
+  credit?: {
+    photographer: string;
+    source: string;
+    license?: string;
+    url?: string;
+  };
+  class?: string;
+}
+
+const { credit, class: className = '' } = Astro.props;
+---
+
+{credit && (
+  <p class={`text-[10px] leading-relaxed text-ink-400 ${className}`}>
+    📷 {credit.url ? (
+      <a href={credit.url} target="_blank" rel="noopener noreferrer" class="underline decoration-dotted">
+        {credit.photographer}
+      </a>
+    ) : credit.photographer}
+    {' / '}{credit.source}
+    {credit.license && <span> · {credit.license}</span>}
+  </p>
+)}

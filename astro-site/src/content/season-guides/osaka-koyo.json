@@ -25,7 +25,7 @@
       "name": "미노 공원 · 미노 폭포",
       "area": "미노시",
       "tagline": "폭포까지 이어지는 단풍 계곡길",
-      "image": "",
+      "image": "images/minoo_koyo.jpg",
       "vibe": "자연친화적",
       "crowd": "높음",
       "description": "역에서 폭포까지 약 3km의 계곡길이 단풍 터널로 이어집니다. 길 끝의 미노 폭포와 단풍이 함께 담기는 풍경이 유명하고, 길가에서 파는 단풍잎 튀김은 이곳에서만 맛볼 수 있는 명물입니다.",
@@ -69,6 +69,12 @@
           "vibe": "自然のなか",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "Go Imai",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AMino%20Otaki.jpg"
       }
     },
     {

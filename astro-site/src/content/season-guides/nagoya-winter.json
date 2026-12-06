@@ -59,6 +59,13 @@
             "点灯は日没後です。昼に着いたなら温泉や庭園を先にまわってください"
           ]
         }
+      },
+      "image": "images/nabana_illumi.jpg",
+      "credit": {
+        "photographer": "おにく",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AIllumination%20of%20Nabana%20no%20sato%202010.JPG"
       }
     },
     {
@@ -109,6 +116,13 @@
             "参拝のあと、神宮の近くのひつまぶしの老舗で食事をする順路が一般的です"
           ]
         }
+      },
+      "image": "images/atsuta_hatsumode.jpg",
+      "credit": {
+        "photographer": "KKPCW（Kyu3）",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AHatsum%C5%8Dde%20procession%20at%20Atsuta%20Shrine%20-%201.jpg"
       }
     },
     {
@@ -156,6 +170,13 @@
             "いずれも栄駅の周りなので、一時間ほどで十分にまわれます"
           ]
         }
+      },
+      "image": "images/nagoya_illumi.jpg",
+      "credit": {
+        "photographer": "KKPCW（Kyu3）",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E9%9D%92%E3%81%AE%E6%B4%9E%E7%AA%9FNAGOYA%20-%203.jpg"
       }
     }
   ],

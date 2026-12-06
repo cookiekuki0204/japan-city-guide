@@ -4,7 +4,7 @@
     {
       "name": "astro-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "astro-site"],
+      "runtimeArgs": ["--prefix", "astro-site", "run", "dev"],
       "port": 4321
     }
   ]

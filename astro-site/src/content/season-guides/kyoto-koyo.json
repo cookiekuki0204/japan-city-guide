@@ -25,7 +25,7 @@
       "name": "도후쿠지",
       "area": "히가시야마",
       "tagline": "통천교에서 내려다보는 단풍 계곡",
-      "image": "",
+      "image": "images/tofukuji_koyo.jpg",
       "vibe": "압도적",
       "crowd": "매우 높음",
       "description": "경내를 가로지르는 센교쿠칸 계곡에 약 2천 그루의 단풍나무가 심어져 있습니다. 통천교 회랑에서 계곡을 내려다보면 발밑이 온통 붉은 단풍으로 뒤덮여, 교토 단풍을 대표하는 장면으로 꼽힙니다.",
@@ -69,6 +69,12 @@
           "vibe": "圧巻",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "＋－",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ATofukujiTsutenkyo%20Koyou.jpg"
       }
     },
     {
@@ -126,7 +132,7 @@
       "name": "난젠지",
       "area": "사쿄구",
       "tagline": "수로각과 단풍이 겹치는 풍경",
-      "image": "",
+      "image": "images/nanzenji_koyo.jpg",
       "vibe": "역사적",
       "crowd": "높음",
       "description": "거대한 삼문과 메이지 시대의 벽돌 수로각이 단풍과 어우러지는 독특한 풍경을 가진 사찰입니다. 수로각 아치 사이로 단풍이 걸리는 구도가 사진가들에게 특히 인기 있습니다.",
@@ -164,6 +170,12 @@
           "vibe": "歴史的",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "Nihongarden",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E5%8D%97%E7%A6%85%E5%AF%BA%E3%81%AE%E7%B4%85%E8%91%89.jpg"
       }
     },
     {

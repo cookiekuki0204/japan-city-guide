@@ -6,7 +6,7 @@
  */
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
 import { search, download, creditOf } from './commons.mjs';
-import { QUERIES } from './queries.mjs';
+import { QUERIES, FALLBACK } from './queries.mjs';
 
 const STAGING = '.photo-staging';
 const MANIFEST = `${STAGING}/manifest.json`;
@@ -29,17 +29,23 @@ for (const [ko, { q, slug }] of entries) {
   }
 
   let candidates = [];
+  let used = q;
   try {
     candidates = await search(q, 10);
+    // 좁은 검색어로 비면 장소 이름만으로 한 번 더 찾는다
+    if (!candidates.length && FALLBACK[ko]) {
+      used = FALLBACK[ko];
+      candidates = await search(used, 10);
+    }
   } catch (err) {
     console.log(`  ✗ ${ko} — 검색 실패: ${err.message}`);
     continue;
   }
 
   if (!candidates.length) {
-    console.log(`  · ${ko} (${q}) — 쓸 수 있는 사진 없음`);
+    console.log(`  · ${ko} (${used}) — 쓸 수 있는 사진 없음`);
     missing++;
-    manifest[ko] = { query: q, slug, candidates: [] };
+    manifest[ko] = { query: used, slug, candidates: [] };
     continue;
   }
 
@@ -53,9 +59,9 @@ for (const [ko, { q, slug }] of entries) {
     }
   }
 
-  manifest[ko] = { query: q, slug, candidates: picked };
+  manifest[ko] = { query: used, slug, candidates: picked };
   writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2));
-  console.log(`  ✓ ${ko} — ${picked.length}건 (${picked[0]?.license})`);
+  console.log(`  ✓ ${ko} — ${picked.length}건 (${picked[0]?.license})${used !== q ? ' [2차 검색어]' : ''}`);
   found++;
 }
 

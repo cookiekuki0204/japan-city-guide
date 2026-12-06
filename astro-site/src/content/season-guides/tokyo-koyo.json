@@ -25,7 +25,7 @@
       "name": "리쿠기엔",
       "area": "고마고메",
       "tagline": "에도 다이묘 정원의 단풍 라이트업",
-      "image": "",
+      "image": "images/rikugien_koyo.jpg",
       "vibe": "우아함",
       "crowd": "매우 높음",
       "description": "에도 시대 다이묘 정원의 원형이 가장 잘 남아 있는 곳입니다. 가을이면 쓰쓰지차야 주변의 단풍이 절정을 이루고, 야간 라이트업 기간에는 연못에 비친 붉은 단풍이 도쿄 가을의 대표 풍경으로 꼽힙니다.",
@@ -69,6 +69,12 @@
           "vibe": "優雅",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "saku5885",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E5%85%AD%E7%BE%A9%E5%9C%92%20-%20panoramio.jpg"
       }
     },
     {
@@ -77,7 +83,7 @@
       "name": "메이지진구가이엔 은행나무길",
       "area": "아오야마",
       "tagline": "300m 은행 가로수 터널",
-      "image": "",
+      "image": "images/jingu_gaien_icho.jpg",
       "vibe": "도시적",
       "crowd": "매우 높음",
       "description": "아오야마 거리에서 세이토쿠 기념 회화관까지 이어지는 약 300m의 은행나무길입니다. 좌우 네 줄로 늘어선 나무가 원근감 있게 다듬어져 있어, 길 입구에서 바라보는 구도가 도쿄에서 가장 유명한 가을 사진 포인트 중 하나입니다.",
@@ -121,6 +127,12 @@
           "vibe": "都会的",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "Dick Thomas Johnson from Tokyo, Japan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AMeiji%20Jingu%20Gaien%20Ginkgo%20Festival%20(53442015559).jpg"
       }
     },
     {
@@ -129,7 +141,7 @@
       "name": "신주쿠교엔",
       "area": "신주쿠",
       "tagline": "수종이 다양해 오래 즐기는 단풍",
-      "image": "",
+      "image": "images/shinjuku_gyoen_koyo.jpg",
       "vibe": "여유로움",
       "crowd": "높음",
       "description": "일본 정원·프랑스식 정원·영국식 풍경식 정원이 한 곳에 모여 있어 단풍나무, 플라타너스, 은행 등 물드는 시기가 다른 나무를 차례로 볼 수 있습니다. 그만큼 단풍을 즐길 수 있는 기간이 도쿄에서 가장 깁니다.",
@@ -173,6 +185,12 @@
           "vibe": "ゆったり",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "nesnad",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AAutumn%20leaves%20-%20Shinjuku%20gyoen%20-%20nov%202016.jpg"
       }
     },
     {
@@ -230,7 +248,7 @@
       "name": "다카오산",
       "area": "하치오지",
       "tagline": "도쿄 근교 최고의 단풍 등산",
-      "image": "",
+      "image": "images/takao_koyo.jpg",
       "vibe": "활동적",
       "crowd": "매우 높음",
       "description": "도쿄 도심에서 한 시간이면 닿는 해발 599m의 산으로, 케이블카로 중턱까지 오른 뒤 가볍게 걸어 단풍을 즐길 수 있습니다. 정상 전망대에서는 맑은 날 후지산까지 보입니다.",
@@ -274,6 +292,12 @@
           "vibe": "アクティブ",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "Hotate Chan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E8%96%AC%E7%8E%8B%E9%99%A2%E3%81%AE%E7%B4%85%E8%91%89%20-%20panoramio.jpg"
       }
     }
   ],
