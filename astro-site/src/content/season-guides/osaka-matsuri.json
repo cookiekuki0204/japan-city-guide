@@ -177,7 +177,8 @@
           "whatToWear": "Late July in Osaka is severe. Light clothes, a fan and a handheld cooler are essential.",
           "budget": "Free to watch. Pleasure boats in the tens of thousands of yen. Street food ¥500–1,000.",
           "venueName": "Okawa river near Temmabashi",
-          "venueAccess": "Temmabashi Station, 5 min walk"
+          "venueAccess": "Temmabashi Station, 5 min walk",
+          "scale": "5,000 shells"
         },
         "ja": {
           "name": "天神祭奉納花火",
@@ -197,7 +198,8 @@
           "whatToWear": "7月末の大阪は厳しい暑さです。薄着に扇子や携帯扇風機が欠かせません。",
           "budget": "観覧無料。遊覧船は数万円。屋台は500〜1,000円。",
           "venueName": "大川 天満橋付近",
-          "venueAccess": "天満橋駅 徒歩5分"
+          "venueAccess": "天満橋駅 徒歩5分",
+          "scale": "5,000発"
         }
       },
       "image": "images/tenjin_hanabi.jpg",
@@ -402,7 +404,8 @@
           "whatToWear": "August summer clothes. You will sit on the bank for a long stretch, so a mat is essential.",
           "budget": "Free to watch. Some paid seating available.",
           "venueName": "Yodogawa riverbank, Shin-Kitano",
-          "venueAccess": "Hankyu Juso Station, 15 min walk"
+          "venueAccess": "Hankyu Juso Station, 15 min walk",
+          "scale": "10,000 shells"
         },
         "ja": {
           "name": "なにわ淀川花火大会",
@@ -423,7 +426,8 @@
           "whatToWear": "8月の夏服で。河川敷に長く座るのでレジャーシートが欠かせません。",
           "budget": "観覧無料。一部に有料観覧席あり。",
           "venueName": "淀川河川敷 新北野地区",
-          "venueAccess": "阪急十三駅 徒歩15分"
+          "venueAccess": "阪急十三駅 徒歩15分",
+          "scale": "1万発"
         }
       },
       "image": "images/naniwa_yodogawa_hanabi.jpg",
@@ -506,7 +510,8 @@
           "whatToWear": "1 August is hot. Light, breathable clothes and a fan.",
           "budget": "Free to watch from a distance. Budget only for food and drink nearby.",
           "venueName": "Near PL headquarters (Tondabayashi)",
-          "venueAccess": "Kaminoike Station (Kintetsu Nagano Line)"
+          "venueAccess": "Kaminoike Station (Kintetsu Nagano Line)",
+          "scale": "120,000 shells · 60 min"
         },
         "ja": {
           "name": "PL花火芸術",
@@ -527,7 +532,8 @@
           "whatToWear": "8月1日は暑くなります。軽く通気性のよい服装と扇子を。",
           "budget": "遠景からの観覧は無料。近くでの飲食の予算だけご用意ください。",
           "venueName": "PL教団本部周辺（富田林市）",
-          "venueAccess": "神前駅（近鉄長野線）"
+          "venueAccess": "神前駅（近鉄長野線）",
+          "scale": "12万発・60分"
         }
       }
     },

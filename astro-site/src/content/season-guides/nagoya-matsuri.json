@@ -71,7 +71,16 @@
             "The votive lanterns are lit from evening. Visit the shrine in the day, then take the lanterns, the offertory rites and the fireworks in that order",
             "Atsuta is one of Japan’s three great shrines — avoid very revealing clothing when paying respects",
             "About 10 minutes from Nagoya Station on the Meitetsu or JR lines, so access is very easy"
-          ]
+          ],
+          "dateLabel": "5 June",
+          "summary": "Nagoya’s largest summer festival, at a shrine 2,600 years old — 1,900 votive lanterns and fireworks together",
+          "highlights": [
+            "Nagoya’s largest summer festival, at the 2,600-year-old Atsuta Shrine",
+            "About 1,900 votive lanterns colour the grounds",
+            "Noh, gagaku and yabusame offered in the traditional way",
+            "Fireworks through the night mark the start of summer"
+          ],
+          "scale": "Large"
         },
         "ja": {
           "name": "熱田まつり（尚武祭）",
@@ -81,7 +90,16 @@
             "献灯の点灯は夕方からです。昼は神宮の参拝、夕方は献灯・奉納行事・花火の順でまわってください",
             "熱田神宮は日本三大神宮のひとつです。参拝の際は露出の多い装いを控えてください",
             "名古屋駅から名鉄かJRで10分ほどで、たいへん行きやすい場所です"
-          ]
+          ],
+          "dateLabel": "6月5日",
+          "summary": "二千六百年の歴史をもつ熱田神宮で開かれる名古屋最大の夏祭り。千九百の献灯と花火が重なります",
+          "highlights": [
+            "二千六百年の歴史をもつ熱田神宮で開かれる名古屋最大の夏祭りです",
+            "約千九百の奉納献灯が境内を彩ります",
+            "能、雅楽、流鏑馬などの伝統の奉納行事があります",
+            "夜を明るくする花火が夏のはじまりを告げます"
+          ],
+          "scale": "大規模"
         }
       }
     },
@@ -147,7 +165,15 @@
             "23,000 shells fired in a concentrated 30 minutes. The density is extraordinary, and so is the sound",
             "Paid reserved seats go on sale months ahead; book early for a good one",
             "The way home is badly crowded. Waiting 20 to 30 minutes after the finale before heading for the station is better"
-          ]
+          ],
+          "dateLabel": "Last Saturday in July",
+          "summary": "The largest near Nagoya — 23,000 shells, fired nonstop for 30 minutes",
+          "highlights": [
+            "The largest display near Nagoya, with 23,000 shells",
+            "Thirty minutes without a pause, at overwhelming density",
+            "A 2km viewing stretch along the river, open enough for many angles"
+          ],
+          "scale": "23,000 shells"
         },
         "ja": {
           "name": "豊田おいでんまつり 花火大会",
@@ -158,7 +184,15 @@
             "2万3千発を30分に集めて打ち上げる方式のため密度が並外れており、音の迫力も圧巻です",
             "有料の指定席は数か月前から売り出されます。よい席は前もって押さえてください",
             "帰りの混雑が激しいです。花火が終わってから20〜30分待ってから駅へ向かうほうが楽です"
-          ]
+          ],
+          "dateLabel": "7月最終土曜日",
+          "summary": "名古屋近郊で最大。二万三千発を30分休みなく打ち上げます",
+          "highlights": [
+            "名古屋近郊で最大、二万三千発の大規模な花火大会です",
+            "30分間休みなく打ち上げる、並外れた密度の花火です",
+            "2キロの川沿いが観覧区域で、さまざまな角度から楽しめる開けた会場です"
+          ],
+          "scale": "2万3千発"
         }
       }
     },
@@ -218,7 +252,15 @@
             "Five minutes on foot from Nagoyako Station on the Meiko line, about 20 minutes from Nagoya Station — easy to reach",
             "Being a harbour display you are close to the launch point, so noise and smoke can be strong. Watch from a little further back",
             "The aquarium in the day and the fireworks in the evening make a good single day"
-          ]
+          ],
+          "dateLabel": "A Sunday in mid-July",
+          "summary": "Eight thousand shells over the water of Nagoya Port — a harbour night and its reflection",
+          "highlights": [
+            "A harbour display in the middle of the city, staged on Nagoya Port",
+            "The reflection on the water makes a night view of its own",
+            "Watchable at leisure from around Italian Village and the aquarium"
+          ],
+          "scale": "8,000 shells"
         },
         "ja": {
           "name": "名古屋港まつり 花火大会",
@@ -228,7 +270,15 @@
             "名港線の名古屋港駅から歩いて5分、名古屋駅から20分ほどで行きやすい場所です",
             "港の花火のため打ち上げ地点に近く、音と煙が強いことがあります。すこし離れて見るとよいでしょう",
             "昼に名古屋港水族館を見て、夕方に花火を楽しむ一日の行程をおすすめします"
-          ]
+          ],
+          "dateLabel": "7月中旬の日曜日",
+          "summary": "名古屋港の水面に八千発が上がる、街なかの海上花火。港の夜景と映り込みが特別です",
+          "highlights": [
+            "名古屋港を舞台にした、街なかの海上花火です",
+            "港の水面に映る花火が、ほかにない夜景をつくります",
+            "イタリア村や水族館の一帯からゆったり眺められます"
+          ],
+          "scale": "8,000発"
         }
       },
       "image": "images/nagoyako_hanabi.jpg",
@@ -302,7 +352,16 @@
             "Yoi-matsuri on the Saturday night is the climax. Asa-matsuri on Sunday morning is the quieter one",
             "Viewing space is tight, so good spots have to be taken early",
             "The moment the boats drift slowly down the river is the best time to photograph"
-          ]
+          ],
+          "dateLabel": "Fourth Saturday and Sunday in July",
+          "summary": "A 500-year-old festival on the water: five makiwara boats, 365 lanterns each, drifting down the night river",
+          "highlights": [
+            "An Important Intangible Folk Cultural Property, 500 years old, held on the water",
+            "Five makiwara boats carrying 365 lanterns each — a night scene on the river",
+            "Two days: asa-matsuri in the morning and yoi-matsuri at night",
+            "One of Japan’s three great boat festivals, within reach of Nagoya"
+          ],
+          "scale": "Medium"
         },
         "ja": {
           "name": "尾張津島天王祭",
@@ -313,7 +372,16 @@
             "土曜の夜の宵祭が最高潮です。日曜の朝の朝祭はゆったりと楽しめます",
             "見物の場所が狭いため、よい席は早くに確保する必要があります",
             "巻藁船が川をゆっくり流れる瞬間が、もっともよい撮影の機会です"
-          ]
+          ],
+          "dateLabel": "7月第4土・日曜日",
+          "summary": "五百年続く水上の祭り。三百六十五の提灯を灯した巻藁船五艘が夜の川を流れます",
+          "highlights": [
+            "国の重要無形民俗文化財で、五百年続く水上の祭りです",
+            "巻藁船五艘に三百六十五の提灯 — 水の上の幻想的な夜景です",
+            "朝まつりと宵まつり、二日にわたる盛大な祭りです",
+            "名古屋の近くで見られる日本三大川祭のひとつです"
+          ],
+          "scale": "中規模"
         }
       }
     },
@@ -383,7 +451,15 @@
             "Held the first Saturday in August, which fits neatly into a Nagoya summer",
             "Okazaki Castle and its Tokugawa sites in the day, then the fireworks in the evening",
             "Trains home are badly crowded. Allow 30 minutes after the finale before moving"
-          ]
+          ],
+          "dateLabel": "First Saturday in August",
+          "summary": "Twenty thousand shells over Okazaki Castle, where Tokugawa Ieyasu was born",
+          "highlights": [
+            "Twenty thousand shells over Okazaki, Ieyasu’s home town",
+            "The castle silhouette against the fireworks makes a historic scene",
+            "Thirty minutes from Nagoya by Meitetsu — ideal for a day trip"
+          ],
+          "scale": "20,000 shells"
         },
         "ja": {
           "name": "岡崎城下 花火大会",
@@ -394,7 +470,15 @@
             "8月の第一土曜日の開催で、名古屋の夏の旅程に組み込みやすいです",
             "昼に岡崎城と徳川ゆかりの地を見て、夕方に花火を見る順路をおすすめします",
             "帰りの電車の混雑が激しいです。花火のあと30分ほど余裕をおいて動いてください"
-          ]
+          ],
+          "dateLabel": "8月第1土曜日",
+          "summary": "徳川家康の故郷・岡崎城を背に上がる二万発の花火",
+          "highlights": [
+            "家康の故郷である岡崎を彩る二万発の大きな花火です",
+            "岡崎城の影と花火が重なる、歴史を感じる眺めです",
+            "名古屋から名鉄で30分、日帰りの行き先として最適です"
+          ],
+          "scale": "2万発"
         }
       }
     },
@@ -453,7 +537,7 @@
       "scale": "대규모",
       "summary": "노부나가·히데요시·이에야스 3영걸이 되살아나는 도카이 최대 역사 코스튬 퍼레이드. 2,000명이 나고야 도심을 행진하는 10월의 장관이에요.",
       "crowd": "나고야 최대 행사 중 하나라 도심 전체가 붐벼요. 대중교통 이용을 강력 권장하고, 주변 식당은 만석이 되기 쉬우니 점심은 일찍 해결하세요.",
-      "whatToWear": "10월 나고야 낮은 쾌적하지만 저녁엔 쌀쌔요. 가벼운 재킷을 챙기세요.",
+      "whatToWear": "10월 나고야 낮은 쾌적하지만 저녁엔 쌀쌀해요. 가벼운 재킷을 챙기세요.",
       "budget": "무료 관람. 나고야성 입장 500엔. 식사 1인 1,000~2,000엔.",
       "officialUrl": "https://www.nagoyamatsuri.jp/",
       "i18n": {
@@ -466,7 +550,16 @@
             "The parade route is about 3km. Picking a few viewing points along it in advance is more efficient",
             "Buying the Nagoya Castle ticket (500 yen) as well lets you see inside the castle too",
             "The dates change year to year — check the official announcement"
-          ]
+          ],
+          "dateLabel": "Third Saturday and Sunday in October",
+          "summary": "Nobunaga, Hideyoshi and Ieyasu brought back to life — the Tokai region’s largest costume parade, 2,000 strong",
+          "highlights": [
+            "A parade of the three heroes: Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu",
+            "About 2,000 take part, in the largest historical costume parade in Tokai",
+            "Over 400 years old, with gilded armour and ornate mikoshi",
+            "The procession runs through the city as far as Nagoya Castle"
+          ],
+          "scale": "Large"
         },
         "ja": {
           "name": "名古屋まつり",
@@ -477,7 +570,16 @@
             "行列の道筋は約3キロです。途中に見物の場所をいくつか決めて動くと効率がよいです",
             "名古屋城の入場券（500円）もあわせて買い、城の内部もまわるのをおすすめします",
             "年によって日付が変わります。公式の知らせで必ず確かめてください"
-          ]
+          ],
+          "dateLabel": "10月第3土・日曜日",
+          "summary": "信長・秀吉・家康の三英傑がよみがえる、東海最大の時代行列。二千人が名古屋の街を進みます",
+          "highlights": [
+            "織田信長・豊臣秀吉・徳川家康の三英傑の行列です",
+            "約二千人が参加する、東海で最大の時代行列です",
+            "四百年を超える伝統をもち、金の甲冑と華やかな神輿が連なります",
+            "名古屋城の前まで続く、街なかの壮大な行列です"
+          ],
+          "scale": "大規模"
         }
       }
     }

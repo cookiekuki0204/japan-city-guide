@@ -480,7 +480,8 @@
           "whatToWear": "Early August summer clothes. Insect repellent is advisable by the river.",
           "budget": "Free to watch.",
           "venueName": "Uji riverbank (Uji, Kyoto)",
-          "venueAccess": "Uji Station (JR Nara Line / Keihan Uji Line)"
+          "venueAccess": "Uji Station (JR Nara Line / Keihan Uji Line)",
+          "scale": "5,000 shells"
         },
         "ja": {
           "name": "宇治川花火大会",
@@ -501,7 +502,8 @@
           "whatToWear": "8月初旬の夏服で。川辺なので虫よけがあると安心です。",
           "budget": "観覧無料。",
           "venueName": "宇治川河川敷（京都府宇治市）",
-          "venueAccess": "宇治駅（JR奈良線・京阪宇治線）"
+          "venueAccess": "宇治駅（JR奈良線・京阪宇治線）",
+          "scale": "5,000発"
         }
       }
     },

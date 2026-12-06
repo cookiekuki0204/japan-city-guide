@@ -116,26 +116,56 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
    영어·일본어 페이지에서 본문이 한국어로 떨어지는 비율을 본다.
    폴백이 걸려 있어 화면은 깨지지 않지만, 섞여 보이는 정도를 알아야 한다. */
 {
+  /* 항목에 이름만 번역돼 있어도 '번역됨'으로 세면, 화면은 한국어투성이인데
+     진행률은 100%로 나온다. 실제로 화면에 나오는 필드를 하나씩 센다. */
+  const SPOT_FIELDS = ['name', 'area', 'tagline', 'description', 'tips', 'station'];
+  const EVENT_FIELDS = [
+    'name', 'dateLabel', 'summary', 'highlights', 'tips',
+    'venueName', 'venueAccess', 'crowd', 'whatToWear', 'budget', 'scale', 'note',
+  ];
+
+  const filled = (v) => {
+    if (v === undefined || v === null) return false;
+    if (typeof v === 'string') return v.trim().length > 0;
+    if (Array.isArray(v)) return v.length > 0;
+    return true;
+  };
+
   const rows = [];
   let doneAll = 0;
   let totalAll = 0;
+
   for (const f of walk(path.join(CONTENT, 'season-guides')).sort()) {
     const d = read(f);
-    const items = [...(d.spots ?? []), ...(d.events ?? [])];
-    if (!items.length) continue;
+    const groups = [
+      { items: d.spots ?? [], fields: SPOT_FIELDS },
+      { items: d.events ?? [], fields: EVENT_FIELDS },
+    ];
+
     for (const locale of ['en', 'ja']) {
-      const done = items.filter((i) => i.i18n?.[locale]?.name).length;
+      let done = 0;
+      let total = 0;
+      for (const { items, fields } of groups) {
+        for (const item of items) {
+          // 한국어 원문에 없는 필드는 번역할 것도 없으므로 세지 않는다
+          const wanted = fields.filter((k) => filled(item[k]));
+          total += wanted.length;
+          done += wanted.filter((k) => filled(item.i18n?.[locale]?.[k])).length;
+        }
+      }
+      if (!total) continue;
       doneAll += done;
-      totalAll += items.length;
-      if (done < items.length) {
-        rows.push(`\`${path.basename(f, '.json')}\` ${locale} — ${done}/${items.length}`);
+      totalAll += total;
+      if (done < total) {
+        rows.push(`\`${path.basename(f, '.json')}\` ${locale} — ${done}/${total} 필드`);
       }
     }
   }
+
   if (totalAll) {
     const pct = Math.round((doneAll / totalAll) * 100);
     if (pct < 100) {
-      add('info', '번역', `콘텐츠 번역 ${pct}% (${doneAll}/${totalAll} 항목)`, rows.slice(0, 8));
+      add('info', '번역', `콘텐츠 번역 ${pct}% (${doneAll}/${totalAll} 필드)`, rows.slice(0, 10));
     }
   }
 }

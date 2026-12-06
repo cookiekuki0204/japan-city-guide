@@ -76,7 +76,16 @@
             "Events run daily from 1 to 14 July as well. Oiyama is not the whole festival",
             "It is a 10–15 minute walk from Hakata Station, so access is easy",
             "Lodging in Hakata fills early during the festival (1–15 July); book two or three months ahead"
-          ]
+          ],
+          "dateLabel": "1–15 July (finale Oiyamakasa: 15 July, 04:59)",
+          "summary": "The peak of one of Japan’s three great festivals, which heats Hakata through July",
+          "highlights": [
+            "Over 770 years old; UNESCO Intangible Cultural Heritage",
+            "A one-tonne kakiyama carried at a flat run for about 5km",
+            "Oiyamakasa — a 4:59am start, the high point of Hakata’s year",
+            "Kazariyama floats over 15m tall on display (1–14 July)"
+          ],
+          "scale": "Large"
         },
         "ja": {
           "name": "博多祇園山笠",
@@ -87,7 +96,16 @@
             "7月1日から14日まで毎日さまざまな行事があります。追い山だけがこの祭りではありません",
             "博多駅から歩いて10〜15分の距離で、行きやすい場所です",
             "山笠の期間（7月1〜15日）は博多の宿が早くに埋まるため、二、三か月前の予約をおすすめします"
-          ]
+          ],
+          "dateLabel": "7月1〜15日（締めくくりの追い山：7月15日 午前4時59分〜）",
+          "summary": "7月のひと月、博多を熱くする日本三大祭のひとつ、その迫力の極み",
+          "highlights": [
+            "770年を超える歴史をもち、ユネスコ無形文化遺産に登録されています",
+            "一トンの舁き山を担いで約5キロを全力で駆け抜けます",
+            "追い山 — 午前4時59分の出発、博多最大の見どころ",
+            "高さ15メートルを超える飾り山の展示（7月1〜14日）"
+          ],
+          "scale": "大規模"
         }
       }
     },
@@ -153,7 +171,15 @@
             "Nagasaki in July, just after the rains, is very hot and humid. Sun protection is essential",
             "The port is a 10–15 minute walk from Nagasaki Station",
             "Pairing it with Chinatown (Shinchi) nearby gives you the full sense of the city’s foreign air"
-          ]
+          ],
+          "dateLabel": "Late July",
+          "summary": "Dragon boats racing in Nagasaki harbour, a festival with a foreign accent",
+          "highlights": [
+            "Over 400 years old, derived from Chinese dragon boat racing",
+            "Boats of about 30 rowers, with carved dragon heads",
+            "A traditional event set against Nagasaki’s distinctly foreign harbour"
+          ],
+          "scale": "Medium"
         },
         "ja": {
           "name": "長崎ペーロン選手権大会",
@@ -164,7 +190,15 @@
             "7月の長崎は梅雨明け直後でとても暑く湿気が強いため、日よけの備えが欠かせません",
             "長崎駅から港までは歩いて10〜15分の距離です",
             "期間中は近くの中華街（新地中華街）もあわせて訪れると、長崎らしい異国の趣を味わえます"
-          ]
+          ],
+          "dateLabel": "7月下旬",
+          "summary": "長崎港で龍船が競い合う、異国の趣をもつペーロンの祭り",
+          "highlights": [
+            "四百年を超える歴史をもち、中国の龍船に由来します",
+            "およそ30人が乗り込み、龍頭を飾ったペーロン舟で競漕します",
+            "長崎の異国情緒ある港の風景と溶け合う伝統行事です"
+          ],
+          "scale": "中規模"
         }
       }
     },
@@ -224,7 +258,15 @@
             "Reachable from central Fukuoka on the JR Kagoshima line",
             "August in Fukuoka is hot and humid — carry what you need to stay hydrated",
             "The park is large, so there is less competition for space. Arriving an hour ahead still finds you a good spot"
-          ]
+          ],
+          "dateLabel": "August",
+          "summary": "Ten thousand shells over the shore of Higashi-ku on a summer night",
+          "highlights": [
+            "About 10,000 shells sent up over the Genkai Sea",
+            "Sea and fireworks together, seen from the beach",
+            "One of the largest displays within Fukuoka city"
+          ],
+          "scale": "10,000 shells"
         },
         "ja": {
           "name": "福岡市東区花火大会",
@@ -234,7 +276,15 @@
             "福岡の中心部からJR鹿児島本線で行けます",
             "8月の福岡はとても暑く湿気が強いため、水分を補う備えが欠かせません",
             "公園が広いので場所取りの競争はゆるやかです。一時間前に着いてもよい場所が見つかります"
-          ]
+          ],
+          "dateLabel": "8月",
+          "summary": "福岡市東区の海辺で楽しむ夏の夜の一万発",
+          "highlights": [
+            "玄界灘の海の上に打ち上げる約一万発",
+            "浜辺から眺める、海と花火の重なり",
+            "福岡市内では最大級の花火大会です"
+          ],
+          "scale": "1万発"
         }
       }
     },
@@ -298,7 +348,15 @@
             "Oita is about 30 minutes from Beppu Onsen — a Beppu-plus-fireworks overnight works well",
             "August in southern Kyushu is very hot; water and sunscreen are both needed",
             "Reachable from Oita Station by public transport or taxi"
-          ]
+          ],
+          "dateLabel": "August",
+          "summary": "Ten thousand large shells over the Oita shore, a southern Kyushu summer night",
+          "highlights": [
+            "The leading display in eastern Kyushu",
+            "Known for its starmine — rapid continuous firing",
+            "Close to the onsen town of Beppu; the hot spring and the fireworks pair well"
+          ],
+          "scale": "10,000 shells"
         },
         "ja": {
           "name": "大分大平原花火大会",
@@ -308,7 +366,15 @@
             "大分は別府温泉から30分ほどの距離です。別府温泉と花火を組み合わせた一泊の行程をおすすめします",
             "九州南部の8月はとても暑く、十分な水分と日焼け止めが必要です",
             "大分駅から公共交通かタクシーで向かえます"
-          ]
+          ],
+          "dateLabel": "8月",
+          "summary": "大分の水辺に上がる、九州南部の夏の夜の大玉一万発",
+          "highlights": [
+            "九州東部を代表する花火大会です",
+            "スターマイン（連続打ち上げ）の演出に長けています",
+            "温泉の町・別府が近く、温泉と花火を組み合わせる旅が人気です"
+          ],
+          "scale": "1万発"
         }
       }
     },
@@ -371,7 +437,15 @@
             "Two days, 15–16 August. The night of the 16th is the climax",
             "About an hour from Kumamoto Station by Sanko bus",
             "Yamaga has many onsen ryokan — the festival and a hot spring make a good pairing"
-          ]
+          ],
+          "dateLabel": "15–16 August",
+          "summary": "A 2,000-year-old Yamaga summer rite, with gilded paper lanterns carried on the head",
+          "highlights": [
+            "A thousand women in white yukata dance with gilded paper lanterns on their heads",
+            "Sennin Toro Odori — the thousand-lantern dance, and the night view it makes",
+            "An Intangible Folk Cultural Property of Kumamoto prefecture"
+          ],
+          "scale": "Medium"
         },
         "ja": {
           "name": "山鹿灯籠まつり",
@@ -382,7 +456,15 @@
             "8月15日から16日の二日間で、16日の夜が最高潮です",
             "熊本駅から産交バスで一時間ほどの距離です",
             "山鹿の市内には温泉旅館が多く、祭りと温泉をあわせた旅程をおすすめします"
-          ]
+          ],
+          "dateLabel": "8月15〜16日",
+          "summary": "和紙に金箔の灯籠を頭に載せる、二千年続く山鹿の夏の儀",
+          "highlights": [
+            "白い浴衣の女性千人が金箔の和紙灯籠を頭に載せて舞います",
+            "千人灯籠踊り — その幻想的な夜の景色",
+            "熊本県の無形民俗文化財です"
+          ],
+          "scale": "中規模"
         }
       }
     },
@@ -444,7 +526,15 @@
             "Being held in October, you get it in cool weather instead of the August heat",
             "Over an hour from Kumamoto Station by JR or bus; check connections in advance",
             "Paid reserved seats go on sale months ahead. Book early for a good one"
-          ]
+          ],
+          "dateLabel": "Third Saturday in October",
+          "summary": "Japan’s most prestigious fireworks competition — a stage where the makers’ craft is judged",
+          "highlights": [
+            "One of Japan’s three great fireworks events",
+            "Top makers from across the country compete on new work before judges",
+            "About 15,000 shells, and over a million spectators"
+          ],
+          "scale": "15,000 shells"
         },
         "ja": {
           "name": "やつしろ全国花火競技大会",
@@ -455,7 +545,15 @@
             "10月の開催なので、8月の暑さを避けて涼しい天気のなかで楽しめます",
             "熊本駅からJRかバスで一時間以上かかります。交通の便を前もって確かめてください",
             "有料の指定席は数か月前から売り出されます。よい席を望むなら早めに押さえてください"
-          ]
+          ],
+          "dateLabel": "10月第3土曜日",
+          "summary": "日本でもっとも格式の高い花火競技大会。職人の技が競われる舞台です",
+          "highlights": [
+            "日本三大花火大会のひとつです",
+            "全国の一流の花火師が新しい技を競う審査制の大会です",
+            "約一万五千発、観客は百万人を超えます"
+          ],
+          "scale": "1万5千発"
         }
       }
     }
