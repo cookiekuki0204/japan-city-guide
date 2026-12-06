@@ -4,14 +4,61 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --color-sakura: #ffb7c5;
-  --color-sakura-light: #ffd1dc;
-  --color-sakura-dark: #ea2a33;
+  /* 본문은 산세리프, 제목은 명조.
+     세 언어(한국어·영어·일본어)를 모두 담는 글꼴로 맞췄다.
+     실제 글꼴 파일은 BaseLayout 이 언어별로 불러온다. */
+  --font-sans: "Noto Sans KR", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif KR", "Noto Serif JP", ui-serif, Georgia, serif;
+
+  /* 계절 악센트 — 페이지의 성격을 정하는 단 하나의 색 */
+  --color-sakura: #e0588a;
+  --color-matsuri: #2f7fd4;
+  --color-koyo: #d4662a;
+  --color-fuyu: #4a74c9;
+
+  /* 중립색은 회색이 아니라 먹빛으로 — 종이와 먹의 대비를 쓴다 */
+  --color-ink-50: #faf8f6;
+  --color-ink-100: #f2eeea;
+  --color-ink-200: #e3ddd6;
+  --color-ink-300: #c8bfb5;
+  --color-ink-400: #9a9088;
+  --color-ink-500: #6f665f;
+  --color-ink-600: #4d4641;
+  --color-ink-700: #342f2b;
+  --color-ink-800: #211d1b;
+  --color-ink-900: #151211;
+  --color-ink-950: #0d0b0a;
+}
+
+:root {
+  /* 페이지마다 계절 악센트를 덮어쓴다 (BaseLayout 에서 주입) */
+  --accent: var(--color-sakura);
+  --accent-soft: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
 }
 
 body {
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 제목은 명조로 — 본문 산세리프와 역할을 나눈다 */
+.font-display {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+/* 본문 글줄은 65자 안팎에서 가장 읽기 좋다 */
+.prose-measure {
+  max-width: 38rem;
 }
 
 /* 계절 배경 효과(#season-fx)는 고정 캔버스라 본문 위를 덮을 수 있다.
@@ -20,4 +67,20 @@ body > main,
 body > footer {
   position: relative;
   z-index: 1;
+}
+
+/* 키보드 사용자에게 초점이 보이도록 */
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

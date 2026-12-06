@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import SeasonEffects from '../components/SeasonEffects.astro';
 import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE_VERIFICATION } from '../lib/ads';
+import { SEASON_META } from '../lib/season';
 import type { SeasonType } from '../lib/season';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localePath, stripLocale } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
@@ -25,6 +26,21 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 /* 같은 내용의 다른 언어 판이 있음을 검색엔진에 알린다.
    언어 접두사를 떼어 기준 경로를 구한 뒤 각 언어 주소를 만든다. */
 const basePath = stripLocale(Astro.url.pathname).replace(/\/$/, '') || '/';
+/* 글꼴은 언어별로만 불러온다 — 한국어 페이지에 일본어 글꼴까지 받을 이유가 없다.
+   Noto 계열은 한·영·일을 한 가족으로 덮어 세 언어가 같은 인상을 준다. */
+const FONT_FAMILIES: Record<string, string[]> = {
+  ko: ['Noto+Sans+KR:wght@400;500;700', 'Noto+Serif+KR:wght@600;700'],
+  ja: ['Noto+Sans+JP:wght@400;500;700', 'Noto+Serif+JP:wght@600;700'],
+  en: ['Noto+Sans:wght@400;500;700', 'Noto+Serif:wght@600;700'],
+};
+const fontHref =
+  'https://fonts.googleapis.com/css2?' +
+  (FONT_FAMILIES[locale] ?? FONT_FAMILIES.ko).map((f) => `family=${f}`).join('&') +
+  '&display=swap';
+
+/* 계절이 정해진 페이지는 그 계절 색을 페이지 전체 악센트로 쓴다 */
+const accent = season ? SEASON_META[season].accent : null;
+
 const alternates = (alternateLinks ? LOCALES : []).map((l) => ({
   locale: l,
   href: new URL(localePath(basePath, l), Astro.site).href,
@@ -38,6 +54,10 @@ const alternates = (alternateLinks ? LOCALES : []).map((l) => ({
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href={fontHref} />
 
     <title>{title} | Japan City Guide</title>
     <meta name="description" content={description} />
@@ -83,7 +103,10 @@ const alternates = (alternateLinks ? LOCALES : []).map((l) => ({
       }
     </script>
   </head>
-  <body class="min-h-screen bg-slate-50 font-sans text-slate-950 antialiased dark:bg-slate-950 dark:text-white">
+  <body
+    class="min-h-screen bg-ink-50 font-sans text-ink-900 antialiased dark:bg-ink-950 dark:text-ink-100"
+    style={accent ? `--accent:${accent}` : undefined}
+  >
     <SeasonEffects season={season} />
     <Header locale={locale} hasAlternates={alternateLinks} />
     <slot />

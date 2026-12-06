@@ -2,8 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SeasonHero from '../components/SeasonHero.astro';
 import AdSlot from '../components/AdSlot.astro';
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { guideYear } from '../lib/holidays';
+import { resolveImage } from '../lib/images';
 import { DEFAULT_LOCALE, cityName, localePath, useTranslations } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
@@ -11,45 +13,103 @@ interface Props { locale?: Locale }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = useTranslations(locale);
 
-const cities = (await getCollection('cities')).sort((a, b) => a.data.order - b.data.order);
 // 연도를 적어 두지 않는다 — 해가 바뀌면 주 1회 자동 재배포가 갱신한다
 const YEAR = guideYear();
+
+const cities = (await getCollection('cities')).sort((a, b) => a.data.order - b.data.order);
+const guides = await getCollection('seasonGuides');
+
+/* 도시 카드에 쓸 대표 사진 — 그 도시 가이드의 첫 사진을 끌어온다.
+   따로 관리하는 히어로 이미지 목록을 두면 또 어긋나므로 콘텐츠에서 가져온다. */
+const cityCards = await Promise.all(
+  cities.map(async (city) => {
+    const pool = guides
+      .filter((g) => g.data.cityId === city.id)
+      .flatMap((g) => g.data.spots.map((s) => s.image))
+      .filter(Boolean) as string[];
+    let photo = null;
+    for (const p of pool) {
+      photo = await resolveImage(p);
+      if (photo) break;
+    }
+    return {
+      id: city.id,
+      name: cityName(city.id, locale, city.data.name),
+      nameJa: city.data.nameJa,
+      description: city.data.description,
+      emoji: city.data.emoji,
+      photo,
+    };
+  })
+);
 ---
 
-<BaseLayout
-  title={t('home.title', { year: YEAR })}
-  description={t('home.description', { year: YEAR })}
-  locale={locale}
->
-  <main class="mx-auto max-w-6xl px-6 pb-24 pt-20">
-    <div class="text-center">
-      <h1 class="text-4xl font-black leading-tight tracking-tight sm:text-6xl">
+<BaseLayout title={t('home.title', { year: YEAR })} description={t('home.description', { year: YEAR })} locale={locale}>
+  <main class="pb-24">
+    {/* ── 머리말 ── */}
+    <section class="mx-auto max-w-6xl px-6 pt-16 sm:pt-24">
+      <p class="text-[11px] font-bold uppercase tracking-[0.3em] text-[--accent]">
+        Japan City Guide · {YEAR}
+      </p>
+      <h1 class="font-display mt-5 max-w-3xl text-[2.6rem] leading-[1.12] sm:text-6xl">
         {t('home.heading')}
       </h1>
-      <p class="mx-auto mt-6 mb-16 max-w-xl text-lg text-slate-600 dark:text-slate-300">
+      <p class="prose-measure mt-5 text-lg leading-relaxed text-ink-500 dark:text-ink-300">
         {t('home.sub')}
       </p>
-    </div>
+    </section>
 
-    <SeasonHero locale={locale} />
+    {/* ── 지금 계절 ── */}
+    <section class="mx-auto mt-12 max-w-6xl px-6">
+      <SeasonHero locale={locale} />
+    </section>
 
+    {/* ── 도시 ── */}
+    <section class="mx-auto mt-20 max-w-6xl px-6">
+      <div class="flex items-baseline justify-between gap-4 border-b border-ink-200 pb-3 dark:border-ink-800">
+        <h2 class="font-display text-xl sm:text-2xl">{t('home.cities')}</h2>
+        <span class="text-xs font-bold tabular-nums text-ink-400">{cities.length}</span>
+      </div>
+
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {cityCards.map((city) => (
+          <a
+            href={localePath(`/${city.id}`, locale)}
+            class="group relative overflow-hidden rounded-2xl bg-ink-800 no-underline shadow-sm transition-transform duration-300 hover:-translate-y-1"
+          >
+            {city.photo ? (
+              <Image
+                src={city.photo}
+                alt={city.name}
+                widths={[400, 800]}
+                sizes="(min-width: 1024px) 380px, (min-width: 640px) 45vw, 90vw"
+                quality={68}
+                loading="lazy"
+                decoding="async"
+                class="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105 sm:aspect-[3/4]"
+              />
+            ) : (
+              <div class="flex aspect-[4/5] w-full items-center justify-center text-5xl sm:aspect-[3/4]">
+                {city.emoji}
+              </div>
+            )}
+
+            {/* 사진 위 글자가 읽히도록 아래쪽을 어둡게 덮는다 */}
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+
+            <div class="absolute inset-x-0 bottom-0 p-6 text-left">
+              <p class="text-[11px] font-bold tracking-[0.2em] text-white/70">{city.nameJa}</p>
+              <h3 class="font-display mt-1 text-2xl text-white">{city.name}</h3>
+              <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-white/80">
+                {city.description}
+              </p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {/* 광고는 내용을 다 보여준 뒤에 */}
     <AdSlot name="home" locale={locale} />
-
-    <div class="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {cities.map((city) => (
-        <a
-          href={localePath(`/${city.id}`, locale)}
-          class="rounded-3xl border border-slate-200 bg-white p-7 no-underline shadow-sm transition-transform hover:-translate-y-1 dark:border-white/10 dark:bg-white/5"
-        >
-          <span class="text-3xl">{city.data.emoji}</span>
-          <h2 class="mt-3 text-2xl font-black text-slate-900 dark:text-white">
-            {cityName(city.id, locale, city.data.name)}
-          </h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
-            {city.data.description}
-          </p>
-        </a>
-      ))}
-    </div>
   </main>
 </BaseLayout>
