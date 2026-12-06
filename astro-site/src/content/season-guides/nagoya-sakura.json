@@ -243,7 +243,13 @@
         },
         {
           "name": "나고야 성 (Nagoya Castle)",
-          "description": "노리타케의 숲에서 메구루 버스나 대중교통으로 금방 닿을 수 있는 나고야의 상징입니다. 에도 시대의 화려한 혼마루 고텐과 황금빛 '킨샤치'를 볼 수 있는 역사적 중심지입니다."
+          "description": "노리타케의 숲에서 메구루 버스나 대중교통으로 금방 닿을 수 있는 나고야의 상징입니다. 에도 시대의 화려한 혼마루 고텐과 황금빛 '킨샤치'를 볼 수 있는 역사적 중심지입니다.",
+          "image": "images/nagoya_castle.jpg",
+          "credit": {
+            "photographer": "Gang Hao",
+            "source": "Unsplash",
+            "url": "https://unsplash.com/photos/8Zq_cYOJ4ZU"
+          }
         },
         {
           "name": "츠타야 서점 이온몰 나고야 노리타케 가든 (Tsutaya Books at Aeon Mall)",

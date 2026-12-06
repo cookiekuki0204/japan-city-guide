@@ -17,6 +17,10 @@ const cities = defineCollection({
 
 /** 스팟 근처의 볼거리 / 먹을거리 — 이름과 한 줄 설명은 공통, 평점·링크는 식당류만 갖는다 */
 const placeSchema = z.object({
+  /** 외부에서 받은 사진의 출처. 표기 의무가 없어도 밝혀 둔다 */
+  credit: z
+    .object({ photographer: z.string(), source: z.string(), url: z.string().url().optional() })
+    .optional(),
   i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   name: z.string(),
   description: z.string(),
