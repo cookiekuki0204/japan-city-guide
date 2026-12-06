@@ -1,0 +1,214 @@
+/**
+ * 사이트 정기 점검.
+ *
+ * 계절 가이드는 시간이 지나면 조용히 낡는다. 연도가 박힌 문구, 끊긴 링크,
+ * 사라진 이미지처럼 눈에 안 띄는 것들을 찾아 리포트로 만든다.
+ *
+ *   node scripts/health-check.mjs            점검만
+ *   node scripts/health-check.mjs --live     배포된 사이트까지 확인
+ *
+ * 문제가 있으면 종료 코드 1, 리포트는 stdout(마크다운), 요약은 stderr.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const CONTENT = path.join(ROOT, 'src/content');
+const DIST = path.join(ROOT, 'dist');
+const SITE = 'https://japan-city-guide.com';
+const CHECK_LIVE = process.argv.includes('--live');
+
+const findings = [];
+const add = (level, area, message, detail) =>
+  findings.push({ level, area, message, detail });
+
+const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
+const walk = (dir) =>
+  fs.existsSync(dir)
+    ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+        const full = path.join(dir, e.name);
+        return e.isDirectory() ? walk(full) : [full];
+      })
+    : [];
+
+const now = new Date();
+const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear();
+
+/* ── 1. 콘텐츠에 박힌 연도 ───────────────────────────────── */
+{
+  const stale = [];
+  for (const f of walk(CONTENT).filter((f) => f.endsWith('.json'))) {
+    const text = fs.readFileSync(f, 'utf8');
+    for (const m of text.matchAll(/"[^"]*?((?:19|20)\d{2})년[^"]*"/g)) {
+      const year = Number(m[1]);
+      // 역사 서술(1733년 기원 등)은 과거라 문제없다. 올해 전후만 본다.
+      if (year >= guideYear - 1 && year <= guideYear + 5) {
+        stale.push(`\`${path.relative(ROOT, f)}\` — ${m[0].slice(0, 90)}`);
+      }
+    }
+  }
+  if (stale.length) {
+    add('warn', '콘텐츠', `특정 연도를 단정하는 문구 ${stale.length}건`, stale.slice(0, 10));
+  }
+}
+
+/* ── 2. 콘텐츠 갱신 시점 ─────────────────────────────────── */
+{
+  const old = [];
+  for (const f of walk(path.join(CONTENT, 'season-guides'))) {
+    const d = read(f);
+    if (!d.updated) continue;
+    const months = (now - new Date(d.updated)) / 86400000 / 30.4;
+    if (months >= 12) old.push(`\`${path.basename(f)}\` — ${d.updated} (약 ${Math.floor(months)}개월 전)`);
+  }
+  if (old.length) add('warn', '콘텐츠', `1년 이상 갱신되지 않은 가이드 ${old.length}건`, old);
+}
+
+/* ── 3. 참조된 이미지가 실제로 있는지 ────────────────────── */
+{
+  const missing = [];
+  const check = (p, where) => {
+    if (!p || /^https?:/i.test(p)) return;
+    if (!fs.existsSync(path.join(ROOT, 'src/assets', p))) missing.push(`${where} → \`${p}\``);
+  };
+  for (const f of walk(CONTENT).filter((f) => f.endsWith('.json'))) {
+    const d = read(f);
+    const name = path.basename(f);
+    for (const s of d.spots ?? []) {
+      check(s.image, `${name} / ${s.name}`);
+      for (const a of s.attractions ?? []) check(a.image, `${name} / ${s.name} / ${a.name}`);
+    }
+    check(d.heroImage, `${name} / hero`);
+    for (const g of [...(d.gallery ?? []), ...(d.cards ?? [])]) check(g, name);
+  }
+  if (missing.length) add('error', '이미지', `존재하지 않는 이미지 참조 ${missing.length}건`, missing.slice(0, 10));
+}
+
+/* ── 4. 외부 핫링크 ──────────────────────────────────────── */
+{
+  const hot = [];
+  for (const f of walk(CONTENT).filter((f) => f.endsWith('.json'))) {
+    for (const m of fs.readFileSync(f, 'utf8').matchAll(/"(https?:\/\/images\.unsplash[^"]+)"/g)) {
+      hot.push(`\`${path.basename(f)}\``);
+      break;
+    }
+  }
+  if (hot.length) add('info', '이미지', `외부 핫링크가 남은 파일 ${hot.length}건 (출처가 내리면 깨짐)`, [...new Set(hot)]);
+}
+
+/* ── 5. 광고 슬롯 ────────────────────────────────────────── */
+{
+  const ads = fs.readFileSync(path.join(ROOT, 'src/lib/ads.ts'), 'utf8');
+  const empty = [...ads.matchAll(/^\s*(\w+):\s*''/gm)].map((m) => m[1]);
+  if (empty.length) add('info', '광고', `슬롯 ID가 비어 광고가 나가지 않는 위치 ${empty.length}곳`, empty);
+}
+
+/* ── 6. 춘분·추분 표가 몇 년 남았는지 ────────────────────── */
+{
+  const src = fs.readFileSync(path.join(ROOT, 'src/lib/holidays.ts'), 'utf8');
+  const years = [...src.matchAll(/^\s*(20\d{2}):\s*\{\s*vernal/gm)].map((m) => Number(m[1]));
+  const last = Math.max(...years, 0);
+  if (last - guideYear <= 1) {
+    add('error', '공휴일', `춘분·추분 표가 ${last}년까지뿐입니다 (기준 ${guideYear}년)`,
+      ['관보 공고를 확인해 holidays.ts 의 EQUINOX 에 연도를 추가해야 합니다.']);
+  } else if (last - guideYear <= 3) {
+    add('warn', '공휴일', `춘분·추분 표가 ${last}년까지 — ${last - guideYear}년 남음`);
+  }
+}
+
+/* ── 7. 빌드 결과 점검 ───────────────────────────────────── */
+if (fs.existsSync(DIST)) {
+  const pages = walk(DIST).filter((f) => f.endsWith('.html'));
+  const exists = new Set();
+  for (const p of pages) {
+    const u = '/' + path.relative(DIST, p).replace(/index\.html$/, '').replace(/\\/g, '/');
+    exists.add(u.replace(/\/$/, '') || '/');
+    exists.add('/' + path.relative(DIST, p).replace(/\.html$/, '').replace(/\\/g, '/'));
+  }
+  const broken = new Map();
+  for (const p of pages) {
+    const html = fs.readFileSync(p, 'utf8');
+    for (const m of html.matchAll(/href="(\/[^"#?]*)"/g)) {
+      const href = m[1];
+      if (/\.(webp|jpe?g|png|css|js|xml|txt|ico|svg)$/i.test(href) || href.startsWith('/_')) continue;
+      const norm = href.replace(/\/$/, '') || '/';
+      if (!exists.has(norm) && !fs.existsSync(path.join(DIST, href))) {
+        broken.set(href, (broken.get(href) ?? 0) + 1);
+      }
+    }
+  }
+  if (broken.size) {
+    add('error', '링크', `빌드 결과에 깨진 내부 링크 ${broken.size}종`,
+      [...broken].map(([h, n]) => `\`${h}\` — ${n}곳에서 참조`));
+  }
+
+  // 리디렉트 경유 페이지가 실제 페이지를 가리키는지
+  const badRedirects = [];
+  for (const f of fs.readdirSync(DIST)) {
+    if (!f.endsWith('.html') || f === 'index.html' || f === '404.html') continue;
+    const full = path.join(DIST, f);
+    if (!fs.statSync(full).isFile()) continue;
+    const m = fs.readFileSync(full, 'utf8').match(/content="0; url=([^"]+)"/);
+    if (!m) continue;
+    if (!fs.existsSync(path.join(DIST, m[1], 'index.html'))) badRedirects.push(`\`/${f}\` → \`${m[1]}\``);
+  }
+  if (badRedirects.length) {
+    add('error', '리디렉트', `없는 페이지로 보내는 리디렉트 ${badRedirects.length}건`, badRedirects);
+  }
+
+  // 공휴일 페이지가 기준 연도와 맞는지
+  const hp = path.join(DIST, 'holidays/index.html');
+  if (fs.existsSync(hp)) {
+    const title = fs.readFileSync(hp, 'utf8').match(/<title>([^<]*)<\/title>/)?.[1] ?? '';
+    if (!title.includes(String(guideYear))) {
+      add('error', '공휴일', `공휴일 페이지가 ${guideYear}년 기준이 아닙니다`, [`현재 제목: ${title}`]);
+    }
+  }
+} else {
+  add('info', '빌드', 'dist 가 없어 빌드 관련 점검은 건너뛰었습니다');
+}
+
+/* ── 8. 배포된 사이트 ────────────────────────────────────── */
+if (CHECK_LIVE) {
+  const urls = ['/', '/tokyo', '/tokyo/sakura', '/tokyo/matsuri', '/kyoto/koyo',
+    '/sapporo/winter', '/holidays', '/neighborhoods/nakameguro', '/sitemap-index.xml'];
+  const bad = [];
+  for (const u of urls) {
+    try {
+      const res = await fetch(SITE + u, { redirect: 'follow' });
+      if (!res.ok) bad.push(`\`${u}\` → HTTP ${res.status}`);
+    } catch (e) {
+      bad.push(`\`${u}\` → 요청 실패 (${e.message})`);
+    }
+  }
+  if (bad.length) add('error', '라이브', `접속되지 않는 주소 ${bad.length}건`, bad);
+}
+
+/* ── 리포트 ──────────────────────────────────────────────── */
+const ICON = { error: '🔴', warn: '🟡', info: '🔵' };
+const RANK = { error: 0, warn: 1, info: 2 };
+findings.sort((a, b) => RANK[a.level] - RANK[b.level]);
+
+const errors = findings.filter((f) => f.level === 'error').length;
+const warns = findings.filter((f) => f.level === 'warn').length;
+
+const lines = [];
+lines.push(`점검 시각: ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · 기준 연도 **${guideYear}년**`);
+lines.push('');
+if (!findings.length) {
+  lines.push('문제가 발견되지 않았습니다.');
+} else {
+  lines.push(`확인 필요 **${errors}건**, 살펴볼 것 **${warns}건**, 참고 **${findings.length - errors - warns}건**`);
+  lines.push('');
+  for (const f of findings) {
+    lines.push(`### ${ICON[f.level]} [${f.area}] ${f.message}`);
+    if (f.detail?.length) {
+      for (const d of f.detail) lines.push(`- ${d}`);
+      lines.push('');
+    }
+  }
+}
+console.log(lines.join('\n'));
+console.error(`errors=${errors} warns=${warns} total=${findings.length}`);
+process.exit(errors > 0 || warns > 0 ? 1 : 0);

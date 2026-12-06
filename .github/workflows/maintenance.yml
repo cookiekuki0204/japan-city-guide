@@ -1,0 +1,90 @@
+name: 사이트 정기 점검
+
+on:
+  schedule:
+    # 매주 월요일 00:00 UTC = 월요일 09:00 KST
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+# 점검 결과를 모아 두는 이슈. 제목으로 찾으므로 바꾸지 말 것.
+env:
+  ISSUE_TITLE: '🩺 사이트 정기 점검 리포트'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: astro-site/package-lock.json
+
+      - run: npm ci
+        working-directory: astro-site
+
+      - name: 빌드
+        run: npm run build
+        working-directory: astro-site
+
+      - name: 점검 실행
+        id: check
+        working-directory: astro-site
+        run: |
+          set +e
+          node scripts/health-check.mjs --live > /tmp/report.md 2> /tmp/summary.txt
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+          cat /tmp/summary.txt >> "$GITHUB_OUTPUT"
+          echo "--- 리포트 ---"
+          cat /tmp/report.md
+
+      - name: 리포트를 이슈로 알림
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERRORS: ${{ steps.check.outputs.errors }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+
+          {
+            cat /tmp/report.md
+            echo ""
+            echo "---"
+            echo "[점검 실행 기록]($RUN_URL) · 매주 월요일 자동 실행"
+          } > /tmp/body.md
+
+          EXISTING=$(gh issue list --repo "$REPO" --state open \
+            --search "\"$ISSUE_TITLE\" in:title" --json number --jq '.[0].number // empty')
+
+          if [ "${{ steps.check.outputs.exit }}" = "0" ]; then
+            # 깨끗한 주에는 새 이슈를 만들지 않는다. 열려 있던 것만 닫는다.
+            if [ -n "$EXISTING" ]; then
+              printf '%s\n\n%s\n' "이번 점검에서는 문제가 발견되지 않아 닫습니다." "$(cat /tmp/body.md)" > /tmp/close.md
+              gh issue comment "$EXISTING" --repo "$REPO" --body-file /tmp/close.md
+              gh issue close "$EXISTING" --repo "$REPO"
+              echo "문제 해소 — 이슈 #$EXISTING 닫음"
+            else
+              echo "문제 없음 — 알릴 것 없음"
+            fi
+            exit 0
+          fi
+
+          if [ -z "$EXISTING" ]; then
+            URL=$(gh issue create --repo "$REPO" --title "$ISSUE_TITLE" --body-file /tmp/body.md)
+            echo "새 이슈 등록: $URL"
+          else
+            # 본문은 항상 최신으로 덮고, 확인이 필요한 항목이 있을 때만 댓글을 달아 메일이 가게 한다
+            gh issue edit "$EXISTING" --repo "$REPO" --body-file /tmp/body.md
+            if [ "${ERRORS:-0}" != "0" ]; then
+              printf '%s\n\n%s\n' "확인이 필요한 항목이 ${ERRORS}건 있습니다." "$(cat /tmp/body.md)" > /tmp/cmt.md
+              gh issue comment "$EXISTING" --repo "$REPO" --body-file /tmp/cmt.md
+            fi
+            echo "이슈 #$EXISTING 갱신 (errors=${ERRORS:-0})"
+          fi
