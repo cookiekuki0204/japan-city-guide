@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import { cycleNote, fixedDateNote, isMajorYear } from '../lib/event-cycle';
 import { guideYear } from '../lib/holidays';
 import { tr } from '../lib/content-i18n';
+import { mapsUrl } from '../lib/maps';
 import { DEFAULT_LOCALE } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
@@ -12,9 +13,11 @@ interface Props {
   event: Event;
   accent: string;
   locale?: Locale;
+  /** 지도 검색에 함께 넣을 도시명 — 같은 이름의 다른 곳으로 가지 않게 한다 */
+  cityName?: string;
 }
 
-const { event, accent, locale = DEFAULT_LOCALE } = Astro.props;
+const { event, accent, locale = DEFAULT_LOCALE, cityName } = Astro.props;
 
 const name = tr(event, locale, 'name');
 const dateLabel = tr(event, locale, 'dateLabel');
@@ -25,7 +28,14 @@ const crowd = tr(event, locale, 'crowd');
 const whatToWear = tr(event, locale, 'whatToWear');
 const budget = tr(event, locale, 'budget');
 const scale = tr(event, locale, 'scale');
-const venueName = event.venue.nameJa && locale === 'ja' ? event.venue.nameJa : event.venue.name;
+/* 번역이 있으면 그것, 일본어 화면에서는 원어 표기, 없으면 한국어 원문 */
+const venueName =
+  tr(event, locale, 'venueName' as never) ??
+  (locale === 'ja' && event.venue.nameJa ? event.venue.nameJa : event.venue.name);
+const venueAccess = tr(event, locale, 'venueAccess' as never) ?? event.venue.access;
+
+/* 지도는 일본어 표기로 찾는 편이 정확하다 */
+const venueMap = mapsUrl(event.venue.nameJa ?? event.venue.name, event.venue.address ?? cityName);
 
 const YEAR = guideYear();
 
@@ -83,10 +93,19 @@ const detailSections = [
     ))}
 
     <div class="mt-5 rounded-xl bg-ink-50 px-4 py-3 dark:bg-white/5">
-      <p class="text-sm font-black">📍 {venueName}</p>
-      {event.venue.access && (
+      <a
+        href={venueMap}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group inline-flex items-start gap-1.5 text-sm font-black no-underline"
+      >
+        <span aria-hidden="true">📍</span>
+        <span class="group-hover:underline">{venueName}</span>
+        <span class="shrink-0 text-xs font-bold opacity-60" style={`color:${accent}`}>↗</span>
+      </a>
+      {venueAccess && (
         <p class="mt-1 text-xs leading-relaxed text-ink-500 dark:text-ink-400">
-          🚉 {event.venue.access}
+          🚉 {venueAccess}
         </p>
       )}
     </div>

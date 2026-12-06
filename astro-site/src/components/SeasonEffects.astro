@@ -64,6 +64,7 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
       sakura: {
         kind: 'fall',
         colors: ['#f6d2de', '#edb3c8', '#e0588a', '#fae6ee'],
+        colorsLight: ['#e0588a', '#d14b7d', '#edb3c8', '#c94370'],
         sizeRange: [7, 13],
         speedRange: [0.35, 0.9],
         swayRange: [0.4, 1.1],
@@ -74,6 +75,7 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
       koyo: {
         kind: 'fall',
         colors: ['#d4662a', '#b84a22', '#dd8a33', '#9c3c1c', '#c9a14a'],
+        colorsLight: ['#c25a22', '#a33d18', '#cf7a1e', '#8a3415', '#b08a35'],
         sizeRange: [8, 15],
         speedRange: [0.4, 1.0],
         swayRange: [0.7, 1.6],
@@ -83,6 +85,8 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
       winter: {
         kind: 'fall',
         colors: ['#ffffff', '#e8f2ff', '#dbe9fb'],
+        // 밝은 배경에서는 흰 눈이 사라지므로 푸른 기운을 넣는다
+        colorsLight: ['#7ba3dd', '#5b86c9', '#9dbdea'],
         sizeRange: [4, 10],
         speedRange: [0.3, 0.75],
         swayRange: [0.3, 0.9],
@@ -95,6 +99,15 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
 
     const theme = THEME[season];
     if (!theme) return;
+
+    /* 배경이 밝은지 어두운지에 따라 색과 진하기를 바꾼다.
+       밝은 배경에서 연한 색은 그냥 사라져 버린다. */
+    const isDark = () => document.documentElement.classList.contains('dark');
+    const palette = () => (isDark() ? theme.colors : (theme.colorsLight ?? theme.colors));
+    const pickBurstColor = () => {
+      const list = BURST_COLORS();
+      return list[(Math.random() * list.length) | 0];
+    };
 
     /* ── 캔버스 크기 ── */
     let w = 0;
@@ -137,12 +150,12 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
         size,
         speed,
         emoji: isEmoji,
-        color: theme.colors[(Math.random() * theme.colors.length) | 0],
+        color: (() => { const c = palette(); return c[(Math.random() * c.length) | 0]; })(),
         angle: rand(0, Math.PI * 2),
         spin: rand(-0.02, 0.02),
         sway: rand(theme.swayRange[0], theme.swayRange[1]),
         phase: rand(0, Math.PI * 2),
-        alpha: rand(0.5, 0.9),
+        alpha: isDark() ? rand(0.5, 0.9) : rand(0.75, 1),
       };
     }
 
@@ -215,7 +228,10 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
     }
 
     /* ── 불꽃놀이 ── */
-    const BURST_COLORS = ['#ffd166', '#ff6b6b', '#4ecdc4', '#c77dff', '#ffe66d', '#7bdff2', '#ff9f1c'];
+    const BURST_COLORS_DARK = ['#ffd166', '#ff6b6b', '#4ecdc4', '#c77dff', '#ffe66d', '#7bdff2', '#ff9f1c'];
+    // 밝은 배경에서는 파스텔 불꽃이 묻히므로 채도를 올린다
+    const BURST_COLORS_LIGHT = ['#e8a000', '#e03131', '#0f9b8e', '#8b3fd4', '#d4a017', '#1a86c7', '#e06500'];
+    const BURST_COLORS = () => (isDark() ? BURST_COLORS_DARK : BURST_COLORS_LIGHT);
     let sparks = [];
     let rockets = [];
     let nextLaunch = 0;
@@ -232,7 +248,7 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
         vx: rand(-0.5, 0.5),
         vy: -rand(7.5, 11),
         targetY: rand(h * 0.1, h * 0.42),
-        color: BURST_COLORS[(Math.random() * BURST_COLORS.length) | 0],
+        color: pickBurstColor(),
       });
     }
 
@@ -244,7 +260,7 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
       const rings = Math.random() < 0.35 ? 2 : 1;
       for (let r = 0; r < rings; r++) {
         const ringPower = power * (r === 0 ? 1 : 0.55);
-        const ringColor = r === 0 ? color : BURST_COLORS[(Math.random() * BURST_COLORS.length) | 0];
+        const ringColor = r === 0 ? color : pickBurstColor();
         for (let i = 0; i < count; i++) {
           const a = (Math.PI * 2 * i) / count + rand(-0.05, 0.05);
           const v = ringPower * rand(0.6, 1);
@@ -269,7 +285,7 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
       seededFireworks = true;
       for (let i = 0; i < 3; i++) {
         burst(rand(w * 0.2, w * 0.8), rand(h * 0.15, h * 0.45),
-          BURST_COLORS[(Math.random() * BURST_COLORS.length) | 0]);
+          pickBurstColor());
       }
     }
 
@@ -402,6 +418,11 @@ const calendar = SEASON_CALENDAR.map((p) => ({ type: p.type, from: p.from, to: p
     raf = requestAnimationFrame(frame);
 
     // 보이지 않을 때는 돌리지 않는다
+    /* 테마 토글에 맞춰 색을 다시 뽑는다 */
+    new MutationObserver(() => {
+      if (theme.kind === 'fall') seedParticles();
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) stop();
       else start();

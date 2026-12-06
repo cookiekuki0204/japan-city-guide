@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { resolveImage, isRemote } from '../lib/images';
 import type { CollectionEntry } from 'astro:content';
 import { tr } from '../lib/content-i18n';
+import { mapsUrl } from '../lib/maps';
 import { DEFAULT_LOCALE } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
@@ -35,6 +36,12 @@ function eateryHref(e: { link?: string; mapQuery?: string; name: string }) {
   const query = `${e.mapQuery ?? e.name} ${cityName}`;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
+
+/* 지도는 일본어로 찾는 편이 정확하다. 번역이 있으면 그것을 쓰고, 없으면 한국어로 찾는다.
+   이름만으로는 같은 이름의 다른 곳으로 갈 수 있어 도시명도 함께 넣는다. */
+const jaName = (spot.i18n?.ja?.name as string | undefined) ?? spot.name;
+const jaCity = (spot.i18n?.ja?.area as string | undefined) ?? cityName;
+const spotMap = mapsUrl(jaName, jaName === spot.name ? cityName : jaCity);
 
 const hero = await resolveImage(spot.image);
 const heroRemote = isRemote(spot.image) ? spot.image : null;
@@ -98,7 +105,17 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
       )}
     </div>
 
-    <h3 class="font-display mt-3 text-2xl ">{name}</h3>
+    <h3 class="font-display mt-3 text-2xl">
+      <a
+        href={spotMap}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group inline-flex items-center gap-2 no-underline"
+      >
+        <span class="group-hover:underline">{name}</span>
+        <span class="text-sm font-bold opacity-50" style={`color:${accent}`} aria-hidden="true">↗</span>
+      </a>
+    </h3>
     {tagline && <p class="mt-1 text-sm text-ink-400">{tagline}</p>}
 
     {spot.bloom && (

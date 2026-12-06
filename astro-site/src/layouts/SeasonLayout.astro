@@ -111,7 +111,7 @@ const jsonLd = {
         </h2>
         <div class="grid gap-5">
           {group.items.map((event) => (
-            <EventCard event={event} accent={meta.accent} locale={locale} />
+            <EventCard event={event} accent={meta.accent} locale={locale} cityName={city.data.name} />
           ))}
         </div>
       </section>

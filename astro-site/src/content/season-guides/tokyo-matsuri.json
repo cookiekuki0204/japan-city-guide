@@ -93,7 +93,9 @@
           ],
           "crowd": "Busiest from 10am to 3pm on procession day. Seeing the shrine grounds before 8am and then taking a position for the departure works best. Many events fall on weekdays, so it is calmer than a weekend festival.",
           "whatToWear": "Yukata is fine, but you will stand for long stretches, so flat geta or trainers beat sandals. Mid-June is hot and humid — choose a fabric that handles sweat.",
-          "budget": "Free to enter. Street food runs ¥500–1,000. No paid seating is set up."
+          "budget": "Free to enter. Street food runs ¥500–1,000. No paid seating is set up.",
+          "venueName": "Hie Shrine & around the Imperial Palace",
+          "venueAccess": "Akasaka-mitsuke or Nagatacho Station, 3 min walk"
         },
         "ja": {
           "name": "山王祭",
@@ -112,7 +114,9 @@
           ],
           "crowd": "行列当日は午前10時から午後3時がもっとも混みます。午前8時前に境内を見てから、行列の出発に合わせて場所を取るのがよいでしょう。平日開催が多く、週末の祭りより落ち着いています。",
           "whatToWear": "浴衣でも構いませんが、長く立って観覧するため、サンダルより底の平らな下駄かスニーカーが楽です。6月中旬は蒸し暑いので、汗を吸う生地を選んでください。",
-          "budget": "入場無料。屋台の食べ物は500〜1,000円ほど。有料観覧席は設けられません。"
+          "budget": "入場無料。屋台の食べ物は500〜1,000円ほど。有料観覧席は設けられません。",
+          "venueName": "日枝神社・皇居周辺",
+          "venueAccess": "赤坂見附駅・永田町駅 徒歩3分"
         }
       }
     },
@@ -195,7 +199,9 @@
           ],
           "crowd": "The riverbank starts filling from 3pm. One of Tokyo’s largest gatherings, drawing around two million people.",
           "whatToWear": "A very high proportion of people wear yukata. Late July in Tokyo is severe, so a technical base layer underneath helps.",
-          "budget": "Free to watch. Paid reserved seats ¥3,000–6,000. Yukata rental ¥3,000–5,000."
+          "budget": "Free to watch. Paid reserved seats ¥3,000–6,000. Yukata rental ¥3,000–5,000.",
+          "venueName": "Sumida riverbank (Asakusa – Ryogoku)",
+          "venueAccess": "Asakusa Station, Honjo-azumabashi Station"
         },
         "ja": {
           "name": "隅田川花火大会",
@@ -214,7 +220,9 @@
           ],
           "crowd": "当日は15時ごろから川沿いが埋まりはじめます。およそ200万人が集まる、東京でも最大規模の行事です。",
           "whatToWear": "浴衣の方がとても多い行事です。7月末の東京は厳しい暑さなので、下に機能性インナーを着ると楽です。",
-          "budget": "観覧無料。有料指定席3,000〜6,000円。浴衣レンタル3,000〜5,000円。"
+          "budget": "観覧無料。有料指定席3,000〜6,000円。浴衣レンタル3,000〜5,000円。",
+          "venueName": "隅田川河川敷（浅草〜両国）",
+          "venueAccess": "浅草駅、本所吾妻橋駅"
         }
       }
     },
@@ -288,7 +296,9 @@
           ],
           "crowd": "The banks fill from about 4pm. More relaxed than Sumidagawa, though stations are congested afterwards.",
           "whatToWear": "Ordinary August summer clothes. The riverside catches a breeze and is slightly cooler than Sumida. A mat is essential.",
-          "budget": "Free to watch. Some paid seating in the low thousands of yen."
+          "budget": "Free to watch. Some paid seating in the low thousands of yen.",
+          "venueName": "Edogawa riverbank (Tokyo–Chiba border)",
+          "venueAccess": "Ichikawa Station, Motoyawata Station"
         },
         "ja": {
           "name": "江戸川花火大会",
@@ -307,7 +317,9 @@
           ],
           "crowd": "16時ごろから河川敷が埋まりはじめます。隅田川に比べると余裕がありますが、終了後の駅は混雑します。",
           "whatToWear": "8月の東京の夏服で。河川敷は風があり隅田川より少し涼しく感じます。レジャーシートは必須です。",
-          "budget": "観覧無料。一部に有料観覧席あり（数千円台）。"
+          "budget": "観覧無料。一部に有料観覧席あり（数千円台）。",
+          "venueName": "江戸川河川敷（東京・千葉境）",
+          "venueAccess": "市川駅、本八幡駅"
         }
       }
     },
@@ -380,7 +392,9 @@
           ],
           "crowd": "Smaller than Sumidagawa and correspondingly calmer. Paid seats sell out early, so buy ahead if you want one.",
           "whatToWear": "August summer clothes. As a city-centre event, smart summer dress suits it better than yukata.",
-          "budget": "Free viewing available. Paid seats ¥3,000–8,000. Restaurant packages priced separately."
+          "budget": "Free viewing available. Paid seats ¥3,000–8,000. Restaurant packages priced separately.",
+          "venueName": "Meiji Jingu Gaien",
+          "venueAccess": "Gaienmae Station, Aoyama-itchome Station"
         },
         "ja": {
           "name": "神宮外苑花火大会",
@@ -398,7 +412,9 @@
           ],
           "crowd": "隅田川より規模が小さいぶん落ち着いています。有料席は早く売り切れるので、希望があれば事前購入を。",
           "whatToWear": "8月の夏服で。都心の行事なので、浴衣より洗練された夏服のほうが雰囲気に合います。",
-          "budget": "観覧無料。有料席3,000〜8,000円台。周辺レストランのセットは別料金。"
+          "budget": "観覧無料。有料席3,000〜8,000円台。周辺レストランのセットは別料金。",
+          "venueName": "明治神宮外苑",
+          "venueAccess": "外苑前駅、青山一丁目駅"
         }
       }
     },
@@ -489,7 +505,9 @@
           ],
           "crowd": "On 15 August the Monzen-nakacho area is extremely crowded. Between 5am and 8am is the most bearable window. Afternoons are the worst.",
           "whatToWear": "Expect to get soaked. Light shorts and a t-shirt with sandals or waterproof shoes. Yukata is a poor choice here.",
-          "budget": "Free to enter. Street food ¥500–1,200. No paid seating."
+          "budget": "Free to enter. Street food ¥500–1,200. No paid seating.",
+          "venueName": "Tomioka Hachimangu",
+          "venueAccess": "Monzen-nakacho Station, 3 min walk"
         },
         "ja": {
           "name": "深川八幡祭り",
@@ -508,7 +526,9 @@
           ],
           "crowd": "8月15日当日は門前仲町一帯がきわめて混雑します。午前5時から8時がいくらか楽な時間帯です。午後がもっとも混みます。",
           "whatToWear": "濡れる前提で。軽い短パンとTシャツに、サンダルか防水の靴を。浴衣は向きません。",
-          "budget": "入場無料。屋台の食べ物は500〜1,200円。有料観覧席はありません。"
+          "budget": "入場無料。屋台の食べ物は500〜1,200円。有料観覧席はありません。",
+          "venueName": "富岡八幡宮",
+          "venueAccess": "門前仲町駅 徒歩3分"
         }
       }
     },
@@ -595,7 +615,9 @@
           ],
           "crowd": "Over a million visitors across the two days. Peak is 7–9pm. Koenji Station is extremely congested on the way home.",
           "whatToWear": "Yukata is welcome and suits the occasion. You will walk a lot, so trainers beat geta.",
-          "budget": "Free to watch. Reserved seats ¥2,000–3,500. Street food from around ¥500."
+          "budget": "Free to watch. Reserved seats ¥2,000–3,500. Street food from around ¥500.",
+          "venueName": "Shopping streets around Koenji Station",
+          "venueAccess": "Koenji Station (JR Chuo Line)"
         },
         "ja": {
           "name": "高円寺阿波おどり",
@@ -614,7 +636,9 @@
           ],
           "crowd": "二日間で100万人以上が訪れる大規模な祭りです。ピークは19〜21時。帰りの高円寺駅はきわめて混雑します。",
           "whatToWear": "浴衣での参加も歓迎で、むしろ雰囲気によく合います。長く歩くので下駄よりスニーカーが楽です。",
-          "budget": "観覧無料。有料指定席2,000〜3,500円。屋台の食べ物は500円ほどから。"
+          "budget": "観覧無料。有料指定席2,000〜3,500円。屋台の食べ物は500円ほどから。",
+          "venueName": "高円寺駅周辺商店街",
+          "venueAccess": "高円寺駅（JR中央線）"
         }
       }
     }

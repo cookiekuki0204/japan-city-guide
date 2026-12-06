@@ -47,7 +47,9 @@
           "tips": [
             "The projection mapping runs at set times — check the schedule so you do not arrive between showings",
             "View it from across the river to take in the whole front of the hall"
-          ]
+          ],
+          "venueName": "Nakanoshima, around Osaka Central Public Hall",
+          "venueAccess": "Walk from Yodoyabashi or Kitahama Station"
         },
         "ja": {
           "name": "大阪・光の饗宴 光のルネサンス",
@@ -61,7 +63,9 @@
           "tips": [
             "プロジェクションマッピングは決まった時刻に上映されます。時間表を確かめて行くと無駄足になりません",
             "川の向こう岸から見ると公会堂の正面が一望できます"
-          ]
+          ],
+          "venueName": "中之島一帯（大阪市中央公会堂周辺）",
+          "venueAccess": "淀屋橋駅・北浜駅から徒歩"
         }
       }
     },
@@ -103,7 +107,9 @@
           ],
           "tips": [
             "Walking the full length takes over an hour. The Shinsaibashi–Namba section alone is enough"
-          ]
+          ],
+          "venueName": "Midosuji (Umeda – Namba)",
+          "venueAccess": "Umeda, Shinsaibashi or Namba Station"
         },
         "ja": {
           "name": "御堂筋イルミネーション",
@@ -115,7 +121,9 @@
           ],
           "tips": [
             "全区間を歩くと1時間を超えます。心斎橋〜難波の区間だけでも十分です"
-          ]
+          ],
+          "venueName": "御堂筋（梅田〜難波）",
+          "venueAccess": "梅田駅・心斎橋駅・難波駅"
         }
       }
     },
@@ -161,7 +169,9 @@
             "Dawn on 1 January is the busiest. To avoid the worst, go on the afternoon of 3 January",
             "Entry to the approach is restricted at certain times"
           ],
-          "crowd": "Over the first three days of the year, reaching the hall of worship can take more than an hour."
+          "crowd": "Over the first three days of the year, reaching the hall of worship can take more than an hour.",
+          "venueName": "Sumiyoshi Taisha",
+          "venueAccess": "Sumiyoshitaisha Station, 3 min walk"
         },
         "ja": {
           "name": "住吉大社 初詣",
@@ -175,7 +185,9 @@
             "1月1日の未明がもっとも混みます。混雑を避けるなら1月3日の昼がよいです",
             "参道への進入に入場規制がかかる時間帯があります"
           ],
-          "crowd": "正月三が日は参拝まで1時間以上かかることがあります。"
+          "crowd": "正月三が日は参拝まで1時間以上かかることがあります。",
+          "venueName": "住吉大社",
+          "venueAccess": "住吉大社駅 徒歩3分"
         }
       }
     }

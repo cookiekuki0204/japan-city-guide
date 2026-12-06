@@ -29,7 +29,7 @@ const name = cityName(city.id, locale, city.data.name);
     <h1 class="font-display mb-4 text-4xl tracking-tight sm:text-6xl">{name}</h1>
     <p class="mx-auto max-w-xl text-ink-600 dark:text-ink-300">{description}</p>
 
-    <div class="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-5">
+    <div class="mx-auto mt-14 grid max-w-3xl grid-cols-2 gap-4 sm:grid-cols-4">
       {SEASON_TYPES.map((type) => {
         const has = seasonGuides.some((g) => g.data.type === type);
         const meta = SEASON_META[type];
@@ -54,7 +54,7 @@ const name = cityName(city.id, locale, city.data.name);
     </div>
 
     {neighborhoods.length > 0 && (
-      <div class="mt-20 text-left">
+      <div class="mx-auto mt-20 max-w-3xl text-left">
         <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
           {t('city.neighborhoodSection', { city: name })}
         </h2>

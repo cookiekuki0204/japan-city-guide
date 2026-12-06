@@ -67,7 +67,9 @@
           ],
           "crowd": "Very crowded, as it coincides with Gion Matsuri.",
           "whatToWear": "July summer clothes. Yukata suits the setting.",
-          "budget": "Free to watch. Riverside terrace restaurants ¥5,000–15,000 per person."
+          "budget": "Free to watch. Riverside terrace restaurants ¥5,000–15,000 per person.",
+          "venueName": "Kamo riverbank",
+          "venueAccess": "Gion-Shijo Station, Sanjo Station"
         },
         "ja": {
           "name": "鴨川納涼花火",
@@ -85,7 +87,9 @@
           ],
           "crowd": "祇園祭と重なるためたいへん混雑します。",
           "whatToWear": "7月の夏服で。浴衣が景色によく合います。",
-          "budget": "観覧無料。納涼床のお店は一人5,000〜15,000円。"
+          "budget": "観覧無料。納涼床のお店は一人5,000〜15,000円。",
+          "venueName": "鴨川河川敷",
+          "venueAccess": "祇園四条駅、三条駅"
         }
       }
     },
@@ -152,7 +156,9 @@
           ],
           "crowd": "Some sections get busy, but the banks are wide enough to spread people out.",
           "whatToWear": "Late July to August summer clothes. There is a breeze off the river, so bring a light layer.",
-          "budget": "Free to watch."
+          "budget": "Free to watch.",
+          "venueName": "Yodo riverbank (southern Kyoto)",
+          "venueAccess": "Yodo Station (Keihan Main Line)"
         },
         "ja": {
           "name": "淀川納涼花火（京都南部）",
@@ -170,7 +176,9 @@
           ],
           "crowd": "一部の区間は混みますが、河川敷が広いため人が分散します。",
           "whatToWear": "7月下旬から8月の夏服で。川風があるので薄い羽織ものがあると安心です。",
-          "budget": "観覧無料。"
+          "budget": "観覧無料。",
+          "venueName": "淀地区河川敷（京都府南部）",
+          "venueAccess": "淀駅（京阪本線）"
         }
       }
     },
@@ -260,7 +268,9 @@
           ],
           "crowd": "From 9am to 1pm on 17 and 24 July is among the most crowded times anywhere in Kyoto all year. Yoiyama evenings are busy too.",
           "whatToWear": "Yukata suits the Yoiyama evenings, but for the daytime procession technical clothing for the heat is wiser.",
-          "budget": "Free to watch. Paid grandstand seats ¥2,000–4,000."
+          "budget": "Free to watch. Paid grandstand seats ¥2,000–4,000.",
+          "venueName": "Yasaka Shrine & central Kyoto",
+          "venueAccess": "Gion-Shijo Station, 5 min walk"
         },
         "ja": {
           "name": "祇園祭",
@@ -281,7 +291,9 @@
           ],
           "crowd": "7月17日・24日の9時から13時は、一年の京都でもっとも混雑する時間帯のひとつです。宵山の夜も混み合います。",
           "whatToWear": "宵山の夜は浴衣がよく似合いますが、昼の巡行観覧は暑さ対策の機能性素材のほうが安全です。",
-          "budget": "観覧無料。有料観覧席は2,000〜4,000円。"
+          "budget": "観覧無料。有料観覧席は2,000〜4,000円。",
+          "venueName": "八坂神社・京都市内中心部",
+          "venueAccess": "祇園四条駅 徒歩5分"
         }
       }
     },
@@ -357,7 +369,9 @@
           ],
           "crowd": "Far less crowded than Gion Matsuri. Weekend afternoons between 2pm and 4pm are busiest; weekday evenings are quiet.",
           "whatToWear": "You will be stepping into water, so sandals or shoes you can slip off are essential.",
-          "budget": "Free to enter the shrine. The wading rite costs ¥300."
+          "budget": "Free to enter the shrine. The wading rite costs ¥300.",
+          "venueName": "Shimogamo Shrine",
+          "venueAccess": "Demachiyanagi Station, 10 min walk"
         },
         "ja": {
           "name": "みたらし祭",
@@ -377,7 +391,9 @@
           ],
           "crowd": "祇園祭ほどは混みません。週末の14時から16時がもっとも混み、平日の夕方は静かです。",
           "whatToWear": "池に足を入れる行事なので、サンダルか脱ぎやすい靴が欠かせません。",
-          "budget": "境内の参拝は無料。足つけ神事の初穂料は300円。"
+          "budget": "境内の参拝は無料。足つけ神事の初穂料は300円。",
+          "venueName": "下鴨神社（賀茂御祖神社）",
+          "venueAccess": "出町柳駅 徒歩10分"
         }
       }
     },
@@ -455,7 +471,9 @@
           ],
           "crowd": "Less crowded than central Kyoto. Uji Station is easy to reach but congested on the way home.",
           "whatToWear": "Early August summer clothes. Insect repellent is advisable by the river.",
-          "budget": "Free to watch."
+          "budget": "Free to watch.",
+          "venueName": "Uji riverbank (Uji, Kyoto)",
+          "venueAccess": "Uji Station (JR Nara Line / Keihan Uji Line)"
         },
         "ja": {
           "name": "宇治川花火大会",
@@ -474,7 +492,9 @@
           ],
           "crowd": "京都の中心部ほどは混みません。宇治駅へのアクセスはよいものの、帰りは駅が混雑します。",
           "whatToWear": "8月初旬の夏服で。川辺なので虫よけがあると安心です。",
-          "budget": "観覧無料。"
+          "budget": "観覧無料。",
+          "venueName": "宇治川河川敷（京都府宇治市）",
+          "venueAccess": "宇治駅（JR奈良線・京阪宇治線）"
         }
       }
     },
@@ -560,7 +580,9 @@
           ],
           "crowd": "Busiest between 6pm and 8pm before lighting. The crowd going home afterwards is severe — walking or cycling beats the subway.",
           "whatToWear": "August nights in Kyoto are still hot. Light fabrics and a fan. Yukata is fine for watching.",
-          "budget": "Free to watch. Restaurant and hotel rooftop packages from about ¥5,000 per person."
+          "budget": "Free to watch. Restaurant and hotel rooftop packages from about ¥5,000 per person.",
+          "venueName": "Five mountains around Kyoto (Higashiyama and others)",
+          "venueAccess": "Viewed from the Kamo riverbank, Kyoto Tower and elsewhere"
         },
         "ja": {
           "name": "五山送り火",
@@ -581,7 +603,9 @@
           ],
           "crowd": "点火前の18時から20時がもっとも混雑します。終了後の帰宅も激しく、地下鉄より徒歩や自転車をおすすめします。",
           "whatToWear": "8月の京都は夜も暑さが残ります。薄い生地の夏服と扇子を。浴衣での観覧も問題ありません。",
-          "budget": "観覧無料。眺めのよいレストランやホテル屋上のプランは一人5,000円ほどから。"
+          "budget": "観覧無料。眺めのよいレストランやホテル屋上のプランは一人5,000円ほどから。",
+          "venueName": "京都市内五山（東山ほか）",
+          "venueAccess": "鴨川沿い、京都タワーなどから観賞"
         }
       }
     }

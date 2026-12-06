@@ -47,7 +47,9 @@
           "tips": [
             "See the station facade from the Marunouchi plaza first, then walk into Nakadori",
             "Weekday evenings are busy too, but the street is wide enough to walk comfortably"
-          ]
+          ],
+          "venueName": "Marunouchi Nakadori",
+          "venueAccess": "Tokyo Station Marunouchi exit, 3 min walk"
         },
         "ja": {
           "name": "丸の内イルミネーション",
@@ -61,7 +63,9 @@
           "tips": [
             "丸の内広場から駅舎を眺めてから仲通りに入る順路がおすすめです",
             "平日の夜も人は多いですが、道幅が広く歩きにくいほどではありません"
-          ]
+          ],
+          "venueName": "丸の内仲通り",
+          "venueAccess": "東京駅丸の内出口 徒歩3分"
         }
       }
     },
@@ -105,7 +109,9 @@
           "tips": [
             "Look down the hill from the upper end to get Tokyo Tower in frame",
             "A queue forms at the photo spot on weekend evenings; weekdays are easier"
-          ]
+          ],
+          "venueName": "Keyakizaka-dori, Roppongi Hills",
+          "venueAccess": "Roppongi Station, 5 min walk"
         },
         "ja": {
           "name": "六本木けやき坂イルミネーション",
@@ -118,7 +124,9 @@
           "tips": [
             "坂の上から下を向いて見ると東京タワーが一緒に収まります",
             "週末の夜は撮影場所に列ができます。平日のほうがゆとりがあります"
-          ]
+          ],
+          "venueName": "六本木ヒルズ けやき坂通り",
+          "venueAccess": "六本木駅 徒歩5分"
         }
       }
     },
@@ -159,7 +167,9 @@
           ],
           "tips": [
             "It often ends on Christmas Day, so check the dates if visiting in late December"
-          ]
+          ],
+          "venueName": "Tokyo Midtown lawn",
+          "venueAccess": "Direct from Roppongi Station"
         },
         "ja": {
           "name": "東京ミッドタウン イルミネーション",
@@ -171,7 +181,9 @@
           ],
           "tips": [
             "クリスマスで終了する年が多いため、12月下旬の訪問は期間をご確認ください"
-          ]
+          ],
+          "venueName": "東京ミッドタウン 芝生広場",
+          "venueAccess": "六本木駅直結"
         }
       }
     }

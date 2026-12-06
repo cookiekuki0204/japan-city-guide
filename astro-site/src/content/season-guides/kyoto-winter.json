@@ -47,7 +47,9 @@
           "tips": [
             "You will be carrying fire, so avoid flammable fabrics and long sleeves",
             "Traffic around Gion is controlled at this hour and the subway runs extended services"
-          ]
+          ],
+          "venueName": "Yasaka Shrine",
+          "venueAccess": "Gion-Shijo Station, 5 min walk"
         },
         "ja": {
           "name": "八坂神社 をけら詣り",
@@ -61,7 +63,9 @@
           "tips": [
             "火を持って歩くため、燃えやすい服や長い袖は避けると安全です",
             "この時間帯の祇園一帯は交通規制が敷かれ、地下鉄が臨時に延長運転します"
-          ]
+          ],
+          "venueName": "八坂神社",
+          "venueAccess": "祇園四条駅 徒歩5分"
         }
       }
     },
@@ -107,7 +111,9 @@
           "tips": [
             "The good things go early. Arriving around 8am gives you room",
             "Most stalls take cash only"
-          ]
+          ],
+          "venueName": "To-ji Temple",
+          "venueAccess": "Toji Station, 10 min walk"
         },
         "ja": {
           "name": "東寺 終い弘法",
@@ -121,7 +127,9 @@
           "tips": [
             "よいものは朝のうちに出ていきます。8時ごろに着くとゆとりがあります",
             "現金のみの露店がほとんどです"
-          ]
+          ],
+          "venueName": "東寺",
+          "venueAccess": "東寺駅 徒歩10分"
         }
       }
     },
@@ -167,7 +175,9 @@
           "tips": [
             "The open-air tea gathering needs a separate ticket, and these often sell out on the day",
             "Plum blossom shifts earlier or later depending on the year’s temperatures"
-          ]
+          ],
+          "venueName": "Kitano Tenmangu",
+          "venueAccess": "Kitano Tenmangu-mae bus stop"
         },
         "ja": {
           "name": "北野天満宮 梅花祭",
@@ -181,7 +191,9 @@
           "tips": [
             "野点の茶会は別に券が必要で、当日に売り切れることが多くあります",
             "梅の開花はその年の気温によって前後します"
-          ]
+          ],
+          "venueName": "北野天満宮",
+          "venueAccess": "北野天満宮前 バス停下車"
         }
       }
     }

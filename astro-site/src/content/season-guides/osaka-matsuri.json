@@ -77,7 +77,9 @@
           ],
           "crowd": "Fewer tourists than the big Tokyo and Kyoto festivals, so it stays relatively easy. Liveliest between 5pm and 7pm.",
           "whatToWear": "Plenty of worshippers, so yukata fits in naturally. Late June and early July in Osaka combine rain and heat — choose light fabric.",
-          "budget": "Free to enter. Charms and votive plaques ¥500–1,000."
+          "budget": "Free to enter. Charms and votive plaques ¥500–1,000.",
+          "venueName": "Shomanin (Aizendo)",
+          "venueAccess": "Shitennoji-mae Yuhigaoka Station, 2 min walk"
         },
         "ja": {
           "name": "愛染まつり",
@@ -98,7 +100,9 @@
           ],
           "crowd": "東京や京都の大きな祭りに比べて観光客が少なく、比較的ゆったりしています。17時から19時がもっとも賑わいます。",
           "whatToWear": "参拝の方が多く、浴衣でも自然です。6月末から7月初めの大阪は梅雨と暑さが重なるので、薄い生地をおすすめします。",
-          "budget": "入場無料。お守り・絵馬などは500〜1,000円台。"
+          "budget": "入場無料。お守り・絵馬などは500〜1,000円台。",
+          "venueName": "勝鬘院（愛染堂）",
+          "venueAccess": "四天王寺前夕陽ヶ丘駅 徒歩2分"
         }
       }
     },
@@ -171,7 +175,9 @@
           ],
           "crowd": "All of Osaka is congested on 25 July. Subway waits of over an hour are likely afterwards — plan your route back in advance.",
           "whatToWear": "Late July in Osaka is severe. Light clothes, a fan and a handheld cooler are essential.",
-          "budget": "Free to watch. Pleasure boats in the tens of thousands of yen. Street food ¥500–1,000."
+          "budget": "Free to watch. Pleasure boats in the tens of thousands of yen. Street food ¥500–1,000.",
+          "venueName": "Okawa river near Temmabashi",
+          "venueAccess": "Temmabashi Station, 5 min walk"
         },
         "ja": {
           "name": "天神祭奉納花火",
@@ -189,7 +195,9 @@
           ],
           "crowd": "7月25日は大阪全体が混雑します。帰りの地下鉄は1時間以上待つことが見込まれるため、宿までの経路を前もって決めておいてください。",
           "whatToWear": "7月末の大阪は厳しい暑さです。薄着に扇子や携帯扇風機が欠かせません。",
-          "budget": "観覧無料。遊覧船は数万円。屋台は500〜1,000円。"
+          "budget": "観覧無料。遊覧船は数万円。屋台は500〜1,000円。",
+          "venueName": "大川 天満橋付近",
+          "venueAccess": "天満橋駅 徒歩5分"
         }
       }
     },
@@ -279,7 +287,9 @@
           ],
           "crowd": "Extremely crowded after 6pm on 25 July. The rush home around 10pm is severe — either leave 20 minutes before the finale or wait it out.",
           "whatToWear": "Late July in Osaka is extremely hot and humid. If you wear yukata, choose a quick-drying fabric. The riverside stays warm into the evening.",
-          "budget": "Free to attend. Boat viewing tickets ¥10,000–30,000 depending on the vessel. Street food from ¥500."
+          "budget": "Free to attend. Boat viewing tickets ¥10,000–30,000 depending on the vessel. Street food from ¥500.",
+          "venueName": "Osaka Tenmangu & the Okawa",
+          "venueAccess": "Minami-morimachi Station, 5 min walk"
         },
         "ja": {
           "name": "天神祭",
@@ -300,7 +310,9 @@
           ],
           "crowd": "7月25日の18時以降はきわめて混雑します。花火の終わる22時前後の帰宅ラッシュが激しいため、終了20分前に離れるか、落ち着くまで待つのがよいです。",
           "whatToWear": "7月末の大阪はきわめて蒸し暑くなります。浴衣なら吸湿速乾の生地を。川沿いも夕方まで暑さが残ります。",
-          "budget": "入場無料。船上観覧チケットは10,000〜30,000円（船の等級による）。屋台は500円ほどから。"
+          "budget": "入場無料。船上観覧チケットは10,000〜30,000円（船の等級による）。屋台は500円ほどから。",
+          "venueName": "大阪天満宮・大川",
+          "venueAccess": "南森町駅 徒歩5分"
         }
       }
     },
@@ -374,7 +386,9 @@
           ],
           "crowd": "Less crowded than the Tenjin fireworks, though the banks still fill up considerably on the day.",
           "whatToWear": "August summer clothes. You will sit on the bank for a long stretch, so a mat is essential.",
-          "budget": "Free to watch. Some paid seating available."
+          "budget": "Free to watch. Some paid seating available.",
+          "venueName": "Yodogawa riverbank, Shin-Kitano",
+          "venueAccess": "Hankyu Juso Station, 15 min walk"
         },
         "ja": {
           "name": "なにわ淀川花火大会",
@@ -393,7 +407,9 @@
           ],
           "crowd": "天神祭の花火よりは混みませんが、当日の河川敷はかなり混雑します。",
           "whatToWear": "8月の夏服で。河川敷に長く座るのでレジャーシートが欠かせません。",
-          "budget": "観覧無料。一部に有料観覧席あり。"
+          "budget": "観覧無料。一部に有料観覧席あり。",
+          "venueName": "淀川河川敷 新北野地区",
+          "venueAccess": "阪急十三駅 徒歩15分"
         }
       }
     },
@@ -467,7 +483,9 @@
           ],
           "crowd": "The whole Tondabayashi area is congested. Public transport is strongly advised; arriving by car is close to impossible.",
           "whatToWear": "1 August is hot. Light, breathable clothes and a fan.",
-          "budget": "Free to watch from a distance. Budget only for food and drink nearby."
+          "budget": "Free to watch from a distance. Budget only for food and drink nearby.",
+          "venueName": "Near PL headquarters (Tondabayashi)",
+          "venueAccess": "Kaminoike Station (Kintetsu Nagano Line)"
         },
         "ja": {
           "name": "PL花火芸術",
@@ -486,7 +504,9 @@
           ],
           "crowd": "富田林一帯が混雑します。公共交通のご利用を強くおすすめします。車での進入はほぼ不可能です。",
           "whatToWear": "8月1日は暑くなります。軽く通気性のよい服装と扇子を。",
-          "budget": "遠景からの観覧は無料。近くでの飲食の予算だけご用意ください。"
+          "budget": "遠景からの観覧は無料。近くでの飲食の予算だけご用意ください。",
+          "venueName": "PL教団本部周辺（富田林市）",
+          "venueAccess": "神前駅（近鉄長野線）"
         }
       }
     },
@@ -566,7 +586,9 @@
           ],
           "crowd": "Busiest from noon to 5pm on the main day. Arriving in the morning to take a position is advisable.",
           "whatToWear": "September in Osaka is still hot. Light clothes you can move in. Things can fly near the running route.",
-          "budget": "Free to attend. Paid seating available in the low thousands of yen. Street food ¥500–1,000."
+          "budget": "Free to attend. Paid seating available in the low thousands of yen. Street food ¥500–1,000.",
+          "venueName": "Throughout Kishiwada city",
+          "venueAccess": "Kishiwada Station (Nankai Main Line)"
         },
         "ja": {
           "name": "岸和田だんじり祭",
@@ -586,7 +608,9 @@
           ],
           "crowd": "本祭りの日は12時から17時がもっとも混雑します。午前中に移動して場所を取ることをおすすめします。",
           "whatToWear": "9月でも大阪はまだ暑く、軽くて動きやすい服装をおすすめします。地車が走る区間の近くでは物が飛ぶことがあります。",
-          "budget": "入場無料。有料指定席あり（数千円台）。屋台は500〜1,000円。"
+          "budget": "入場無料。有料指定席あり（数千円台）。屋台は500〜1,000円。",
+          "venueName": "岸和田市内一円",
+          "venueAccess": "岸和田駅（南海本線）"
         }
       }
     }
