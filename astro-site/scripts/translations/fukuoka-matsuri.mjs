@@ -9,6 +9,9 @@ export const guide = {
 export const events = {
   'kyushu-matsuri-01': {
     en: { name: 'Hakata Gion Yamakasa',
+        crowd: 'Extremely crowded from before dawn on 15 July, the day of Oiyama. Avoiding that day and seeing only the kazariyama displays between 1 and 14 July still gives you the festival properly.',
+        whatToWear: 'Fukuoka in July is extremely hot and humid. Light, breathable clothing, and something to keep you hydrated.',
+        budget: 'The kazariyama displays are free. Paid seats for Oiyama can run to tens of thousands of yen. Stall food 500–1,000 yen.',
         dateLabel: '1–15 July (finale Oiyamakasa: 15 July, 04:59)',
         summary: 'The peak of one of Japan\u2019s three great festivals, which heats Hakata through July',
         highlights: [
@@ -24,6 +27,9 @@ export const events = {
         'It is a 10–15 minute walk from Hakata Station, so access is easy',
         'Lodging in Hakata fills early during the festival (1–15 July); book two or three months ahead'] },
     ja: { name: '博多祇園山笠',
+        crowd: '追い山の当日、7月15日は未明から極度に混み合います。この日を避けて7月1〜14日の飾り山だけを見ても、祭りの空気は十分に伝わります。',
+        whatToWear: '7月の福岡はきわめて暑く湿気が強いです。軽く風の通る装いと、水分を補うものを。',
+        budget: '飾り山の見物は無料です。追い山の有料席は数万円に達することもあります。屋台の食べ物は500〜1,000円。',
         dateLabel: '7月1〜15日（締めくくりの追い山：7月15日 午前4時59分〜）',
         summary: '7月のひと月、博多を熱くする日本三大祭のひとつ、その迫力の極み',
         highlights: [
@@ -41,6 +47,9 @@ export const events = {
   },
   'kyushu-matsuri-03': {
     en: { name: 'Nagasaki Peiron Championship',
+        crowd: 'Busiest on the afternoon of the final. The morning heats are relatively relaxed.',
+        whatToWear: 'Nagasaki in July is sultry and humid. Light, quick-drying clothes, a hat and sunscreen.',
+        budget: 'Free to watch. Budget separately for food and souvenirs nearby.',
         dateLabel: 'Late July',
         summary: 'Dragon boats racing in Nagasaki harbour, a festival with a foreign accent',
         highlights: [
@@ -55,6 +64,9 @@ export const events = {
         'The port is a 10–15 minute walk from Nagasaki Station',
         'Pairing it with Chinatown (Shinchi) nearby gives you the full sense of the city’s foreign air'] },
     ja: { name: '長崎ペーロン選手権大会',
+        crowd: '決勝が行われる日の午後がもっとも混み合います。午前の予選は比較的ゆとりがあります。',
+        whatToWear: '7月の長崎は蒸し暑いです。軽く乾きの早い服、帽子と日焼け止めを。',
+        budget: '見物は無料です。近くでの食事や土産は別に見ておいてください。',
         dateLabel: '7月下旬',
         summary: '長崎港で龍船が競い合う、異国の趣をもつペーロンの祭り',
         highlights: [
@@ -71,6 +83,9 @@ export const events = {
   },
   'kyushu-hanabi-02': {
     en: { name: 'Fukuoka Higashi-ku Fireworks',
+        crowd: 'Relatively quiet compared with events in central Hakata.',
+        whatToWear: 'August summer clothes. It is on the shore and there is wind, so sunscreen is essential.',
+        budget: 'Free to watch. Some paid seating.',
         dateLabel: 'August',
         summary: 'Ten thousand shells over the shore of Higashi-ku on a summer night',
         highlights: [
@@ -84,6 +99,9 @@ export const events = {
         'August in Fukuoka is hot and humid — carry what you need to stay hydrated',
         'The park is large, so there is less competition for space. Arriving an hour ahead still finds you a good spot'] },
     ja: { name: '福岡市東区花火大会',
+        crowd: '博多の中心部の行事に比べると、比較的すいています。',
+        whatToWear: '8月の夏の装いで。浜辺で風があるため日焼け止めは欠かせません。',
+        budget: '無料で見られます。一部に有料席があります。',
         dateLabel: '8月',
         summary: '福岡市東区の海辺で楽しむ夏の夜の一万発',
         highlights: [
@@ -99,6 +117,9 @@ export const events = {
   },
   'kyushu-hanabi-03': {
     en: { name: 'Oita Taiheigen Fireworks',
+        crowd: 'A regional-scale event, so there is more room than at a big-city display.',
+        whatToWear: 'August summer clothes. By the water there is wind — sunscreen and insect repellent are advisable.',
+        budget: 'Free to watch. Paid seats available, in the thousands of yen.',
         dateLabel: 'August',
         summary: 'Ten thousand large shells over the Oita shore, a southern Kyushu summer night',
         highlights: [
@@ -112,6 +133,9 @@ export const events = {
         'August in southern Kyushu is very hot; water and sunscreen are both needed',
         'Reachable from Oita Station by public transport or taxi'] },
     ja: { name: '大分大平原花火大会',
+        crowd: '大分の地域規模の行事なので、大都市の花火に比べてゆとりがあります。',
+        whatToWear: '8月の夏の装いで。水辺は風があるため日焼け止めと虫よけをおすすめします。',
+        budget: '無料で見られます。有料席もあります（数千円台）。',
         dateLabel: '8月',
         summary: '大分の水辺に上がる、九州南部の夏の夜の大玉一万発',
         highlights: [
@@ -127,6 +151,9 @@ export const events = {
   },
   'kyushu-matsuri-02': {
     en: { name: 'Yamaga Lantern Festival',
+        crowd: 'Far from central Kumamoto, so visitor density is low. Of the two days, the 16th is busier.',
+        whatToWear: 'Kumamoto in August is very hot. Light, cool clothing is essential.',
+        budget: 'Free to watch. Staying at a nearby onsen ryokan with two meals from 12,000 yen.',
         dateLabel: '15–16 August',
         summary: 'A 2,000-year-old Yamaga summer rite, with gilded paper lanterns carried on the head',
         highlights: [
@@ -141,6 +168,9 @@ export const events = {
         'About an hour from Kumamoto Station by Sanko bus',
         'Yamaga has many onsen ryokan — the festival and a hot spring make a good pairing'] },
     ja: { name: '山鹿灯籠まつり',
+        crowd: '熊本の中心部から遠く、観光客の密度は低めです。二日のうち16日のほうが混み合います。',
+        whatToWear: '8月の熊本はたいへん暑いです。軽く涼しい装いが欠かせません。',
+        budget: '見物は無料です。近くの温泉旅館に泊まる場合、一泊二食で12,000円から。',
         dateLabel: '8月15〜16日',
         summary: '和紙に金箔の灯籠を頭に載せる、二千年続く山鹿の夏の儀',
         highlights: [
@@ -157,6 +187,9 @@ export const events = {
   },
   'kyushu-hanabi-01': {
     en: { name: 'Yatsushiro National Fireworks Competition',
+        crowd: 'October, so the weather is pleasant. It draws people nationwide, and transport and lodging fill early.',
+        whatToWear: 'Kyushu in October is mild by day but cool at night. A light jacket is advisable.',
+        budget: 'Free to watch. Paid reserved seats 2,000–5,000 yen.',
         dateLabel: 'Third Saturday in October',
         summary: 'Japan\u2019s most prestigious fireworks competition — a stage where the makers\u2019 craft is judged',
         highlights: [
@@ -171,6 +204,9 @@ export const events = {
         'Over an hour from Kumamoto Station by JR or bus; check connections in advance',
         'Paid reserved seats go on sale months ahead. Book early for a good one'] },
     ja: { name: 'やつしろ全国花火競技大会',
+        crowd: '10月で天気が心地よいです。全国から人が集まるため、交通と宿は早くに埋まります。',
+        whatToWear: '10月の九州は昼は穏やかですが夜は冷えます。軽い上着をおすすめします。',
+        budget: '無料で見られます。有料の指定席は2,000〜5,000円。',
         dateLabel: '10月第3土曜日',
         summary: '日本でもっとも格式の高い花火競技大会。職人の技が競われる舞台です',
         highlights: [

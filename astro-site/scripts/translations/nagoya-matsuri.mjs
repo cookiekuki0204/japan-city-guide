@@ -9,6 +9,9 @@ export const guide = {
 export const events = {
   'chubu-matsuri-01': {
     en: { name: 'Atsuta Festival',
+        crowd: 'Nagoya’s largest festival, so the shrine grounds and the streets around them are very crowded on the day. It peaks after the lanterns are lit and just before the fireworks; take your viewing spot an hour ahead.',
+        whatToWear: 'June in Nagoya is the rainy season and can be hot. Breathable summer clothes, and an umbrella or raincoat. Please avoid very revealing dress at the shrine.',
+        budget: 'Free entry. Hitsumabushi 3,500–5,000 yen. The fireworks are free to watch.',
         dateLabel: '5 June',
         summary: 'Nagoya\u2019s largest summer festival, at a shrine 2,600 years old — 1,900 votive lanterns and fireworks together',
         highlights: [
@@ -23,6 +26,9 @@ export const events = {
         'Atsuta is one of Japan’s three great shrines — avoid very revealing clothing when paying respects',
         'About 10 minutes from Nagoya Station on the Meitetsu or JR lines, so access is very easy'] },
     ja: { name: '熱田まつり（尚武祭）',
+        crowd: '名古屋最大の祭りのため、当日は神宮の境内と周辺がたいへん混み合います。献灯の点灯後と花火の直前がもっとも混むので、見物の場所は一時間前に確保してください。',
+        whatToWear: '6月の名古屋は梅雨どきで蒸し暑くなります。風の通る夏の装いと、傘か雨具を。神宮の参拝では露出の多い装いをお控えください。',
+        budget: '入場は無料です。ひつまぶしの食事は3,500〜5,000円。花火の見物は無料です。',
         dateLabel: '6月5日',
         summary: '二千六百年の歴史をもつ熱田神宮で開かれる名古屋最大の夏祭り。千九百の献灯と花火が重なります',
         highlights: [
@@ -39,6 +45,9 @@ export const events = {
   },
   'chubu-hanabi-01': {
     en: { name: 'Toyota Oiden Festival Fireworks',
+        crowd: 'The largest display near Nagoya, so quite busy. The site is wide enough to feel less penned in than a city display, but the journey home is very congested.',
+        whatToWear: 'Aichi in July is hot and humid. Light, breathable clothing, and insect repellent for the riverside.',
+        budget: 'Free to watch. Paid reserved seats 2,000–4,000 yen. Return fare from Nagoya about 1,600 yen.',
         dateLabel: 'Last Saturday in July',
         summary: 'The largest near Nagoya — 23,000 shells, fired nonstop for 30 minutes',
         highlights: [
@@ -53,6 +62,9 @@ export const events = {
         'Paid reserved seats go on sale months ahead; book early for a good one',
         'The way home is badly crowded. Waiting 20 to 30 minutes after the finale before heading for the station is better'] },
     ja: { name: '豊田おいでんまつり 花火大会',
+        crowd: '名古屋近郊で最大の花火の行事なので、かなり混み合います。会場が広く街なかの花火ほど窮屈ではありませんが、帰りの交通はたいへん混雑します。',
+        whatToWear: '7月の愛知の夏は暑く湿気が強いです。軽く風の通る装いが欠かせません。川沿いなので虫よけもお持ちください。',
+        budget: '無料で見られます。有料の指定席は2,000〜4,000円。名古屋からの往復の運賃は約1,600円。',
         dateLabel: '7月最終土曜日',
         summary: '名古屋近郊で最大。二万三千発を30分休みなく打ち上げます',
         highlights: [
@@ -69,6 +81,9 @@ export const events = {
   },
   'chubu-hanabi-02': {
     en: { name: 'Nagoya Port Festival Fireworks',
+        crowd: 'The site is wide, so relatively relaxed — quieter than the big events in central Nagoya.',
+        whatToWear: 'The harbour in July can be hot. Light, breathable summer clothes, and a light outer layer for the sea breeze.',
+        budget: 'Free to watch. Dinner 2,000–5,000 yen a head.',
         dateLabel: 'A Sunday in mid-July',
         summary: 'Eight thousand shells over the water of Nagoya Port — a harbour night and its reflection',
         highlights: [
@@ -82,6 +97,9 @@ export const events = {
         'Being a harbour display you are close to the launch point, so noise and smoke can be strong. Watch from a little further back',
         'The aquarium in the day and the fireworks in the evening make a good single day'] },
     ja: { name: '名古屋港まつり 花火大会',
+        crowd: '会場が広く比較的ゆとりがあります。名古屋市内の大きな行事に比べるとすいています。',
+        whatToWear: '7月の港は暑くなることがあります。軽く風の通る夏の装いで、海風があるので軽い上着があるとよいでしょう。',
+        budget: '見物は無料です。夕食は一人2,000〜5,000円。',
         dateLabel: '7月中旬の日曜日',
         summary: '名古屋港の水面に八千発が上がる、街なかの海上花火。港の夜景と映り込みが特別です',
         highlights: [
@@ -97,6 +115,9 @@ export const events = {
   },
   'chubu-matsuri-02': {
     en: { name: 'Owari Tsushima Tenno Festival',
+        crowd: 'A local tradition, so less crowded than events in Nagoya itself. The popular riverside spots for yoi-matsuri do fill, so arriving an hour ahead is advisable.',
+        whatToWear: 'Aichi in July is hot and humid. Breathable summer clothes are essential, and the riverside has mosquitoes — bring repellent.',
+        budget: 'Free to watch. Return fare from Nagoya about 1,200 yen.',
         dateLabel: 'Fourth Saturday and Sunday in July',
         summary: 'A 500-year-old festival on the water: five makiwara boats, 365 lanterns each, drifting down the night river',
         highlights: [
@@ -112,6 +133,9 @@ export const events = {
         'Viewing space is tight, so good spots have to be taken early',
         'The moment the boats drift slowly down the river is the best time to photograph'] },
     ja: { name: '尾張津島天王祭',
+        crowd: '地域に根ざした祭りで、名古屋の市内より混み具合はゆるやかです。ただし宵祭の川沿いの人気の場所は人が多いので、一時間前の到着をおすすめします。',
+        whatToWear: '7月の愛知県は暑く湿気が強いです。風の通る夏の装いが欠かせません。川沿いは蚊が多いので虫よけの備えをおすすめします。',
+        budget: '見物は無料です。名古屋からの往復の運賃は約1,200円。',
         dateLabel: '7月第4土・日曜日',
         summary: '五百年続く水上の祭り。三百六十五の提灯を灯した巻藁船五艘が夜の川を流れます',
         highlights: [
@@ -129,6 +153,9 @@ export const events = {
   },
   'chubu-hanabi-03': {
     en: { name: 'Okazaki Castle Town Fireworks',
+        crowd: 'A regional event, so more relaxed than a big-city display. Still, at 20,000 shells it draws a considerable crowd, and the good riverside places fill two or three hours ahead.',
+        whatToWear: 'The Aichi riverside in August is hot and full of mosquitoes. Breathable summer clothes and repellent are both essential.',
+        budget: 'Free to watch. Paid reserved seats available. Return fare from Nagoya about 1,200 yen.',
         dateLabel: 'First Saturday in August',
         summary: 'Twenty thousand shells over Okazaki Castle, where Tokugawa Ieyasu was born',
         highlights: [
@@ -143,6 +170,9 @@ export const events = {
         'Okazaki Castle and its Tokugawa sites in the day, then the fireworks in the evening',
         'Trains home are badly crowded. Allow 30 minutes after the finale before moving'] },
     ja: { name: '岡崎城下 花火大会',
+        crowd: '地域の行事で、大都市の花火に比べればゆとりがあります。ただし二万発の規模なのでかなりの人出があり、川沿いのよい場所は二、三時間前から埋まります。',
+        whatToWear: '8月の愛知の川沿いは暑く蚊が多いです。風の通る夏の装いと虫よけが欠かせません。',
+        budget: '無料で見られます。有料の指定席もあります。名古屋からの往復の運賃は約1,200円。',
         dateLabel: '8月第1土曜日',
         summary: '徳川家康の故郷・岡崎城を背に上がる二万発の花火',
         highlights: [
@@ -159,6 +189,9 @@ export const events = {
   },
   'chubu-matsuri-03': {
     en: { name: 'Nagoya Festival',
+        crowd: 'One of Nagoya’s largest events, so the whole centre is busy. Public transport is strongly advised, and restaurants nearby fill up — eat lunch early.',
+        whatToWear: 'October days in Nagoya are pleasant but evenings turn cool. Bring a light jacket.',
+        budget: 'Free to watch. Nagoya Castle admission 500 yen. Meals 1,000–2,000 yen a head.',
         dateLabel: 'Third Saturday and Sunday in October',
         summary: 'Nobunaga, Hideyoshi and Ieyasu brought back to life — the Tokai region\u2019s largest costume parade, 2,000 strong',
         highlights: [
@@ -174,6 +207,9 @@ export const events = {
         'Buying the Nagoya Castle ticket (500 yen) as well lets you see inside the castle too',
         'The dates change year to year — check the official announcement'] },
     ja: { name: '名古屋まつり',
+        crowd: '名古屋で最大級の行事のため、都心全体が混み合います。公共交通の利用を強くおすすめします。周りの飲食店は満席になりやすいので、昼食は早めに済ませてください。',
+        whatToWear: '10月の名古屋は日中は心地よいものの夕方は冷えます。軽い上着をお持ちください。',
+        budget: '見物は無料です。名古屋城の入場は500円。食事は一人1,000〜2,000円。',
         dateLabel: '10月第3土・日曜日',
         summary: '信長・秀吉・家康の三英傑がよみがえる、東海最大の時代行列。二千人が名古屋の街を進みます',
         highlights: [

@@ -80,7 +80,10 @@
             "Noh, gagaku and yabusame offered in the traditional way",
             "Fireworks through the night mark the start of summer"
           ],
-          "scale": "Large"
+          "scale": "Large",
+          "crowd": "Nagoya’s largest festival, so the shrine grounds and the streets around them are very crowded on the day. It peaks after the lanterns are lit and just before the fireworks; take your viewing spot an hour ahead.",
+          "whatToWear": "June in Nagoya is the rainy season and can be hot. Breathable summer clothes, and an umbrella or raincoat. Please avoid very revealing dress at the shrine.",
+          "budget": "Free entry. Hitsumabushi 3,500–5,000 yen. The fireworks are free to watch."
         },
         "ja": {
           "name": "熱田まつり（尚武祭）",
@@ -99,7 +102,10 @@
             "能、雅楽、流鏑馬などの伝統の奉納行事があります",
             "夜を明るくする花火が夏のはじまりを告げます"
           ],
-          "scale": "大規模"
+          "scale": "大規模",
+          "crowd": "名古屋最大の祭りのため、当日は神宮の境内と周辺がたいへん混み合います。献灯の点灯後と花火の直前がもっとも混むので、見物の場所は一時間前に確保してください。",
+          "whatToWear": "6月の名古屋は梅雨どきで蒸し暑くなります。風の通る夏の装いと、傘か雨具を。神宮の参拝では露出の多い装いをお控えください。",
+          "budget": "入場は無料です。ひつまぶしの食事は3,500〜5,000円。花火の見物は無料です。"
         }
       }
     },
@@ -173,7 +179,10 @@
             "Thirty minutes without a pause, at overwhelming density",
             "A 2km viewing stretch along the river, open enough for many angles"
           ],
-          "scale": "23,000 shells"
+          "scale": "23,000 shells",
+          "crowd": "The largest display near Nagoya, so quite busy. The site is wide enough to feel less penned in than a city display, but the journey home is very congested.",
+          "whatToWear": "Aichi in July is hot and humid. Light, breathable clothing, and insect repellent for the riverside.",
+          "budget": "Free to watch. Paid reserved seats 2,000–4,000 yen. Return fare from Nagoya about 1,600 yen."
         },
         "ja": {
           "name": "豊田おいでんまつり 花火大会",
@@ -192,7 +201,10 @@
             "30分間休みなく打ち上げる、並外れた密度の花火です",
             "2キロの川沿いが観覧区域で、さまざまな角度から楽しめる開けた会場です"
           ],
-          "scale": "2万3千発"
+          "scale": "2万3千発",
+          "crowd": "名古屋近郊で最大の花火の行事なので、かなり混み合います。会場が広く街なかの花火ほど窮屈ではありませんが、帰りの交通はたいへん混雑します。",
+          "whatToWear": "7月の愛知の夏は暑く湿気が強いです。軽く風の通る装いが欠かせません。川沿いなので虫よけもお持ちください。",
+          "budget": "無料で見られます。有料の指定席は2,000〜4,000円。名古屋からの往復の運賃は約1,600円。"
         }
       }
     },
@@ -260,7 +272,10 @@
             "The reflection on the water makes a night view of its own",
             "Watchable at leisure from around Italian Village and the aquarium"
           ],
-          "scale": "8,000 shells"
+          "scale": "8,000 shells",
+          "crowd": "The site is wide, so relatively relaxed — quieter than the big events in central Nagoya.",
+          "whatToWear": "The harbour in July can be hot. Light, breathable summer clothes, and a light outer layer for the sea breeze.",
+          "budget": "Free to watch. Dinner 2,000–5,000 yen a head."
         },
         "ja": {
           "name": "名古屋港まつり 花火大会",
@@ -278,7 +293,10 @@
             "港の水面に映る花火が、ほかにない夜景をつくります",
             "イタリア村や水族館の一帯からゆったり眺められます"
           ],
-          "scale": "8,000発"
+          "scale": "8,000発",
+          "crowd": "会場が広く比較的ゆとりがあります。名古屋市内の大きな行事に比べるとすいています。",
+          "whatToWear": "7月の港は暑くなることがあります。軽く風の通る夏の装いで、海風があるので軽い上着があるとよいでしょう。",
+          "budget": "見物は無料です。夕食は一人2,000〜5,000円。"
         }
       },
       "image": "images/nagoyako_hanabi.jpg",
@@ -361,7 +379,10 @@
             "Two days: asa-matsuri in the morning and yoi-matsuri at night",
             "One of Japan’s three great boat festivals, within reach of Nagoya"
           ],
-          "scale": "Medium"
+          "scale": "Medium",
+          "crowd": "A local tradition, so less crowded than events in Nagoya itself. The popular riverside spots for yoi-matsuri do fill, so arriving an hour ahead is advisable.",
+          "whatToWear": "Aichi in July is hot and humid. Breathable summer clothes are essential, and the riverside has mosquitoes — bring repellent.",
+          "budget": "Free to watch. Return fare from Nagoya about 1,200 yen."
         },
         "ja": {
           "name": "尾張津島天王祭",
@@ -381,7 +402,10 @@
             "朝まつりと宵まつり、二日にわたる盛大な祭りです",
             "名古屋の近くで見られる日本三大川祭のひとつです"
           ],
-          "scale": "中規模"
+          "scale": "中規模",
+          "crowd": "地域に根ざした祭りで、名古屋の市内より混み具合はゆるやかです。ただし宵祭の川沿いの人気の場所は人が多いので、一時間前の到着をおすすめします。",
+          "whatToWear": "7月の愛知県は暑く湿気が強いです。風の通る夏の装いが欠かせません。川沿いは蚊が多いので虫よけの備えをおすすめします。",
+          "budget": "見物は無料です。名古屋からの往復の運賃は約1,200円。"
         }
       }
     },
@@ -459,7 +483,10 @@
             "The castle silhouette against the fireworks makes a historic scene",
             "Thirty minutes from Nagoya by Meitetsu — ideal for a day trip"
           ],
-          "scale": "20,000 shells"
+          "scale": "20,000 shells",
+          "crowd": "A regional event, so more relaxed than a big-city display. Still, at 20,000 shells it draws a considerable crowd, and the good riverside places fill two or three hours ahead.",
+          "whatToWear": "The Aichi riverside in August is hot and full of mosquitoes. Breathable summer clothes and repellent are both essential.",
+          "budget": "Free to watch. Paid reserved seats available. Return fare from Nagoya about 1,200 yen."
         },
         "ja": {
           "name": "岡崎城下 花火大会",
@@ -478,7 +505,10 @@
             "岡崎城の影と花火が重なる、歴史を感じる眺めです",
             "名古屋から名鉄で30分、日帰りの行き先として最適です"
           ],
-          "scale": "2万発"
+          "scale": "2万発",
+          "crowd": "地域の行事で、大都市の花火に比べればゆとりがあります。ただし二万発の規模なのでかなりの人出があり、川沿いのよい場所は二、三時間前から埋まります。",
+          "whatToWear": "8月の愛知の川沿いは暑く蚊が多いです。風の通る夏の装いと虫よけが欠かせません。",
+          "budget": "無料で見られます。有料の指定席もあります。名古屋からの往復の運賃は約1,200円。"
         }
       }
     },
@@ -559,7 +589,10 @@
             "Over 400 years old, with gilded armour and ornate mikoshi",
             "The procession runs through the city as far as Nagoya Castle"
           ],
-          "scale": "Large"
+          "scale": "Large",
+          "crowd": "One of Nagoya’s largest events, so the whole centre is busy. Public transport is strongly advised, and restaurants nearby fill up — eat lunch early.",
+          "whatToWear": "October days in Nagoya are pleasant but evenings turn cool. Bring a light jacket.",
+          "budget": "Free to watch. Nagoya Castle admission 500 yen. Meals 1,000–2,000 yen a head."
         },
         "ja": {
           "name": "名古屋まつり",
@@ -579,7 +612,10 @@
             "四百年を超える伝統をもち、金の甲冑と華やかな神輿が連なります",
             "名古屋城の前まで続く、街なかの壮大な行列です"
           ],
-          "scale": "大規模"
+          "scale": "大規模",
+          "crowd": "名古屋で最大級の行事のため、都心全体が混み合います。公共交通の利用を強くおすすめします。周りの飲食店は満席になりやすいので、昼食は早めに済ませてください。",
+          "whatToWear": "10月の名古屋は日中は心地よいものの夕方は冷えます。軽い上着をお持ちください。",
+          "budget": "見物は無料です。名古屋城の入場は500円。食事は一人1,000〜2,000円。"
         }
       }
     }

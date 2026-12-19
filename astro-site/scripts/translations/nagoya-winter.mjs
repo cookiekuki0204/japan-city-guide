@@ -9,6 +9,7 @@ export const guide = {
 export const events = {
   'nabana-no-sato': {
     en: { name: 'Nabana no Sato Illumination',
+        crowd: 'On weekends and over Christmas a long queue forms for the bus home. A weekday visit is far easier.',
         dateLabel: 'Mid-October to late May',
         summary: 'Among the largest in Japan, and running the whole winter through',
         highlights: [
@@ -22,6 +23,7 @@ export const events = {
         'Admission usually includes a voucher to spend inside the grounds',
         'The lights come on after sunset. If you arrive in daylight, see the hot spring or the gardens first'] },
     ja: { name: 'なばなの里 イルミネーション',
+        crowd: '週末とクリスマスの時期は帰りのバスに長い列ができます。平日に訪れるほうがずっと楽です。',
         dateLabel: '10月中旬〜翌5月下旬',
         summary: '規模では日本最大級とされる、冬のあいだずっと続くイルミネーション',
         highlights: [

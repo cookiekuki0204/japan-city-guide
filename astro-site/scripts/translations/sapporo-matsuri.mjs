@@ -9,6 +9,9 @@ export const guide = {
 export const events = {
   'hokkaido-hanabi-02': {
     en: { name: 'Lake Toya Long-Run Fireworks',
+        crowd: 'Held nightly, so no single date draws a crowd. At most the ryokan and the lakeshore get busy on peak-season weekends in July and August.',
+        whatToWear: 'Hokkaido evenings are cool even in summer. Bring a jacket or cardigan.',
+        budget: 'Free from the lakeshore road. A cruise-and-fireworks package runs to a few thousand yen. Ryokan with two meals 15,000–30,000 yen.',
         dateLabel: '28 April – 31 October, nightly from 20:45',
         summary: 'Fireworks over Lake Toya every night from spring to autumn',
         highlights: [
@@ -23,6 +26,9 @@ export const events = {
         'About two and a half hours by bus from Sapporo. An overnight with the hot spring beats a day trip',
         'Combined with Showa-Shinzan and Mt Usu nearby it makes a well-rounded two-day trip'] },
     ja: { name: '洞爺湖ロングラン花火大会',
+        crowd: '毎晩行われるため、特定の日に人が集まることがありません。繁忙期（7〜8月）の週末に旅館と湖畔が混み合う程度です。',
+        whatToWear: '北海道の夕方は夏でも冷えます。上着かカーディガンをお持ちください。',
+        budget: '湖畔の道からは無料で見られます。遊覧船の花火の催しは数千円。旅館は一泊二食で15,000〜30,000円。',
         dateLabel: '4月28日〜10月31日 毎晩20時45分〜',
         summary: '洞爺湖で春から秋まで毎晩上がる、ほかにない花火',
         highlights: [
@@ -39,6 +45,9 @@ export const events = {
   },
   'hokkaido-matsuri-01': {
     en: { name: 'YOSAKOI Soran Festival',
+        crowd: 'Busiest on the weekend, 12–13 June. Weekday venues can be enjoyed with more room.',
+        whatToWear: 'Sapporo in June reaches about 20°C by day. Bring thin long sleeves or a cardigan; evenings can turn cool.',
+        budget: 'Free entry, with some paid seating at 1,000–3,000 yen.',
         dateLabel: '10–14 June',
         summary: 'Fifty thousand dancers from across Japan — Hokkaido\u2019s largest burst of summer energy',
         highlights: [
@@ -54,6 +63,9 @@ export const events = {
         'Downloading each team’s times and the venue schedules from the official site in advance makes it much easier',
         'Staying near Susukino lets you walk between several venues'] },
     ja: { name: 'YOSAKOIソーラン祭り',
+        crowd: '6月12〜13日の週末がもっとも混み合います。平日の会場は比較的ゆとりをもって楽しめます。',
+        whatToWear: '6月の札幌は日中の最高が20度前後です。薄手の長袖かカーディガンを。夕方は冷えることがあります。',
+        budget: '入場は無料です（一部に有料観覧席あり）。有料席は1,000〜3,000円台。',
         dateLabel: '6月10〜14日',
         summary: '全国から5万人が踊る、北海道最大の夏の祭り',
         highlights: [
@@ -71,6 +83,9 @@ export const events = {
   },
   'hokkaido-hanabi-01': {
     en: { name: 'Otaru Ushio Festival Fireworks',
+        crowd: 'An Otaru-scale event, so quieter than Sapporo’s fireworks. The harbour is busy that evening, but manageably so.',
+        whatToWear: 'Hokkaido evenings in July can be cool, down to 15–18°C. A light jacket is essential.',
+        budget: 'Free to watch. Sushi 3,000–8,000 yen a head.',
         dateLabel: 'Late July, during the Ushio Festival',
         summary: 'Summer fireworks at Otaru harbour, with the Ushio Festival',
         highlights: [
@@ -85,6 +100,9 @@ export const events = {
         'Late July in Hokkaido is cool — bring a light jacket for the evening',
         'JR trains from Sapporo to Otaru are very crowded on the day; check your return train in advance'] },
     ja: { name: '小樽潮まつり 花火',
+        crowd: '小樽の規模の行事なので、札幌の花火に比べるとすいています。当日の夕方は港の周りが混みますが、無理のない程度です。',
+        whatToWear: '7月の北海道の夕方は冷えることがあります（最低15〜18度）。軽い上着が欠かせません。',
+        budget: '無料で見られます。寿司の食事は一人3,000〜8,000円。',
         dateLabel: '7月下旬（潮まつりの期間）',
         summary: '小樽港で潮まつりとともに楽しむ夏の夜の花火',
         highlights: [
@@ -101,6 +119,9 @@ export const events = {
   },
   'hokkaido-matsuri-02': {
     en: { name: 'Sapporo Summer Festival (Beer Garden)',
+        crowd: 'Weekend evenings are busiest, but being a park there is no entry limit and you can move about freely.',
+        whatToWear: 'Sapporo in July and August tops out around 27°C by day. A light outer layer may be wanted in the evening, and comfortable clothes, since you will be sitting outdoors a while.',
+        budget: 'Free entry. Draft beer 700–900 yen, food 1,000–2,000 yen.',
         dateLabel: '23 July – 18 August',
         summary: 'Hokkaido beer in Odori Park — the best open-air drinking of the summer',
         highlights: [
@@ -115,6 +136,9 @@ export const events = {
         'Seats often run short, so secure a place first and order after',
         'Besides the beer garden, events run across the whole of Odori Park during the festival'] },
     ja: { name: 'さっぽろ夏まつり（大通ビアガーデン）',
+        crowd: '週末の夕方がもっとも混み合いますが、公園なので入場の制限がなく自由に歩きまわれます。',
+        whatToWear: '7〜8月の札幌は日中の最高が27度前後です。夕方は軽い上着があるとよく、屋外で長く座るため楽な服装をおすすめします。',
+        budget: '入場は無料です。生ビールは700〜900円、肴は1,000〜2,000円ほど。',
         dateLabel: '7月23日〜8月18日',
         summary: '大通公園で北海道のビールを飲む、夏いちばんの屋外の場',
         highlights: [
@@ -131,6 +155,9 @@ export const events = {
   },
   'hokkaido-hanabi-03': {
     en: { name: 'Obihiro Taiheigen Fireworks',
+        crowd: 'Fewer people than in Sapporo — a regional display you can enjoy at your ease.',
+        whatToWear: 'August days in Obihiro are pleasant but the nights are cool. A light jacket is essential.',
+        budget: 'Free to watch. Paid seats available, in the thousands of yen.',
         dateLabel: 'Mid-August',
         summary: 'Ten thousand shells over the Obihiro plain',
         highlights: [
@@ -144,6 +171,9 @@ export const events = {
         'This is the heart of Hokkaido farming: the dairy, potatoes and pork of Tokachi are worth seeking out at the local markets and restaurants',
         'Even in August it turns cool in the evening when you are outside for hours. Bring a jacket'] },
     ja: { name: 'かちまい花火大会（帯広）',
+        crowd: '札幌に比べて人出が少なく、ゆったり楽しめる地方の花火の行事です。',
+        whatToWear: '8月の帯広は日中は心地よいものの夜は冷えます。軽い上着が欠かせません。',
+        budget: '無料で見られます。有料席もあります（数千円台）。',
         dateLabel: '8月中旬',
         summary: '北海道の大平原、帯広の空を彩る一万発',
         highlights: [
@@ -159,6 +189,9 @@ export const events = {
   },
   'hokkaido-matsuri-03': {
     en: { name: 'Hokkai Bon Odori',
+        crowd: 'Smaller than the Gion Festival or the Sumida fireworks, so there is room to enjoy it. It picks up after 7pm.',
+        whatToWear: 'Sapporo in August is comfortable, around 28°C at most. Wear something you can move in, so you can dance.',
+        budget: 'Free entry. Stall food 500–1,000 yen.',
         dateLabel: '13–16 August',
         summary: 'Hokkaido\u2019s Obon dance, in Nakajima Park',
         highlights: [
@@ -173,6 +206,9 @@ export const events = {
         'Held over the Obon period, 13 to 16 August. Three minutes on foot from Nakajima-koen Station',
         'With the food stalls around it, this is Sapporo’s local summer at its most ordinary and best'] },
     ja: { name: '北海盆踊り',
+        crowd: '祇園祭や隅田川花火に比べて規模が小さく、ゆったり楽しめます。夜7時を過ぎると活気が出ます。',
+        whatToWear: '8月の札幌は心地よいです（最高28度前後）。踊れるよう、動きやすい装いをおすすめします。',
+        budget: '入場は無料です。屋台の食べ物は500〜1,000円。',
         dateLabel: '8月13〜16日',
         summary: '中島公園で楽しむ、北海道らしいお盆の踊り',
         highlights: [

@@ -79,7 +79,10 @@
             "About 450 shells a night over a lake ringed by volcanoes and hot springs",
             "Can be watched lying down, through a ryokan window"
           ],
-          "scale": "450 shells"
+          "scale": "450 shells",
+          "crowd": "Held nightly, so no single date draws a crowd. At most the ryokan and the lakeshore get busy on peak-season weekends in July and August.",
+          "whatToWear": "Hokkaido evenings are cool even in summer. Bring a jacket or cardigan.",
+          "budget": "Free from the lakeshore road. A cruise-and-fireworks package runs to a few thousand yen. Ryokan with two meals 15,000–30,000 yen."
         },
         "ja": {
           "name": "洞爺湖ロングラン花火大会",
@@ -98,7 +101,10 @@
             "一晩におよそ450発。火山と温泉の町に囲まれた湖が舞台です",
             "旅館の窓越しに、横になったまま眺めることもできます"
           ],
-          "scale": "450発"
+          "scale": "450発",
+          "crowd": "毎晩行われるため、特定の日に人が集まることがありません。繁忙期（7〜8月）の週末に旅館と湖畔が混み合う程度です。",
+          "whatToWear": "北海道の夕方は夏でも冷えます。上着かカーディガンをお持ちください。",
+          "budget": "湖畔の道からは無料で見られます。遊覧船の花火の催しは数千円。旅館は一泊二食で15,000〜30,000円。"
         }
       }
     },
@@ -183,7 +189,10 @@
             "High-energy performance with naruko clappers in hand",
             "The largest summer festival in Hokkaido"
           ],
-          "scale": "Large"
+          "scale": "Large",
+          "crowd": "Busiest on the weekend, 12–13 June. Weekday venues can be enjoyed with more room.",
+          "whatToWear": "Sapporo in June reaches about 20°C by day. Bring thin long sleeves or a cardigan; evenings can turn cool.",
+          "budget": "Free entry, with some paid seating at 1,000–3,000 yen."
         },
         "ja": {
           "name": "YOSAKOIソーラン祭り",
@@ -203,7 +212,10 @@
             "鳴子を手に、力のこもった演舞を見せます",
             "北海道で最大の夏の祭りです"
           ],
-          "scale": "大規模"
+          "scale": "大規模",
+          "crowd": "6月12〜13日の週末がもっとも混み合います。平日の会場は比較的ゆとりをもって楽しめます。",
+          "whatToWear": "6月の札幌は日中の最高が20度前後です。薄手の長袖かカーディガンを。夕方は冷えることがあります。",
+          "budget": "入場は無料です（一部に有料観覧席あり）。有料席は1,000〜3,000円台。"
         }
       }
     },
@@ -277,7 +289,10 @@
             "About 3,000 shells, in the romantic air of a port town",
             "The finale of the Ushio Festival"
           ],
-          "scale": "3,000 shells"
+          "scale": "3,000 shells",
+          "crowd": "An Otaru-scale event, so quieter than Sapporo’s fireworks. The harbour is busy that evening, but manageably so.",
+          "whatToWear": "Hokkaido evenings in July can be cool, down to 15–18°C. A light jacket is essential.",
+          "budget": "Free to watch. Sushi 3,000–8,000 yen a head."
         },
         "ja": {
           "name": "小樽潮まつり 花火",
@@ -296,7 +311,10 @@
             "約三千発。港町・小樽らしい情緒があります",
             "潮まつりの締めくくりを飾ります"
           ],
-          "scale": "3,000発"
+          "scale": "3,000発",
+          "crowd": "小樽の規模の行事なので、札幌の花火に比べるとすいています。当日の夕方は港の周りが混みますが、無理のない程度です。",
+          "whatToWear": "7月の北海道の夕方は冷えることがあります（最低15〜18度）。軽い上着が欠かせません。",
+          "budget": "無料で見られます。寿司の食事は一人3,000〜8,000円。"
         }
       }
     },
@@ -371,7 +389,10 @@
             "Separate areas by brewery — Sapporo, Kirin, Asahi, Sapporo Classic",
             "With the evening lights, the height of a Hokkaido summer"
           ],
-          "scale": "Large"
+          "scale": "Large",
+          "crowd": "Weekend evenings are busiest, but being a park there is no entry limit and you can move about freely.",
+          "whatToWear": "Sapporo in July and August tops out around 27°C by day. A light outer layer may be wanted in the evening, and comfortable clothes, since you will be sitting outdoors a while.",
+          "budget": "Free entry. Draft beer 700–900 yen, food 1,000–2,000 yen."
         },
         "ja": {
           "name": "さっぽろ夏まつり（大通ビアガーデン）",
@@ -390,7 +411,10 @@
             "サッポロ、キリン、アサヒ、サッポロクラシックなど銘柄ごとに区画が分かれます",
             "夜の明かりとあわせて、北海道の夏の趣が極まります"
           ],
-          "scale": "大規模"
+          "scale": "大規模",
+          "crowd": "週末の夕方がもっとも混み合いますが、公園なので入場の制限がなく自由に歩きまわれます。",
+          "whatToWear": "7〜8月の札幌は日中の最高が27度前後です。夕方は軽い上着があるとよく、屋外で長く座るため楽な服装をおすすめします。",
+          "budget": "入場は無料です。生ビールは700〜900円、肴は1,000〜2,000円ほど。"
         }
       }
     },
@@ -462,7 +486,10 @@
             "The open view lets you watch from any direction",
             "The largest display in the Tokachi region"
           ],
-          "scale": "10,000 shells"
+          "scale": "10,000 shells",
+          "crowd": "Fewer people than in Sapporo — a regional display you can enjoy at your ease.",
+          "whatToWear": "August days in Obihiro are pleasant but the nights are cool. A light jacket is essential.",
+          "budget": "Free to watch. Paid seats available, in the thousands of yen."
         },
         "ja": {
           "name": "かちまい花火大会（帯広）",
@@ -480,7 +507,10 @@
             "見通しがよく、どの向きからでも花火を眺められます",
             "十勝地方で最大の花火大会です"
           ],
-          "scale": "1万発"
+          "scale": "1万発",
+          "crowd": "札幌に比べて人出が少なく、ゆったり楽しめる地方の花火の行事です。",
+          "whatToWear": "8月の帯広は日中は心地よいものの夜は冷えます。軽い上着が欠かせません。",
+          "budget": "無料で見られます。有料席もあります（数千円台）。"
         }
       }
     },
@@ -550,7 +580,10 @@
             "Danced in a ring to Hokkai Bon-uta, Hokkaido’s own rhythm",
             "Open to anyone who wants to join"
           ],
-          "scale": "Medium"
+          "scale": "Medium",
+          "crowd": "Smaller than the Gion Festival or the Sumida fireworks, so there is room to enjoy it. It picks up after 7pm.",
+          "whatToWear": "Sapporo in August is comfortable, around 28°C at most. Wear something you can move in, so you can dance.",
+          "budget": "Free entry. Stall food 500–1,000 yen."
         },
         "ja": {
           "name": "北海盆踊り",
@@ -569,7 +602,10 @@
             "北海道独自の調子「北海盆唄」に合わせて輪になって踊ります",
             "誰でも加われる、開かれた行事です"
           ],
-          "scale": "中規模"
+          "scale": "中規模",
+          "crowd": "祇園祭や隅田川花火に比べて規模が小さく、ゆったり楽しめます。夜7時を過ぎると活気が出ます。",
+          "whatToWear": "8月の札幌は心地よいです（最高28度前後）。踊れるよう、動きやすい装いをおすすめします。",
+          "budget": "入場は無料です。屋台の食べ物は500〜1,000円。"
         }
       }
     }

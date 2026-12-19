@@ -9,6 +9,7 @@ export const guide = {
 export const events = {
   'sapporo-snow-festival': {
     en: { name: 'Sapporo Snow Festival',
+        crowd: 'Very busy throughout. The sculptures are lit only after dark, so the evening is the most crowded; mornings are better for unhurried photographs.',
         dateLabel: 'Early February, about a week',
         summary: 'The face of winter in Japan — a snow sculpture festival that takes over the city',
         highlights: [
@@ -22,6 +23,7 @@ export const events = {
         'It often drops below minus ten. Winter boots and a pair of crampons make it far easier',
         'Lodging in Sapporo fills up months ahead during the festival. Once your dates are set, book the room first'] },
     ja: { name: 'さっぽろ雪まつり',
+        crowd: '会期のあいだずっとたいへん混み合います。雪像のライトアップは日が暮れてからなので夕方の時間帯がもっとも混み、写真をゆっくり撮るなら午前のほうが向いています。',
         dateLabel: '2月初旬・約1週間',
         summary: '日本の冬の祭りを代表する、街をまるごと使う雪像の祭り',
         highlights: [

@@ -55,7 +55,8 @@
             "Built around a great panorama display whose theme changes each year",
             "Running over half a year, so any point in winter will do"
           ],
-          "scale": "Among the largest in Japan"
+          "scale": "Among the largest in Japan",
+          "crowd": "On weekends and over Christmas a long queue forms for the bus home. A weekday visit is far easier."
         },
         "ja": {
           "name": "なばなの里 イルミネーション",
@@ -73,7 +74,8 @@
             "毎年主題を変える大きなパノラマの演出が中心です",
             "期間が半年以上あるため、冬のいつ訪れても見られます"
           ],
-          "scale": "日本最大級"
+          "scale": "日本最大級",
+          "crowd": "週末とクリスマスの時期は帰りのバスに長い列ができます。平日に訪れるほうがずっと楽です。"
         }
       },
       "image": "images/nabana_illumi.jpg",

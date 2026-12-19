@@ -55,7 +55,8 @@
             "The Susukino site is given to ice sculpture, lit at night",
             "The Tsudome site is hands-on — snow slides and the like — which suits children"
           ],
-          "scale": "Large"
+          "scale": "Large",
+          "crowd": "Very busy throughout. The sculptures are lit only after dark, so the evening is the most crowded; mornings are better for unhurried photographs."
         },
         "ja": {
           "name": "さっぽろ雪まつり",
@@ -73,7 +74,8 @@
             "すすきの会場は氷像が中心で、夜に明かりが入ります",
             "つどーむ会場は雪の滑り台など体験が中心で、子ども連れに向いています"
           ],
-          "scale": "大規模"
+          "scale": "大規模",
+          "crowd": "会期のあいだずっとたいへん混み合います。雪像のライトアップは日が暮れてからなので夕方の時間帯がもっとも混み、写真をゆっくり撮るなら午前のほうが向いています。"
         }
       }
     },
