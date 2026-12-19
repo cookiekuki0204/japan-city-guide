@@ -15,7 +15,16 @@ const LABEL_H = 26;
 const COLS = 3;
 const ROWS_PER_SHEET = 4;
 
-const places = Object.entries(manifest).filter(([, v]) => v.candidates?.length);
+/* 이미 고른 것은 다시 볼 필요가 없다 — 아직 검수하지 않은 것만 늘어놓는다 */
+let picked = {};
+try {
+  picked = JSON.parse(readFileSync(`${STAGING}/picks.json`, 'utf8'));
+} catch {
+  /* 아직 고른 것이 없는 첫 회차 */
+}
+const places = Object.entries(manifest).filter(
+  ([ko, v]) => v.candidates?.length && !(ko in picked)
+);
 
 function labelSvg(text, width) {
   const safe = text.replace(/[<>&]/g, '');

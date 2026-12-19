@@ -74,7 +74,7 @@
       "name": "조잔케이",
       "area": "미나미구",
       "tagline": "온천과 함께 즐기는 계곡 단풍",
-      "image": "",
+      "image": "images/jozankei_koyo.jpg",
       "vibe": "차분함",
       "crowd": "높음",
       "description": "삿포로 도심에서 차로 한 시간 거리의 온천 마을입니다. 계곡을 따라 단풍이 이어져 온천욕과 단풍 산책을 하루에 함께 즐길 수 있어 가을 홋카이도에서 가장 인기 있는 코스입니다.",
@@ -115,6 +115,12 @@
           "vibe": "落ち着き",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "t-konno",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%9A%E5%B1%B1%E6%B8%93%E4%BA%8C%E8%A6%8B%E5%90%8A%E6%A9%8B%20(Jozankei%20Futami%20suspension%20bridge)%20-%20panoramio.jpg"
       }
     },
     {
@@ -123,7 +129,7 @@
       "name": "홋카이도대학 은행나무길",
       "area": "기타구",
       "tagline": "380m 노란 은행 터널",
-      "image": "",
+      "image": "images/hokudai_icho.jpg",
       "vibe": "청량함",
       "crowd": "높음",
       "description": "홋카이도대학 캠퍼스 북13조 도로를 따라 약 380m 이어지는 은행나무 가로수길입니다. 절정에 이르면 길 전체가 노랗게 뒤덮이고, 바닥에 쌓인 잎까지 더해져 위아래가 온통 황금빛이 됩니다.",
@@ -164,6 +170,12 @@
           "vibe": "清々しい",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "ノボホショコロトソ",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AGinkgo%20tree-lined%20avenue%20in%20Hokkaido%20University%2001.jpg"
       }
     },
     {

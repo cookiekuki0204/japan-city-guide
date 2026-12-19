@@ -205,6 +205,32 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   }
 }
 
+/* ── 3d. 한 사진이 여러 자리에 ────────────────────────────
+   같은 이름의 장소가 벚꽃과 단풍 가이드 양쪽에 있어, 사진을 넣는 쪽이
+   뒤엣것으로 덮어쓴 적이 있다(단풍 사진이 벚꽃 페이지에 들어갔다).
+   한 사진이 두 군데 이상 쓰이면 대개 그런 사고다. */
+{
+  const used = new Map();
+  for (const f of walk(path.join(CONTENT, 'season-guides')).sort()) {
+    const d = read(f);
+    const base = path.basename(f, '.json');
+    for (const item of [...(d.spots ?? []), ...(d.events ?? [])]) {
+      if (!item.image) continue;
+      if (!used.has(item.image)) used.set(item.image, []);
+      used.get(item.image).push(`${base}/${item.name}`);
+    }
+  }
+  const shared = [...used.entries()].filter(([, where]) => where.length > 1);
+  if (shared.length) {
+    add(
+      'warn',
+      '이미지',
+      `한 사진이 여러 자리에 쓰임 ${shared.length}건`,
+      shared.slice(0, 10).map(([img, where]) => `\`${img}\` — ${where.join(', ')}`)
+    );
+  }
+}
+
 /* ── 4. 외부 핫링크 ──────────────────────────────────────── */
 {
   const hot = [];

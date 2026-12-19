@@ -107,6 +107,13 @@
           "whatToWear": "6月の名古屋は梅雨どきで蒸し暑くなります。風の通る夏の装いと、傘か雨具を。神宮の参拝では露出の多い装いをお控えください。",
           "budget": "入場は無料です。ひつまぶしの食事は3,500〜5,000円。花火の見物は無料です。"
         }
+      },
+      "image": "images/atsuta_matsuri.jpg",
+      "credit": {
+        "photographer": "Roman SUZUKI",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE%20-%20panoramio%20(1).jpg"
       }
     },
     {
@@ -206,6 +213,13 @@
           "whatToWear": "7月の愛知の夏は暑く湿気が強いです。軽く風の通る装いが欠かせません。川沿いなので虫よけもお持ちください。",
           "budget": "無料で見られます。有料の指定席は2,000〜4,000円。名古屋からの往復の運賃は約1,600円。"
         }
+      },
+      "image": "images/toyota_oiden_hanabi.jpg",
+      "credit": {
+        "photographer": "Taka1",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E3%83%8A%E3%82%A4%E3%82%A2%E3%82%AC%E3%83%A9%E5%A4%A7%E7%80%91%E5%B8%83.jpg"
       }
     },
     {
@@ -617,6 +631,13 @@
           "whatToWear": "10月の名古屋は日中は心地よいものの夕方は冷えます。軽い上着をお持ちください。",
           "budget": "見物は無料です。名古屋城の入場は500円。食事は一人1,000〜2,000円。"
         }
+      },
+      "image": "images/nagoya_matsuri.jpg",
+      "credit": {
+        "photographer": "gundam2345",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E%E5%AE%B5%E3%81%BE%E3%81%A4%E3%82%8A%20(%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82)%20-%20panoramio.jpg"
       }
     }
   ],

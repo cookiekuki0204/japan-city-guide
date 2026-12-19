@@ -67,6 +67,13 @@
           "venueName": "中之島一帯（大阪市中央公会堂周辺）",
           "venueAccess": "淀屋橋駅・北浜駅から徒歩"
         }
+      },
+      "image": "images/hikari_renaissance.jpg",
+      "credit": {
+        "photographer": "Mc681",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ANakanoshima%20Illuminathion%20Street%20in%20201412.JPG"
       }
     },
     {
@@ -196,6 +203,13 @@
           "venueName": "住吉大社",
           "venueAccess": "住吉大社駅 徒歩3分"
         }
+      },
+      "image": "images/sumiyoshi_hatsumode.jpg",
+      "credit": {
+        "photographer": "Nankou Oronain (as36…",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E4%BD%8F%E5%90%89%E5%A4%A7%E7%A4%BE%E3%81%AB%E3%81%A6%20%E5%8F%8D%E6%A9%8B%20Sori-hashi%202012.10.13%20-%20panoramio.jpg"
       }
     }
   ],

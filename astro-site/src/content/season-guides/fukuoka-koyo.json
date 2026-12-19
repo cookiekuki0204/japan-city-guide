@@ -175,7 +175,7 @@
       "name": "히라오다이",
       "area": "기타큐슈",
       "tagline": "억새가 물결치는 카르스트 고원",
-      "image": "",
+      "image": "images/hiraodai.jpg",
       "vibe": "탁 트임",
       "crowd": "낮음",
       "description": "일본 3대 카르스트 지형 중 하나로, 초원 위에 흰 석회암이 흩어져 있는 독특한 풍경입니다. 단풍나무보다는 황금빛으로 물드는 억새 평원이 이곳의 가을이라, 붉은 단풍과는 다른 가을을 보고 싶을 때 좋습니다.",
@@ -213,6 +213,12 @@
           "vibe": "広々",
           "crowd": "空いている"
         }
+      },
+      "credit": {
+        "photographer": "Si-take. at Japanese Wikipedia",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AHiraodai.jpg"
       }
     }
   ],

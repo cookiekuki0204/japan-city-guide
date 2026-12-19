@@ -83,7 +83,7 @@
       "name": "가쓰오지",
       "area": "미노시",
       "tagline": "다루마 인형과 단풍이 함께 있는 절",
-      "image": "",
+      "image": "images/katsuoji_koyo.jpg",
       "vibe": "독특함",
       "crowd": "보통",
       "description": "경내 곳곳에 소원을 이룬 사람들이 두고 간 다루마 인형이 놓여 있는 사찰입니다. 붉은 단풍과 붉은 다루마가 함께 담기는 풍경이 다른 곳에서는 볼 수 없는 이곳만의 개성입니다.",
@@ -121,6 +121,12 @@
           "vibe": "独特",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "Don Ramey Logan",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ABridge%20at%20Katsuo-ji%20Osaka%20Japan%20by%20Don%20Ramey%20Logan.jpg"
       }
     },
     {
@@ -129,7 +135,7 @@
       "name": "만박기념공원",
       "area": "스이타시",
       "tagline": "일본정원과 은행나무길",
-      "image": "",
+      "image": "images/banpaku_koyo.jpg",
       "vibe": "여유로움",
       "crowd": "보통",
       "description": "1970년 만국박람회 부지를 공원으로 만든 곳으로, 태양의 탑을 배경으로 한 단풍과 잘 가꿔진 일본정원의 가을 풍경을 함께 볼 수 있습니다. 부지가 넓어 절정기에도 비교적 여유롭습니다.",
@@ -167,6 +173,12 @@
           "vibe": "ゆったり",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "Laitche",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AScenery%20of%20Shinji%20pond%20at%20Expo%E2%80%9970%20Commemorative%20Park%20in%20Osaka.jpg"
       }
     },
     {
@@ -175,7 +187,7 @@
       "name": "오사카성 공원",
       "area": "주오구",
       "tagline": "천수각과 은행나무",
-      "image": "",
+      "image": "images/osakajo_koyo.jpg",
       "vibe": "도시적",
       "crowd": "높음",
       "description": "천수각을 배경으로 한 은행나무와 단풍을 도심 한가운데서 볼 수 있습니다. 니시노마루 정원과 성 동쪽 해자 주변이 특히 색이 좋고, 접근성이 좋아 짧은 일정에도 넣기 쉽습니다.",
@@ -213,6 +225,12 @@
           "vibe": "都会的",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "Mc681",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AOsaka%20Castle%20Park%20in%20202011%20002.jpg"
       }
     }
   ],

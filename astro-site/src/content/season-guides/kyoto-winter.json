@@ -209,6 +209,13 @@
           "venueName": "北野天満宮",
           "venueAccess": "北野天満宮前 バス停下車"
         }
+      },
+      "image": "images/kitano_baikasai.jpg",
+      "credit": {
+        "photographer": "Tmv",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AKitano%20Tenman-g%C5%AB%20Shrine%20and%20Plum%20Blossom.jpg"
       }
     }
   ],

@@ -178,7 +178,7 @@
       "name": "이누야마성 주변",
       "area": "이누야마시",
       "tagline": "현존 천수각과 기소강의 가을",
-      "image": "",
+      "image": "images/inuyamajo_koyo.jpg",
       "vibe": "차분함",
       "crowd": "보통",
       "description": "일본에 몇 남지 않은 현존 천수각 중 하나로, 기소강을 내려다보는 언덕 위에 서 있습니다. 성 주변 산책로와 강변의 단풍이 어우러지고, 나고야에서 전철로 30분이면 닿습니다.",
@@ -216,6 +216,12 @@
           "vibe": "落ち着き",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "HOSTで巡査部長(硫黄島観賞)",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E7%8A%AC%E5%B1%B1%E5%9F%8E%20-%20panoramio.jpg"
       }
     }
   ],

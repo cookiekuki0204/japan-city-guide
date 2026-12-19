@@ -18,12 +18,19 @@ const ASSETS = 'src/assets/images';
 const manifest = JSON.parse(readFileSync(`${STAGING}/manifest.json`, 'utf8'));
 const picks = JSON.parse(readFileSync(`${STAGING}/picks.json`, 'utf8'));
 
-/** 콘텐츠 안에서 한국어 이름으로 항목을 찾는다 */
+/**
+ * 콘텐츠 안에서 한국어 이름으로 항목을 찾는다.
+ *
+ * 같은 이름이 여러 파일에 있다 — 오사카성 공원은 벚꽃과 단풍 가이드 양쪽에
+ * 나온다. 이름 하나에 한 자리만 기억하면 나중 파일이 앞의 것을 덮어써서,
+ * 단풍 사진이 벚꽃 페이지에 들어가는 일이 생긴다. 이름마다 모든 자리를 둔다.
+ */
 const index = new Map();
 for (const file of readdirSync(GUIDES).filter((f) => f.endsWith('.json'))) {
   const data = JSON.parse(readFileSync(join(GUIDES, file), 'utf8'));
   for (const item of [...(data.spots ?? []), ...(data.events ?? [])]) {
-    index.set(item.name, { file, data });
+    if (!index.has(item.name)) index.set(item.name, []);
+    index.get(item.name).push({ file, data, item });
   }
 }
 
@@ -33,9 +40,24 @@ const problems = [];
 
 for (const [ko, choice] of Object.entries(picks)) {
   const entry = manifest[ko];
-  const found = index.get(ko);
+  const places = index.get(ko);
   if (!entry) { problems.push(`${ko} — 후보 없음`); continue; }
-  if (!found) { problems.push(`${ko} — 콘텐츠에서 이름을 찾지 못함`); continue; }
+  if (!places) { problems.push(`${ko} — 콘텐츠에서 이름을 찾지 못함`); continue; }
+
+  /* 이름이 겹치면 사진의 슬러그가 가리키는 가이드에만 넣는다.
+     `osakajo_koyo` 는 단풍 가이드의 것이지 벚꽃 가이드의 것이 아니다. */
+  const season = entry.slug.match(/_(koyo|sakura|matsuri|winter|hanabi)$/)?.[1];
+  const matched =
+    places.length === 1
+      ? places
+      : places.filter((x) => (season ? x.file.includes(season) : false));
+  if (matched.length !== 1) {
+    problems.push(
+      `${ko} — 같은 이름이 ${places.length}곳에 있어 어디에 넣을지 정할 수 없음 (${places.map((x) => x.file).join(', ')})`
+    );
+    continue;
+  }
+  const found = matched[0];
 
   const candidate = entry.candidates[choice - 1];
   if (!candidate) { problems.push(`${ko} — ${choice}번 후보가 없음`); continue; }
@@ -45,8 +67,7 @@ for (const [ko, choice] of Object.entries(picks)) {
   const target = `${entry.slug}${ext}`;
   copyFileSync(candidate.file, join(ASSETS, target));
 
-  const data = found.data;
-  const item = [...(data.spots ?? []), ...(data.events ?? [])].find((i) => i.name === ko);
+  const { data, item } = found;
   item.image = `images/${target}`;
   item.credit = {
     photographer: candidate.credit.photographer,

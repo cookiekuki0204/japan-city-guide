@@ -24,7 +24,7 @@
       "name": "오사카성 공원",
       "area": "오사카성",
       "tagline": "천수각과 3천 그루의 벚꽃",
-      "image": "images/osakajo_koyo.jpg",
+      "image": "images/osaka_castle_sakura.jpg",
       "vibe": "웅장함",
       "crowd": "매우 높음",
       "description": "오사카의 랜드마크입니다. 니시노마루 정원의 야경이 일품입니다",
@@ -121,10 +121,8 @@
         }
       ],
       "credit": {
-        "photographer": "Mc681",
-        "source": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File%3AOsaka%20Castle%20Park%20in%20202011%20002.jpg"
+        "photographer": "Jase Bloor",
+        "source": "Unsplash"
       },
       "i18n": {
         "en": {

@@ -230,7 +230,7 @@
       "name": "아라시야마 · 도게쓰교",
       "area": "우쿄구",
       "tagline": "강 건너 산 전체가 물드는 풍경",
-      "image": "",
+      "image": "images/arashiyama_koyo.jpg",
       "vibe": "탁 트임",
       "crowd": "매우 높음",
       "description": "도게쓰교 다리 위에서 바라보는 아라시야마 산자락 전체의 단풍이 압권입니다. 개별 나무보다 산 하나가 통째로 물드는 규모감이 이곳의 매력이며, 강을 따라 걷는 산책로도 잘 정비되어 있습니다.",
@@ -271,6 +271,12 @@
           "vibe": "見晴らし",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "pier.piner",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E6%B8%A1%E6%9C%88%E6%A9%8B%20%E5%B5%90%E5%B1%B1%20-%20panoramio.jpg"
       }
     }
   ],
