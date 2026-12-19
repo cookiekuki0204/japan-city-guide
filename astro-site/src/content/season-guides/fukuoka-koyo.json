@@ -25,7 +25,7 @@
       "name": "라이잔 센뇨지",
       "area": "이토시마",
       "tagline": "수령 400년 대단풍나무",
-      "image": "",
+      "image": "images/raizan_sennyoji.jpg",
       "vibe": "경건함",
       "crowd": "높음",
       "description": "경내에 서 있는 수령 400년의 거대한 단풍나무가 이 절의 상징입니다. 한 그루가 만들어내는 붉은 지붕 같은 풍경이 압도적이며, 후쿠오카에서 차로 한 시간 거리의 이토시마에 있습니다.",
@@ -66,6 +66,12 @@
           "vibe": "荘厳",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "Naokijp",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ASennyo-ji%20Kaede%20001.jpg"
       }
     },
     {
@@ -129,7 +135,7 @@
       "name": "아키즈키 성터",
       "area": "아사쿠라",
       "tagline": "\"작은 교토\"의 흑문 단풍길",
-      "image": "",
+      "image": "images/akizuki_koyo.jpg",
       "vibe": "고즈넉함",
       "crowd": "보통",
       "description": "옛 성터와 무가 저택이 남아 \"지쿠젠의 작은 교토\"라 불리는 마을입니다. 성터로 오르는 흑문(구로몬) 앞 단풍길이 특히 이름나 있고, 관광지화가 덜 되어 조용히 걷기 좋습니다.",
@@ -167,6 +173,12 @@
           "vibe": "ひそやか",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "STA3816",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AAkizuki%20Folk%20Museum.jpg"
       }
     },
     {

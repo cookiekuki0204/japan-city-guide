@@ -83,7 +83,7 @@
       "name": "에이칸도",
       "area": "사쿄구",
       "tagline": "\"단풍의 에이칸도\"라 불리는 곳",
-      "image": "",
+      "image": "images/eikando_koyo.jpg",
       "vibe": "고요함",
       "crowd": "매우 높음",
       "description": "예로부터 \"단풍의 에이칸도\"라 불릴 만큼 이름난 사찰입니다. 호조 연못 주변의 단풍과 다보탑까지 이어지는 언덕길이 특히 아름답고, 가을 야간 특별 배관 때의 라이트업이 유명합니다.",
@@ -124,6 +124,12 @@
           "vibe": "静けさ",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "Martin Falbisoner",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AEikan-do%20Zenrin-ji%2C%20November%202016%20-03.jpg"
       }
     },
     {
@@ -184,7 +190,7 @@
       "name": "기요미즈데라",
       "area": "히가시야마",
       "tagline": "무대에서 내려다보는 붉은 산자락",
-      "image": "",
+      "image": "images/kiyomizudera_koyo.jpg",
       "vibe": "장엄함",
       "crowd": "매우 높음",
       "description": "기요미즈 무대에서 내려다보는 오쿠노인 일대의 단풍이 절경입니다. 가을 야간 특별 배관 기간에는 경내가 조명으로 밝혀지고 하늘로 푸른 빛줄기가 쏘아 올려집니다.",
@@ -222,6 +228,12 @@
           "vibe": "荘厳",
           "crowd": "非常に混雑"
         }
+      },
+      "credit": {
+        "photographer": "Nekosuki",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AKiyomizu-dera%20National%20Treasure%20World%20heritage%20Kyoto%20%E5%9B%BD%E5%AE%9D%E3%83%BB%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%20%E6%B8%85%E6%B0%B4%E5%AF%BA%20%E4%BA%AC%E9%83%BD200.JPG"
       }
     },
     {

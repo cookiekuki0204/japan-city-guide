@@ -80,7 +80,7 @@
       "name": "도쿠가와엔",
       "area": "히가시구",
       "tagline": "도심 속 회유식 일본정원의 가을",
-      "image": "",
+      "image": "images/tokugawaen_koyo.jpg",
       "vibe": "우아함",
       "crowd": "보통",
       "description": "연못을 중심으로 걸으며 감상하는 회유식 일본정원입니다. 류센코 폭포와 단풍이 겹치는 구간이 특히 아름답고, 나고야 시내에 있어 일정에 넣기 부담이 없습니다.",
@@ -118,6 +118,12 @@
           "vibe": "優雅",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "Bariston",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3ATokugawaen1.JPG"
       }
     },
     {

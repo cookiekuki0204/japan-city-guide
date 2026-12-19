@@ -25,7 +25,7 @@
       "name": "소운쿄 · 다이세쓰잔",
       "area": "가미카와",
       "tagline": "일본에서 가장 먼저 물드는 단풍",
-      "image": "",
+      "image": "images/sounkyo_koyo.jpg",
       "vibe": "웅장함",
       "crowd": "보통",
       "description": "다이세쓰잔은 일본 열도에서 단풍이 가장 먼저 시작되는 곳입니다. 9월 중순이면 이미 산 정상부터 붉게 물들기 시작해, 본토가 아직 여름 끝자락일 때 완연한 가을을 만날 수 있습니다.",
@@ -66,6 +66,12 @@
           "vibe": "雄大",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "pakku",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3A%E7%A7%8B%E5%87%BD%EF%BC%88Autumn%20in%20valley%EF%BC%89%20-%20panoramio.jpg"
       }
     },
     {
@@ -184,7 +190,7 @@
       "name": "나카지마 공원",
       "area": "주오구",
       "tagline": "연못에 비치는 도심 단풍",
-      "image": "",
+      "image": "images/nakajima_koyo.jpg",
       "vibe": "고즈넉함",
       "crowd": "보통",
       "description": "삿포로 도심 한복판의 공원으로, 쇼부이케 연못에 단풍이 그대로 비쳐 물 위와 아래가 대칭을 이룹니다. 지하철역과 바로 연결되어 짧은 일정에도 들르기 좋습니다.",
@@ -222,6 +228,12 @@
           "vibe": "ひそやか",
           "crowd": "ふつう"
         }
+      },
+      "credit": {
+        "photographer": "Daigaku2051",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File%3AH%C5%8Dheikan.JPG"
       }
     }
   ],

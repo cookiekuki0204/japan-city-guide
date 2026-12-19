@@ -59,15 +59,39 @@ async function api(params) {
   }
   const res = await politeFetch(url);
   if (!res.ok) throw new Error(`Commons API ${res.status}`);
-  return res.json();
+
+  /* 위키미디어는 검색이 바쁠 때 HTTP 200 에 에러 본문을 담아 보낸다.
+     이것을 "결과 없음"으로 세면, 사진이 있는 장소를 없다고 적게 된다.
+     실제로 그 일이 있었다 — 반드시 오류로 다뤄 다시 시도한다. */
+  const data = await res.json();
+  if (data?.error) {
+    throw new Error(`Commons API: ${data.error.code ?? 'unknown'}`);
+  }
+  return data;
 }
 
 /**
  * 검색어로 후보 사진들을 찾는다.
  * 라이선스·해상도·파일종류를 걸러 쓸 수 있는 것만 돌려준다.
  */
-export async function search(query, limit = 8) {
-  const data = await api({
+export async function search(query, limit = 8, retries = 3) {
+  let data;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      data = await searchOnce(query, limit);
+      break;
+    } catch (err) {
+      // 바빠서 거절한 것이면 잠시 뒤 다시 — 사진이 없는 것과는 다르다
+      const busy = /too-busy|ratelimited|readonly|maxlag/i.test(err.message);
+      if (!busy || attempt > retries) throw err;
+      await sleep(3000 * attempt);
+    }
+  }
+  return filterCandidates(data);
+}
+
+async function searchOnce(query, limit) {
+  return api({
     action: 'query',
     generator: 'search',
     gsrsearch: `${query} filetype:bitmap`,
@@ -77,7 +101,9 @@ export async function search(query, limit = 8) {
     iiprop: 'url|size|extmetadata',
     iiurlwidth: 1600,
   });
+}
 
+function filterCandidates(data) {
   const pages = Object.values(data?.query?.pages ?? {});
   const out = [];
 

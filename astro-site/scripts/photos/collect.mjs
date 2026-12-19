@@ -6,7 +6,7 @@
  */
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
 import { search, download, creditOf } from './commons.mjs';
-import { QUERIES, FALLBACK } from './queries.mjs';
+import { QUERIES, FALLBACK, FALLBACK2 } from './queries.mjs';
 
 const STAGING = '.photo-staging';
 const MANIFEST = `${STAGING}/manifest.json`;
@@ -33,8 +33,9 @@ for (const [ko, { q, slug }] of entries) {
   try {
     candidates = await search(q, 10);
     // 좁은 검색어로 비면 장소 이름만으로 한 번 더 찾는다
-    if (!candidates.length && FALLBACK[ko]) {
-      used = FALLBACK[ko];
+    for (const next of [FALLBACK[ko], FALLBACK2[ko]]) {
+      if (candidates.length || !next) continue;
+      used = next;
       candidates = await search(used, 10);
     }
   } catch (err) {
