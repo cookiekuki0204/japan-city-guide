@@ -48,6 +48,10 @@ const OK_LICENSE = /^(cc0|cc[ -]by([ -]sa)?([ -][\d.]+)?|public domain|pd-.*)$/i
 const NOT_A_PHOTO = /\.(svg|ogv|webm|pdf|tif|tiff)$/i;
 const BAD_TITLE = /(map|地図|logo|ロゴ|diagram|chart|icon|stamp|切手|poster|ポスター|sign|看板)/i;
 
+/* 재해 기록 사진이 섞여 들어온다. 「球磨川 八代」로 찾았더니 2020년 호우
+   피해 항공사진이 올라왔다. 축제 안내에 재해 사진을 쓰면 안 된다. */
+const DISASTER = /(大雨|豪雨|洪水|浸水|氾濫|被災|災害|地震|津波|台風|土砂|flood|earthquake|tsunami|typhoon|damage|disaster|landslide)/i;
+
 function stripTags(s = '') {
   return s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 }
@@ -115,6 +119,9 @@ function filterCandidates(data) {
     const title = page.title.replace(/^File:/, '');
 
     if (NOT_A_PHOTO.test(title) || BAD_TITLE.test(title)) continue;
+    // 제목과 설명 양쪽을 본다 — 제목만으로는 재해 사진을 놓친다
+    const blurb = stripTags(em.ImageDescription?.value ?? '');
+    if (DISASTER.test(title) || DISASTER.test(blurb)) continue;
     if (!OK_LICENSE.test(license.replace(/\s+/g, ' ').trim())) continue;
     // 가로 1200px 미만은 히어로 이미지로 쓰기에 작다
     if ((ii.width ?? 0) < 1200) continue;

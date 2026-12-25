@@ -91,6 +91,13 @@
           "venueName": "鴨川河川敷",
           "venueAccess": "祇園四条駅、三条駅"
         }
+      },
+      "image": "images/kamogawa_summer.jpg",
+      "credit": {
+        "photographer": "Hyppolyte de Saint-Rambert",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AKamo%20gawa%20(Kyoto)%20hdsr%20S5%2007.jpg"
       }
     },
     {
@@ -519,6 +526,13 @@
           "venueAccess": "宇治駅（JR奈良線・京阪宇治線）",
           "scale": "5,000発"
         }
+      },
+      "image": "images/ujigawa_hanabi.jpg",
+      "credit": {
+        "photographer": "Hyougushi's photos",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AYodogawa%201.jpg"
       }
     },
     {

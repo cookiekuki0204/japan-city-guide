@@ -199,7 +199,7 @@
       "name": "이노카시라 공원",
       "area": "기치조지",
       "tagline": "보트 위에서 보는 연못 단풍",
-      "image": "",
+      "image": "images/inokashira_koyo.jpg",
       "vibe": "낭만적",
       "crowd": "높음",
       "description": "연못을 둘러싼 단풍이 수면에 그대로 내려앉는 풍경으로 유명합니다. 보트를 타고 물 위에서 올려다보는 시야가 특히 좋고, 기치조지 상점가와 붙어 있어 산책 뒤 식사까지 이어가기 편합니다.",
@@ -240,6 +240,12 @@
           "vibe": "ロマンチック",
           "crowd": "混雑"
         }
+      },
+      "credit": {
+        "photographer": "Kestrel",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AInokashira%20Park%20PC053212.jpg"
       }
     },
     {

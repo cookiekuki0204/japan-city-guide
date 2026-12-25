@@ -49,7 +49,7 @@ export const QUERIES = {
   '텐진 마츠리 봉납 불꽃': { q: '天神祭 奉納花火', slug: 'tenjin_hanabi' },
   '텐진 마츠리': { q: '天神祭 船渡御', slug: 'tenjin_matsuri' },
   '나니와 요도가와 불꽃놀이': { q: 'なにわ淀川花火大会', slug: 'naniwa_yodogawa_hanabi' },
-  'PL 불꽃예술': { q: '富田林 花火', slug: 'pl_hanabi' },
+  'PL 불꽃예술': { q: '大平和祈念塔', slug: 'pl_hanabi' },
   '기시와다 단지리 마츠리': { q: '岸和田だんじり祭', slug: 'kishiwada_danjiri' },
   '기시와다성': { q: '岸和田城 天守', slug: 'kishiwada_castle' },
   '오사카 히카리 르네상스': { q: '大阪 光のルネサンス 中之島', slug: 'hikari_renaissance' },
@@ -81,7 +81,7 @@ export const QUERIES = {
   '후쿠오카 히가시구 불꽃놀이': { q: '海の中道海浜公園 花火', slug: 'uminonakamichi_hanabi' },
   '오이타 다이헤이겐 불꽃놀이': { q: '大分川 花火大会', slug: 'oita_hanabi' },
   '야마가 등롱 마츠리': { q: '山鹿灯籠まつり', slug: 'yamaga_toro' },
-  '야츠시로 전국 불꽃 경기대회': { q: '八代 花火大会 球磨川', slug: 'yatsushiro_hanabi' },
+  '야츠시로 전국 불꽃 경기대회': { q: '八代城', slug: 'yatsushiro_hanabi' },
   '후쿠오카 크리스마스 마켓': { q: '福岡 クリスマスマーケット', slug: 'fukuoka_xmas_market' },
   '모지코 레트로 일루미네이션': { q: '門司港レトロ 夜景', slug: 'mojiko_retro_night' },
   '다자이후 텐만구 우소카에': { q: '太宰府天満宮 鬼すべ', slug: 'dazaifu_usokae' },
@@ -174,4 +174,19 @@ export const FALLBACK2 = {
   '아이젠 마츠리': '愛染まつり 宝恵駕籠',
   'PL 불꽃예술': 'PL花火芸術',
   '요도가와 납량 불꽃 (교토 남부)': '木津川 京都',
+};
+
+/**
+ * 행사가 찍힌 사진이 없는 곳은 행사가 열리는 장소로 바꾼다.
+ *
+ * 불꽃대회인데 불꽃이 찍힌 사진이 없으면, 그 불꽃이 오르는 강이나
+ * 그 자리의 상징물을 쓴다. 사진이 행사 그 자체는 아니지만, 어디인지는
+ * 정확히 보여준다. 설명 글이 행사를 맡는다.
+ */
+export const FALLBACK3 = {
+  '후쿠오카 크리스마스 마켓': '福岡 天神 クリスマス',
+  'PL 불꽃예술': '大平和祈念塔',
+  '오와리 쓰시마 덴노 마쓰리': '天王川公園',
+  '오비히로 다이헤이겐 불꽃': '帯広川',
+  '이노카시라 공원': '井の頭公園 池',
 };

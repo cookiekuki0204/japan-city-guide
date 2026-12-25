@@ -4,9 +4,9 @@
  * 콘텐츠를 바로 고치지 않는 이유: 검색어가 맞아도 다른 장소가 걸릴 수 있다.
  * 사람이 눈으로 확인한 뒤 wire.mjs 가 콘텐츠에 넣는다.
  */
-import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync, existsSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { search, download, creditOf } from './commons.mjs';
-import { QUERIES, FALLBACK, FALLBACK2 } from './queries.mjs';
+import { QUERIES, FALLBACK, FALLBACK2, FALLBACK3 } from './queries.mjs';
 
 const STAGING = '.photo-staging';
 const MANIFEST = `${STAGING}/manifest.json`;
@@ -33,7 +33,7 @@ for (const [ko, { q, slug }] of entries) {
   try {
     candidates = await search(q, 10);
     // 좁은 검색어로 비면 장소 이름만으로 한 번 더 찾는다
-    for (const next of [FALLBACK[ko], FALLBACK2[ko]]) {
+    for (const next of [FALLBACK3[ko], FALLBACK[ko], FALLBACK2[ko]]) {
       if (candidates.length || !next) continue;
       used = next;
       candidates = await search(used, 10);
@@ -48,6 +48,13 @@ for (const [ko, { q, slug }] of entries) {
     missing++;
     manifest[ko] = { query: used, slug, candidates: [] };
     continue;
+  }
+
+  /* 검색어를 바꿔 다시 찾을 때, 같은 이름의 예전 파일이 남아 있으면
+     내려받기를 건너뛰어 옛 사진이 그대로 쓰인다. 실제로 그 일이 있었다.
+     이 장소의 후보 파일을 먼저 치운다. */
+  for (const f of readdirSync(STAGING)) {
+    if (new RegExp(`^${slug}_\\d+\\.`).test(f)) rmSync(`${STAGING}/${f}`);
   }
 
   const picked = [];

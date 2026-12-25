@@ -104,6 +104,13 @@
           "venueName": "勝鬘院（愛染堂）",
           "venueAccess": "四天王寺前夕陽ヶ丘駅 徒歩2分"
         }
+      },
+      "image": "images/aizen_matsuri.jpg",
+      "credit": {
+        "photographer": "663highland",
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File%3AAizendo%20Shomanin%20Osaka01s5s3200.jpg"
       }
     },
     {
@@ -535,6 +542,13 @@
           "venueAccess": "神前駅（近鉄長野線）",
           "scale": "12万発・60分"
         }
+      },
+      "image": "images/pl_hanabi.jpg",
+      "credit": {
+        "photographer": "Silvio Vicente, Igreja Bela Vista, São Paulo, Brasil",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File%3ATorre%20da%20Paz.jpg"
       }
     },
     {

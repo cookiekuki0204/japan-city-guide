@@ -318,6 +318,13 @@
           "whatToWear": "8月の夏の装いで。浜辺で風があるため日焼け止めは欠かせません。",
           "budget": "無料で見られます。一部に有料席があります。"
         }
+      },
+      "image": "images/uminonakamichi_hanabi.jpg",
+      "credit": {
+        "photographer": "Nissy-KITAQ",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AUmi-no-nakamichi%20marina.JPG"
       }
     },
     {
@@ -414,6 +421,13 @@
           "whatToWear": "8月の夏の装いで。水辺は風があるため日焼け止めと虫よけをおすすめします。",
           "budget": "無料で見られます。有料席もあります（数千円台）。"
         }
+      },
+      "image": "images/oita_hanabi.jpg",
+      "credit": {
+        "photographer": "そらみみ",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AMount%20Yufudake%20with%20the%20confluence%20of%20Oitagawa%20River%20(right)%20and%20Shiratakigawa%20River%20(left).JPG"
       }
     },
     {
@@ -612,6 +626,13 @@
           "whatToWear": "10月の九州は昼は穏やかですが夜は冷えます。軽い上着をおすすめします。",
           "budget": "無料で見られます。有料の指定席は2,000〜5,000円。"
         }
+      },
+      "image": "images/yatsushiro_hanabi.jpg",
+      "credit": {
+        "photographer": "見学者 / Emeraldgreen at Japanese Wikipedia",
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File%3AYatsushiro%20castle3.jpg"
       }
     }
   ],
