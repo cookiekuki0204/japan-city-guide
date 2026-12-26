@@ -301,10 +301,12 @@
   ],
   "i18n": {
     "en": {
-      "title": "Sapporo Winter Festivals & Illuminations"
+      "title": "Sapporo Winter Festivals & Illuminations",
+      "timelineNote": "Winter event dates shift a little each year, and illuminations announce new start and end dates every season. Check each event’s official notice before you go."
     },
     "ja": {
-      "title": "札幌の冬祭り・イルミネーション"
+      "title": "札幌の冬祭り・イルミネーション",
+      "timelineNote": "冬の行事は開催期間が年によって少しずつ変わり、イルミネーションは点灯の開始日・終了日が毎年あらためて告知されます。訪問前に各行事の公式発表をご確認ください。"
     }
   }
 }

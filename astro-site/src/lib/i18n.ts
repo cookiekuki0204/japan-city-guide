@@ -81,6 +81,10 @@ const ko: Dict = {
   'when.scoreGood': '괜찮음',
   'when.scoreEdge': '초입/막바지',
   'when.nav': '날짜별 추천',
+  'when.cityHint': '도시를 누르면 그 도시만 모아서 봅니다',
+  'when.filterOn': '{city}만 보고 있어요',
+  'when.filterClear': '전체 도시 보기',
+  'when.cityGuide': '{city} 가이드 →',
 
   'nav.language': '언어',
   'nav.theme': '다크모드 전환',
@@ -216,6 +220,10 @@ const en: Dict = {
   'when.scoreGood': 'Good',
   'when.scoreEdge': 'Early / late',
   'when.nav': 'By your dates',
+  'when.cityHint': 'Tap a city to see only its picks',
+  'when.filterOn': 'Showing {city} only',
+  'when.filterClear': 'Show all cities',
+  'when.cityGuide': 'Open the {city} guide →',
 
   'nav.language': 'Language',
   'nav.theme': 'Toggle dark mode',
@@ -351,6 +359,10 @@ const ja: Dict = {
   'when.scoreGood': '良好',
   'when.scoreEdge': '咲き始め・終わり',
   'when.nav': '日程で探す',
+  'when.cityHint': '都市を選ぶと、その都市だけにしぼれます',
+  'when.filterOn': '{city}だけを表示中',
+  'when.filterClear': 'すべての都市を見る',
+  'when.cityGuide': '{city}のガイドへ →',
 
   'nav.language': '言語',
   'nav.theme': 'ダークモード切替',

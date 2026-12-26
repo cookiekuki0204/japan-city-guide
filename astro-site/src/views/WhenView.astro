@@ -45,6 +45,9 @@ const strings = {
   cityEvents: t('when.cityEvents', { n: '%n' }),
   cityNone: t('when.cityNone'),
   allTrip: t('when.allTrip'),
+  filterOn: t('when.filterOn', { city: '%c' }),
+  filterClear: t('when.filterClear'),
+  cityGuide: t('when.cityGuide', { city: '%c' }),
   locale,
 };
 
@@ -84,13 +87,17 @@ const cardClass =
 
     {/* ── 도시 순위 ── */}
     <section class="mt-10" id="city-rank-section">
-      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">{t('when.cityRank')}</h2>
+      <h2 class="font-bold text-sm uppercase tracking-wider text-ink-400">{t('when.cityRank')}</h2>
+      <p class="mb-4 mt-1 text-xs text-ink-400">{t('when.cityHint')}</p>
       <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" id="city-rank">
         {cities.map((city) => (
-          <a
-            href={localePath(`/${city.id}`, locale)}
-            class="city-chip rounded-2xl border border-ink-200 bg-white p-4 transition hover:border-rose-300 dark:border-white/10 dark:bg-white/5"
+          <button
+            type="button"
+            class="city-chip w-full rounded-2xl border border-ink-200 bg-white p-4 text-left transition hover:border-rose-300 dark:border-white/10 dark:bg-white/5"
             data-city={city.id}
+            data-name={city.name}
+            data-href={localePath(`/${city.id}`, locale)}
+            aria-pressed="false"
           >
             <div class="flex items-center justify-between gap-2">
               <span class="font-display text-lg">{city.emoji} {city.name}</span>
@@ -100,16 +107,71 @@ const cardClass =
               <div class="city-bar h-full rounded-full bg-rose-400 transition-all" style="width:0%"></div>
             </div>
             <p class="city-note mt-2 text-xs text-ink-500 dark:text-ink-400"></p>
-          </a>
+          </button>
         ))}
       </div>
     </section>
+
+    {/* ── 고른 도시만 보는 중 ── */}
+    <div
+      id="city-filter-bar"
+      class="mt-6 hidden flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-rose-200 bg-rose-50/70 px-4 py-3 text-sm dark:border-rose-400/25 dark:bg-rose-500/10"
+    >
+      <span id="city-filter-label" class="font-bold text-rose-700 dark:text-rose-200"></span>
+      <a id="city-filter-guide" href="#" class="font-bold text-rose-600 underline-offset-4 hover:underline dark:text-rose-300"></a>
+      <button
+        type="button"
+        id="city-filter-clear"
+        class="ml-auto rounded-full border border-rose-300 px-3 py-1 text-xs font-bold text-rose-700 transition hover:bg-white dark:border-rose-400/40 dark:text-rose-200 dark:hover:bg-white/10"
+      ></button>
+    </div>
 
     {/* ── 아무것도 없을 때 ── */}
     <p
       id="when-empty"
       class="mt-10 hidden rounded-2xl border border-dashed border-ink-300 p-8 text-center text-ink-500 dark:border-white/15 dark:text-ink-400"
     ></p>
+
+    {/* ── 행사 ──
+        명소보다 위에 둔다. 우에노 공원은 어느 봄에 가도 벚꽃이 피지만
+        스미다가와 불꽃놀이는 그 하루뿐이다. "그 날짜에만 볼 수 있는 것"이
+        먼저 보여야 날짜를 넣은 보람이 있다. 명소는 134장이라 아래에 두면
+        행사가 한참 밀려 내려가기도 했다. */}
+    <section class="mt-12" id="events-section">
+      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
+        {t('when.events')} <span id="events-count" class="text-ink-300"></span>
+      </h2>
+      <div class="grid gap-3 sm:grid-cols-2" id="events-list">
+        {events.map((e) => (
+          <a
+            href={e.url}
+            class={cardClass}
+            data-kind="event"
+            data-city={e.city}
+            data-season={e.season}
+            data-label={e.dateLabel}
+            data-month={e.month}
+            data-fixed={e.fixedDate ?? ''}
+          >
+            {e.img && (
+              <img src={e.img} alt="" width="110" height="75" loading="lazy" decoding="async"
+                   class="h-[75px] w-[110px] shrink-0 rounded-xl object-cover" />
+            )}
+            <div class="min-w-0 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-display truncate text-base">{e.name}</h3>
+                <span class="score-badge shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black"></span>
+              </div>
+              <p class="mt-0.5 truncate text-xs text-ink-500 dark:text-ink-400">
+                <span class="font-bold text-ink-700 dark:text-ink-200">{e.cityEmoji} {e.cityName}</span>
+                {' · '}{e.dateLabel}
+              </p>
+              <p class="when-note mt-1.5 text-xs font-bold text-ink-600 dark:text-ink-300"></p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
 
     {/* ── 명소 ── */}
     <section class="mt-12" id="spots-section">
@@ -149,43 +211,6 @@ const cardClass =
       </div>
     </section>
 
-    {/* ── 행사 ── */}
-    <section class="mt-12" id="events-section">
-      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
-        {t('when.events')} <span id="events-count" class="text-ink-300"></span>
-      </h2>
-      <div class="grid gap-3 sm:grid-cols-2" id="events-list">
-        {events.map((e) => (
-          <a
-            href={e.url}
-            class={cardClass}
-            data-kind="event"
-            data-city={e.city}
-            data-season={e.season}
-            data-label={e.dateLabel}
-            data-month={e.month}
-            data-fixed={e.fixedDate ?? ''}
-          >
-            {e.img && (
-              <img src={e.img} alt="" width="110" height="75" loading="lazy" decoding="async"
-                   class="h-[75px] w-[110px] shrink-0 rounded-xl object-cover" />
-            )}
-            <div class="min-w-0 flex-1">
-              <div class="flex items-start justify-between gap-2">
-                <h3 class="font-display truncate text-base">{e.name}</h3>
-                <span class="score-badge shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black"></span>
-              </div>
-              <p class="mt-0.5 truncate text-xs text-ink-500 dark:text-ink-400">
-                <span class="font-bold text-ink-700 dark:text-ink-200">{e.cityEmoji} {e.cityName}</span>
-                {' · '}{e.dateLabel}
-              </p>
-              <p class="when-note mt-1.5 text-xs font-bold text-ink-600 dark:text-ink-300"></p>
-            </div>
-          </a>
-        ))}
-      </div>
-    </section>
-
     <p class="mt-12 rounded-2xl bg-ink-50 p-4 text-xs leading-relaxed text-ink-500 dark:bg-white/5 dark:text-ink-400">
       {t('when.caveat')}
     </p>
@@ -214,6 +239,19 @@ const cardClass =
   const lengthOut = document.getElementById('trip-length')!;
   const errorOut = document.getElementById('trip-error')!;
   const emptyOut = document.getElementById('when-empty')!;
+
+  /* 도시 칩은 원래 그 도시 페이지로 가는 링크였다. 그런데 "이 날짜엔 교토"
+     까지 알려 주고는 무엇 때문에 교토인지를 보여 주지 않고 내보냈다.
+     눌러서 그 도시만 추려 보고, 가이드로 가는 건 따로 둔다. */
+  const filterBar = document.getElementById('city-filter-bar')!;
+  const filterLabel = document.getElementById('city-filter-label')!;
+  const filterGuide = document.getElementById('city-filter-guide') as HTMLAnchorElement;
+  const filterClear = document.getElementById('city-filter-clear')!;
+  let picked: string | null = null;
+
+  const CHIP_BASE = 'city-chip w-full rounded-2xl border p-4 text-left transition';
+  const CHIP_OFF = 'border-ink-200 bg-white hover:border-rose-300 dark:border-white/10 dark:bg-white/5';
+  const CHIP_ON = 'border-rose-400 bg-rose-50 ring-2 ring-rose-300 dark:border-rose-400/50 dark:bg-rose-500/10 dark:ring-rose-400/40';
 
   /** 기본값 — 오늘부터 일주일. 들어오자마자 결과가 보이게 한다 */
   const today = new Date();
@@ -311,8 +349,12 @@ const cardClass =
         card.classList.add('hidden');
         continue;
       }
-      card.classList.remove('hidden');
-      d.kind === 'spot' ? shownSpots++ : shownEvents++;
+      /* 걸러내는 것과 점수를 매기는 것은 따로다. 도시를 하나 골랐다고
+         나머지 도시의 막대까지 0이 되면 순위가 무너진다. 점수는 늘 전부
+         매기고, 보이고 안 보이고만 고른 도시를 따른다. */
+      const shown = !picked || d.city === picked;
+      card.classList.toggle('hidden', !shown);
+      if (shown) d.kind === 'spot' ? shownSpots++ : shownEvents++;
 
       const style = badgeStyle(score);
       badge.className = `score-badge shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black ${style.cls}`;
@@ -347,8 +389,12 @@ const cardClass =
     const topRank = Math.max(...chips.map((c) => rankOf(c.dataset.city!)), 0);
 
     for (const chip of chips) {
-      const agg = stats[chip.dataset.city!];
-      const rank = rankOf(chip.dataset.city!);
+      const city = chip.dataset.city!;
+      const agg = stats[city];
+      const rank = rankOf(city);
+      const on = picked === city;
+      chip.className = `${CHIP_BASE} ${on ? CHIP_ON : CHIP_OFF}`;
+      chip.setAttribute('aria-pressed', String(on));
       /* 절정/괜찮음 은 꽃과 단풍이 얼마나 폈는지를 가리키는 말이다. 행사 점수는
          '날짜를 얼마나 믿을 수 있는가'라서 같은 자로 잴 수 없다. 한 자로 재었더니
          삿포로 눈축제가 '초입/막바지'로 떴다 — 그 주가 축제의 한복판인데.
@@ -363,6 +409,9 @@ const cardClass =
       bar.style.width = `${topRank > 0 ? Math.round((rank / topRank) * 100) : 0}%`;
       chip.style.order = String(1000 - Math.round(rank * 100));
       chip.style.opacity = rank > 0 ? '1' : '0.45';
+      // 그 시기에 아무것도 없는 도시는 눌러도 빈 화면이라 아예 못 누르게 한다
+      (chip as HTMLButtonElement).disabled = rank <= 0;
+      chip.style.cursor = rank > 0 ? 'pointer' : 'default';
 
       if (rank > 0) {
         const parts: string[] = [];
@@ -385,6 +434,26 @@ const cardClass =
       }
     }
 
+    /* 날짜를 바꾸면 고른 도시가 그 시기엔 조용한 곳이 되기도 한다.
+       빈 화면을 띄워 놓고 왜 비었는지 모르게 두느니 선택을 푼다 */
+    const pickedChip = chips.find((c) => c.dataset.city === picked);
+    if (picked && rankOf(picked) <= 0) {
+      picked = null;
+      pickedChip?.setAttribute('aria-pressed', 'false');
+      if (pickedChip) pickedChip.className = `${CHIP_BASE} ${CHIP_OFF}`;
+      return update();
+    }
+
+    if (picked && pickedChip) {
+      const name = pickedChip.dataset.name!;
+      filterLabel.textContent = S.filterOn.replace('%c', name);
+      filterGuide.textContent = S.cityGuide.replace('%c', name);
+      filterGuide.href = pickedChip.dataset.href!;
+      filterClear.textContent = S.filterClear;
+    }
+    filterBar.classList.toggle('hidden', !picked);
+    filterBar.classList.toggle('flex', !!picked);
+
     document.getElementById('spots-count')!.textContent = shownSpots ? String(shownSpots) : '';
     document.getElementById('events-count')!.textContent = shownEvents ? String(shownEvents) : '';
     document.getElementById('spots-section')!.classList.toggle('hidden', !shownSpots);
@@ -398,5 +467,21 @@ const cardClass =
   /* 정렬이 먹으려면 컨테이너가 flex/grid 여야 한다 — grid 라 order 가 그대로 듣는다 */
   fromInput.addEventListener('change', update);
   toInput.addEventListener('change', update);
+
+  for (const chip of document.querySelectorAll<HTMLButtonElement>('.city-chip')) {
+    chip.addEventListener('click', () => {
+      const city = chip.dataset.city!;
+      // 눌린 걸 또 누르면 풀린다. 되돌아올 길을 따로 찾지 않아도 되게
+      picked = picked === city ? null : city;
+      update();
+      if (picked) filterBar.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
+  filterClear.addEventListener('click', () => {
+    picked = null;
+    update();
+    document.getElementById('city-rank-section')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
   update();
 </script>

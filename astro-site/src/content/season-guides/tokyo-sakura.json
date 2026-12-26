@@ -2,19 +2,19 @@
   "cityId": "tokyo",
   "type": "sakura",
   "title": "도쿄 벚꽃 명소",
-  "updated": "2026-08-12",
+  "updated": "2026-12-26",
   "timeline": [
     {
       "label": "개화 시작",
-      "date": "3월 18일"
+      "date": "3월 24일"
     },
     {
       "label": "만개 피크",
-      "date": "3월 25일"
+      "date": "3월 31일"
     },
     {
       "label": "벚꽃 엔딩",
-      "date": "4월 1일"
+      "date": "4월 7일"
     }
   ],
   "spots": [
@@ -33,9 +33,9 @@
         "공원 중앙 스타벅스 광장이 휴식 명당"
       ],
       "bloom": {
-        "start": "3월 18일",
-        "peak": "3월 25일",
-        "end": "4월 1일"
+        "start": "3월 24일",
+        "peak": "3월 31일",
+        "end": "4월 7일"
       },
       "station": "우에노역 (Ueno Station)",
       "attractions": [
@@ -163,9 +163,9 @@
         "라이트업 야경이 매우 기품 있습니다"
       ],
       "bloom": {
-        "start": "3월 20일",
-        "peak": "3월 27일",
-        "end": "4월 3일"
+        "start": "3월 26일",
+        "peak": "4월 2일",
+        "end": "4월 9일"
       },
       "station": "구단시타역 (Kudanshita Station)",
       "attractions": [
@@ -293,9 +293,9 @@
         "모리 타워 전망대 뷰와 연계하여 즐겨보세요"
       ],
       "bloom": {
-        "start": "3월 22일",
-        "peak": "3월 29일",
-        "end": "4월 5일"
+        "start": "3월 28일",
+        "peak": "4월 4일",
+        "end": "4월 11일"
       },
       "station": "롯폰기역 (Roppongi Station)",
       "attractions": [
@@ -423,9 +423,9 @@
         "정원 내 스타벅스는 도쿄 최고의 명당"
       ],
       "bloom": {
-        "start": "3월 21일",
-        "peak": "3월 28일",
-        "end": "4월 4일"
+        "start": "3월 27일",
+        "peak": "4월 3일",
+        "end": "4월 10일"
       },
       "station": "신주쿠교엔마에역 (Shinjuku-gyoenmae Station)",
       "attractions": [
@@ -553,9 +553,9 @@
         "아사쿠사 센소지 관광과 병행하세요"
       ],
       "bloom": {
-        "start": "3월 19일",
-        "peak": "3월 26일",
-        "end": "4월 2일"
+        "start": "3월 25일",
+        "peak": "4월 1일",
+        "end": "4월 8일"
       },
       "station": "아사쿠사역 (Asakusa Station)",
       "attractions": [
@@ -683,9 +683,9 @@
         "키치죠지 맛집 투어와 연계"
       ],
       "bloom": {
-        "start": "3월 22일",
-        "peak": "3월 29일",
-        "end": "4월 5일"
+        "start": "3월 28일",
+        "peak": "4월 4일",
+        "end": "4월 11일"
       },
       "station": "키치죠지역 (Kichijoji Station)",
       "attractions": [
@@ -813,9 +813,9 @@
         "말차 찻집에서 여유를 느껴보세요"
       ],
       "bloom": {
-        "start": "3월 17일",
-        "peak": "3월 24일",
-        "end": "3월 31일"
+        "start": "3월 23일",
+        "peak": "3월 30일",
+        "end": "4월 6일"
       },
       "station": "고마고메역 (Komagome Station)",
       "attractions": [
@@ -943,9 +943,9 @@
         "신주쿠에서 특급 열차 후지카이유 이용을 추천합니다"
       ],
       "bloom": {
-        "start": "4월 5일",
-        "peak": "4월 12일",
-        "end": "4월 20일"
+        "start": "4월 11일",
+        "peak": "4월 18일",
+        "end": "4월 26일"
       },
       "station": "가와구치코역 (Kawaguchiko Station)",
       "attractions": [
@@ -1073,9 +1073,9 @@
         "에노덴을 타고 바다와 벚꽃을 동시에 즐겨보세요"
       ],
       "bloom": {
-        "start": "3월 23일",
-        "peak": "3월 30일",
-        "end": "4월 7일"
+        "start": "3월 29일",
+        "peak": "4월 5일",
+        "end": "4월 13일"
       },
       "station": "가마쿠라역 (Kamakura Station)",
       "attractions": [
@@ -1202,9 +1202,9 @@
         "전통 과자 골목(카시야 요코초) 방문을 잊지 마세요"
       ],
       "bloom": {
-        "start": "3월 25일",
-        "peak": "4월 1일",
-        "end": "4월 8일"
+        "start": "3월 31일",
+        "peak": "4월 7일",
+        "end": "4월 14일"
       },
       "station": "가와고에역 (Kawagoe Station)",
       "attractions": [
@@ -1332,9 +1332,9 @@
         "아카렌가 창고까지 이어지는 코스 추천"
       ],
       "bloom": {
-        "start": "3월 22일",
-        "peak": "3월 29일",
-        "end": "4월 6일"
+        "start": "3월 28일",
+        "peak": "4월 4일",
+        "end": "4월 12일"
       },
       "station": "사쿠라기초역 (Sakuragicho Station)",
       "attractions": [
@@ -1462,9 +1462,9 @@
         "피크닉 매트를 챙겨오면 명당 확보가 쉽습니다"
       ],
       "bloom": {
-        "start": "3월 21일",
-        "peak": "3월 28일",
-        "end": "4월 5일"
+        "start": "3월 27일",
+        "peak": "4월 3일",
+        "end": "4월 11일"
       },
       "station": "후타코타마가와역 (Futako-tamagawa Station)",
       "attractions": [
@@ -1580,10 +1580,13 @@
   ],
   "i18n": {
     "en": {
-      "title": "Tokyo Cherry Blossom Spots"
+      "title": "Tokyo Cherry Blossom Spots",
+      "timelineNote": "Dates follow the Japan Meteorological Agency long-term averages (1991–2020). Each spot is offset from that baseline, and a warm or cold year shifts the blossoms by about a week either way."
     },
     "ja": {
-      "title": "東京の桜名所"
+      "title": "東京の桜名所",
+      "timelineNote": "気象庁の平年値（1991〜2020年）を基準とした時期です。名所ごとの日付はその基準から前後させた値で、桜はその年の気温によって1週間ほど前後します。"
     }
-  }
+  },
+  "timelineNote": "기상청(気象庁) 평년값(1991~2020)을 기준으로 한 시기입니다. 명소별 날짜는 그 기준에서 앞뒤로 조정한 값이고, 벚꽃은 그해 기온에 따라 1주 안팎으로 앞뒤로 움직입니다."
 }

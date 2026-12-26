@@ -2,19 +2,19 @@
   "cityId": "kyoto",
   "type": "sakura",
   "title": "교토 벚꽃 명소",
-  "updated": "2026-08-12",
+  "updated": "2026-12-26",
   "timeline": [
     {
       "label": "개화 시작",
-      "date": "3월 23일"
+      "date": "3월 26일"
     },
     {
       "label": "만개 피크",
-      "date": "3월 30일"
+      "date": "4월 4일"
     },
     {
       "label": "벚꽃 엔딩",
-      "date": "4월 6일"
+      "date": "4월 11일"
     }
   ],
   "spots": [
@@ -34,9 +34,9 @@
         "은각사(긴카쿠지) 입구에서 시작해 난젠지 방향으로 내려오는 코스가 가장 걷기 좋습니다"
       ],
       "bloom": {
-        "start": "3월 23일",
-        "peak": "3월 30일",
-        "end": "4월 6일"
+        "start": "3월 26일",
+        "peak": "4월 4일",
+        "end": "4월 11일"
       },
       "station": "긴카쿠지미치(버스)",
       "attractions": [
@@ -143,9 +143,9 @@
         "매년 봄에만 열리는 특별 공개 구역이 있으니 현장 안내판을 꼭 확인하세요"
       ],
       "bloom": {
-        "start": "3월 24일",
-        "peak": "3월 31일",
-        "end": "4월 7일"
+        "start": "3월 27일",
+        "peak": "4월 5일",
+        "end": "4월 12일"
       },
       "station": "기요미즈미치(버스)",
       "attractions": [
@@ -252,9 +252,9 @@
         "치쿠린(대나무 숲)은 벚꽃은 없지만 도보로 바로 연결되니 함께 둘러보는 코스를 강력 추천합니다"
       ],
       "bloom": {
-        "start": "3월 25일",
-        "peak": "4월 1일",
-        "end": "4월 8일"
+        "start": "3월 28일",
+        "peak": "4월 6일",
+        "end": "4월 13일"
       },
       "station": "아라시야마역(한큐/란덴)",
       "attractions": [
@@ -361,9 +361,9 @@
         "바로 옆 야사카 신궁과 연결되어 있어 함께 둘러보기 좋습니다."
       ],
       "bloom": {
-        "start": "3월 22일",
-        "peak": "3월 29일",
-        "end": "4월 5일"
+        "start": "3월 25일",
+        "peak": "4월 3일",
+        "end": "4월 10일"
       },
       "station": "기온시조역",
       "attractions": [
@@ -454,9 +454,9 @@
         "성 내부 정원인 세이류엔은 벚꽃과 정원이 어우러진 최고의 사진 명당입니다"
       ],
       "bloom": {
-        "start": "3월 25일",
-        "peak": "4월 1일",
-        "end": "4월 8일"
+        "start": "3월 28일",
+        "peak": "4월 6일",
+        "end": "4월 13일"
       },
       "station": "니조조마에역",
       "attractions": [
@@ -547,9 +547,9 @@
         "산 위쪽의 상다이고까지 가려면 등산이 필요하니 가벼운 마음으로 가실 분은 하다이고(아래쪽) 위주로 보세요"
       ],
       "bloom": {
-        "start": "3월 20일",
-        "peak": "3월 27일",
-        "end": "4월 3일"
+        "start": "3월 23일",
+        "peak": "4월 1일",
+        "end": "4월 8일"
       },
       "station": "다이고역",
       "attractions": [
@@ -628,9 +628,9 @@
         "뵤도인 내부 박물관(호쇼칸)은 현대적인 건축미와 국보급 유물을 볼 수 있어 추천합니다"
       ],
       "bloom": {
-        "start": "3월 24일",
-        "peak": "3월 31일",
-        "end": "4월 7일"
+        "start": "3월 27일",
+        "peak": "4월 5일",
+        "end": "4월 12일"
       },
       "station": "우지역(JR)",
       "attractions": [
@@ -702,10 +702,13 @@
   ],
   "i18n": {
     "en": {
-      "title": "Kyoto Cherry Blossom Spots"
+      "title": "Kyoto Cherry Blossom Spots",
+      "timelineNote": "Dates follow the Japan Meteorological Agency long-term averages (1991–2020). Each spot is offset from that baseline, and a warm or cold year shifts the blossoms by about a week either way."
     },
     "ja": {
-      "title": "京都の桜名所"
+      "title": "京都の桜名所",
+      "timelineNote": "気象庁の平年値（1991〜2020年）を基準とした時期です。名所ごとの日付はその基準から前後させた値で、桜はその年の気温によって1週間ほど前後します。"
     }
-  }
+  },
+  "timelineNote": "기상청(気象庁) 평년값(1991~2020)을 기준으로 한 시기입니다. 명소별 날짜는 그 기준에서 앞뒤로 조정한 값이고, 벚꽃은 그해 기온에 따라 1주 안팎으로 앞뒤로 움직입니다."
 }

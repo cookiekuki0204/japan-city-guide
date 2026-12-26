@@ -294,10 +294,12 @@
   ],
   "i18n": {
     "en": {
-      "title": "Kyoto Autumn Leaf Spots"
+      "title": "Kyoto Autumn Leaf Spots",
+      "timelineNote": "These are long-term average dates. Autumn colour swings up to two weeks either way with the year’s temperatures, so check the local foliage report just before you go."
     },
     "ja": {
-      "title": "京都の紅葉名所"
+      "title": "京都の紅葉名所",
+      "timelineNote": "平年の時期です。紅葉はその年の気温によって1〜2週間ほど前後しますので、訪問直前に現地の紅葉情報をご確認ください。"
     }
   }
 }

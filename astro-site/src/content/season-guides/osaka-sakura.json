@@ -2,19 +2,19 @@
   "cityId": "osaka",
   "type": "sakura",
   "title": "오사카 벚꽃 명소",
-  "updated": "2026-08-12",
+  "updated": "2026-12-26",
   "timeline": [
     {
       "label": "개화 시작",
-      "date": "3월 22일"
+      "date": "3월 27일"
     },
     {
       "label": "만개 피크",
-      "date": "3월 29일"
+      "date": "4월 4일"
     },
     {
       "label": "벚꽃 엔딩",
-      "date": "4월 5일"
+      "date": "4월 11일"
     }
   ],
   "spots": [
@@ -34,9 +34,9 @@
         "공원 내 스타벅스(조테라스 점) 창가 자리는 벚꽃 나무를 바로 눈앞에서 보며 커피를 즐길 수 있는 숨은 명당입니다"
       ],
       "bloom": {
-        "start": "3월 22일",
-        "peak": "3월 29일",
-        "end": "4월 5일"
+        "start": "3월 27일",
+        "peak": "4월 4일",
+        "end": "4월 11일"
       },
       "station": "오사카조코엔역",
       "attractions": [
@@ -304,9 +304,9 @@
         "강변 산책로가 4km 이상으로 매우 길기 때문에 편한 운동화를 착용하는 것이 필수입니다"
       ],
       "bloom": {
-        "start": "3월 21일",
-        "peak": "3월 28일",
-        "end": "4월 4일"
+        "start": "3월 26일",
+        "peak": "4월 3일",
+        "end": "4월 10일"
       },
       "station": "사쿠라노미야역",
       "attractions": [
@@ -437,9 +437,9 @@
         "공원 규모가 워낙 방대하므로 피크닉 매트와 간단한 간식을 미리 챙겨가면 여유로운 하나미(꽃구경)가 가능합니다"
       ],
       "bloom": {
-        "start": "3월 23일",
-        "peak": "3월 30일",
-        "end": "4월 6일"
+        "start": "3월 28일",
+        "peak": "4월 5일",
+        "end": "4월 12일"
       },
       "station": "만박기념공원역",
       "attractions": [
@@ -1522,10 +1522,13 @@
   ],
   "i18n": {
     "en": {
-      "title": "Osaka Cherry Blossom Spots"
+      "title": "Osaka Cherry Blossom Spots",
+      "timelineNote": "Dates follow the Japan Meteorological Agency long-term averages (1991–2020). Each spot is offset from that baseline, and a warm or cold year shifts the blossoms by about a week either way."
     },
     "ja": {
-      "title": "大阪の桜名所"
+      "title": "大阪の桜名所",
+      "timelineNote": "気象庁の平年値（1991〜2020年）を基準とした時期です。名所ごとの日付はその基準から前後させた値で、桜はその年の気温によって1週間ほど前後します。"
     }
-  }
+  },
+  "timelineNote": "기상청(気象庁) 평년값(1991~2020)을 기준으로 한 시기입니다. 명소별 날짜는 그 기준에서 앞뒤로 조정한 값이고, 벚꽃은 그해 기온에 따라 1주 안팎으로 앞뒤로 움직입니다."
 }

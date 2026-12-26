@@ -21,7 +21,10 @@ const { city, guide, locale = DEFAULT_LOCALE } = Astro.props;
 const t = useTranslations(locale);
 const cityLabel = cityName(city.id, locale, city.data.name);
 const seasonLabel = seasonText(guide.data.type, locale).label;
-const { type, timeline, timelineNote, spots, events, updated } = guide.data;
+const { type, timeline, spots, events, updated } = guide.data;
+/* 이 주석은 '평년값'이라는 근거를 밝히는 자리다. 영어·일본어 화면에
+   한국어로 남아 있으면 근거가 아니라 잡음이 된다 */
+const timelineNote = tr(guide.data, locale, 'timelineNote');
 const title = tr(guide.data, locale, 'title');
 
 const meta = SEASON_META[type];
