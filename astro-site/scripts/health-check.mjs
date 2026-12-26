@@ -263,6 +263,38 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   }
 }
 
+/* ── 6b. 기상청 관측값이 멎지 않았는지 ────────────────────
+   정적 사이트라 데이터를 받아 커밋해야 화면이 바뀐다. 철인데 며칠째
+   그대로면 받아 오는 쪽이 멎은 것이다 — 화면은 멀쩡해 보이므로
+   들여다보지 않으면 모른다. */
+{
+  const file = path.join(ROOT, 'src/data/bloom-status.json');
+  if (!fs.existsSync(file)) {
+    add('error', '개화 관측', '기상청 관측값 파일이 없습니다',
+      ['node scripts/fetch-bloom-status.mjs 를 돌려 주세요.']);
+  } else {
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const month = new Date().getMonth() + 1;
+    const season = (month >= 2 && month <= 5) ? '벚꽃'
+      : (month >= 9 && month <= 12) ? '단풍' : null;
+    const ageDays = Math.round((Date.now() - new Date(data.fetchedAt).getTime()) / 86400000);
+
+    if (season && ageDays > 3) {
+      add('error', '개화 관측', `${season} 철인데 관측값이 ${ageDays}일째 그대로입니다 (${data.fetchedAt})`,
+        ['.github/workflows/bloom-status.yml 의 최근 실행이 실패했는지 확인하세요.',
+         '기상청 쪽 표 구조가 바뀌면 수집기가 조용히 빈손으로 돌아올 수 있습니다.']);
+    } else if (!season && ageDays > 120) {
+      add('info', '개화 관측', `관측값이 ${ageDays}일 지났습니다 — 지금은 철이 아니라 정상입니다`);
+    }
+
+    const got = Object.values(data.koyo ?? {}).filter((x) => x.observed).length;
+    if (month === 12 && got === 0) {
+      add('warn', '개화 관측', '12월인데 단풍 관측값이 한 건도 없습니다',
+        ['수집기가 표를 못 읽고 있을 수 있습니다.']);
+    }
+  }
+}
+
 /* ── 7. 빌드 결과 점검 ───────────────────────────────────── */
 if (fs.existsSync(DIST)) {
   const pages = walk(DIST).filter((f) => f.endsWith('.html'));

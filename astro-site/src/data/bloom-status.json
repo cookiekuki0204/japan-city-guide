@@ -1,0 +1,150 @@
+{
+  "fetchedAt": "2026-12-26",
+  "source": {
+    "name": "기상청(気象庁) 생물계절관측",
+    "licence": "공공데이터 이용규약(제1.0판)",
+    "urls": {
+      "sakuraKaika": "https://www.data.jma.go.jp/sakura/data/sakura_kaika.html",
+      "sakuraMankai": "https://www.data.jma.go.jp/sakura/data/sakura_mankai.html",
+      "koyo": "https://www.data.jma.go.jp/sakura/data/phn_014.html"
+    }
+  },
+  "sakuraKaika": {
+    "tokyo": {
+      "station": "東京",
+      "observed": null,
+      "diff": null,
+      "normal": "03-24",
+      "lastYear": "03-19"
+    },
+    "osaka": {
+      "station": "大阪",
+      "observed": null,
+      "diff": null,
+      "normal": "03-27",
+      "lastYear": "03-26"
+    },
+    "kyoto": {
+      "station": "京都",
+      "observed": null,
+      "diff": null,
+      "normal": "03-26",
+      "lastYear": "03-23"
+    },
+    "nagoya": {
+      "station": "名古屋",
+      "observed": null,
+      "diff": null,
+      "normal": "03-24",
+      "lastYear": "03-17"
+    },
+    "fukuoka": {
+      "station": "福岡",
+      "observed": null,
+      "diff": null,
+      "normal": "03-22",
+      "lastYear": "03-24"
+    },
+    "sapporo": {
+      "station": "札幌",
+      "observed": null,
+      "diff": null,
+      "normal": "05-01",
+      "lastYear": "04-18"
+    }
+  },
+  "sakuraMankai": {
+    "tokyo": {
+      "station": "東京",
+      "observed": null,
+      "diff": null,
+      "normal": "03-31",
+      "lastYear": "03-28"
+    },
+    "osaka": {
+      "station": "大阪",
+      "observed": null,
+      "diff": null,
+      "normal": "04-04",
+      "lastYear": "04-03"
+    },
+    "kyoto": {
+      "station": "京都",
+      "observed": null,
+      "diff": null,
+      "normal": "04-04",
+      "lastYear": "03-30"
+    },
+    "nagoya": {
+      "station": "名古屋",
+      "observed": null,
+      "diff": null,
+      "normal": "04-02",
+      "lastYear": "03-30"
+    },
+    "fukuoka": {
+      "station": "福岡",
+      "observed": null,
+      "diff": null,
+      "normal": "03-31",
+      "lastYear": "04-03"
+    },
+    "sapporo": {
+      "station": "札幌",
+      "observed": null,
+      "diff": null,
+      "normal": "05-06",
+      "lastYear": "04-24"
+    }
+  },
+  "koyo": {
+    "tokyo": {
+      "station": "東京",
+      "year": 2026,
+      "observed": "11-30",
+      "diff": 2,
+      "lastYear": "11-23",
+      "species": null
+    },
+    "osaka": {
+      "station": "大阪",
+      "year": 2026,
+      "observed": "12-09",
+      "diff": 8,
+      "lastYear": "12-04",
+      "species": null
+    },
+    "kyoto": {
+      "station": "京都",
+      "year": 2026,
+      "observed": "12-07",
+      "diff": 2,
+      "lastYear": "12-10",
+      "species": null
+    },
+    "nagoya": {
+      "station": "名古屋",
+      "year": 2026,
+      "observed": "11-28",
+      "diff": 0,
+      "lastYear": "11-25",
+      "species": null
+    },
+    "fukuoka": {
+      "station": "福岡",
+      "year": 2026,
+      "observed": "12-07",
+      "diff": 6,
+      "lastYear": "12-01",
+      "species": null
+    },
+    "sapporo": {
+      "station": "札幌",
+      "year": 2026,
+      "observed": "11-09",
+      "diff": 12,
+      "lastYear": "11-06",
+      "species": "やまもみじ"
+    }
+  }
+}

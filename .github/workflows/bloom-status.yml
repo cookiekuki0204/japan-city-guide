@@ -1,0 +1,46 @@
+name: 개화·단풍 관측값 갱신
+
+# 사이트가 적어 둔 시기는 평년값이다. 그해 실제 개화는 기온에 따라 1~2주
+# 움직이므로, 기상청이 관측한 날짜를 받아 와 "올해는 평년보다 며칠"을 덧붙인다.
+#
+# 정적 사이트라 데이터를 받아 커밋해야 배포에 반영된다. 커밋이 push 를 일으켜
+# 배포 워크플로가 이어 돈다. 바뀐 게 없으면 커밋하지 않으므로 빈 배포는 없다.
+#
+# 벚꽃은 2~5월, 단풍은 9~12월에만 움직인다. 그 철에만 매일 돌린다.
+on:
+  schedule:
+    # 벚꽃 철 (2~5월) — 매일 00:10 UTC = 09:10 JST. 기상청은 08:30 에 갱신한다
+    - cron: '10 0 * 2,3,4,5 *'
+    # 단풍 철 (9~12월)
+    - cron: '10 0 * 9,10,11,12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: 기상청 관측값 받기
+        working-directory: astro-site
+        run: node scripts/fetch-bloom-status.mjs
+
+      - name: 바뀌었으면 커밋
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          if git diff --quiet -- astro-site/src/data/bloom-status.json; then
+            echo "관측값에 변화 없음 — 커밋하지 않습니다."
+            exit 0
+          fi
+          git config user.name  'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add astro-site/src/data/bloom-status.json
+          git commit -m '기상청 개화·단풍 관측값 갱신'
+          git push
