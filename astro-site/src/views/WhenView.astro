@@ -1,0 +1,402 @@
+---
+/**
+ * 날짜로 찾기.
+ *
+ * 다른 페이지는 "교토 단풍 언제?"에 답한다. 여기는 그 반대다.
+ * 휴가 날짜가 먼저 정해지고 목적지를 고르는 게 실제 순서라서,
+ * "11월 20~24일인데 어디로?"에 답할 데가 필요하다.
+ *
+ * 134곳을 전부 그려 두고 브라우저는 걸러내고 정렬만 한다. 결과를 자바스크립트로
+ * 새로 그리면 같은 마크업을 두 벌 들고 있어야 하고, 검색엔진과 자바스크립트가
+ * 꺼진 환경에서는 빈 페이지가 된다.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { buildWhenIndex, cityList } from '../lib/when-index';
+import { DEFAULT_LOCALE, localePath, seasonText, useTranslations } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+import { SEASON_META } from '../lib/season';
+
+interface Props { locale?: Locale }
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const t = useTranslations(locale);
+
+const items = await buildWhenIndex(locale);
+const cities = await cityList(locale);
+
+const spots = items.filter((i) => i.kind === 'spot');
+const events = items.filter((i) => i.kind === 'event');
+
+/** 브라우저가 쓸 문구 — 점수 뱃지처럼 기간에 따라 바뀌는 말들 */
+const strings = {
+  nights: t('when.nights', { n: '%n' }),
+  bestDay: t('when.bestDay', { date: '%d' }),
+  peakOn: t('when.peakOn', { date: '%d' }),
+  overlapDays: t('when.overlapDays', { n: '%n' }),
+  precise: t('when.precise'),
+  approx: t('when.approx'),
+  unknown: t('when.unknown'),
+  empty: t('when.empty'),
+  invalid: t('when.invalid'),
+  tooLong: t('when.tooLong'),
+  scoreFull: t('when.scoreFull'),
+  scoreGood: t('when.scoreGood'),
+  scoreEdge: t('when.scoreEdge'),
+  citySpots: t('when.citySpots', { n: '%n' }),
+  cityEvents: t('when.cityEvents', { n: '%n' }),
+  cityNone: t('when.cityNone'),
+  allTrip: t('when.allTrip'),
+  locale,
+};
+
+const cardClass =
+  'when-card flex gap-4 rounded-2xl border border-ink-200 bg-white p-3 transition dark:border-white/10 dark:bg-white/5';
+---
+
+<BaseLayout locale={locale} title={t('when.title')} description={t('when.description')}>
+  <main class="mx-auto max-w-5xl px-6 pb-24 pt-16">
+    <p class="text-xs font-black uppercase tracking-[0.25em] text-rose-500">When to go</p>
+    <h1 class="font-display mt-3 text-4xl tracking-tight sm:text-5xl">{t('when.title')}</h1>
+    <p class="mt-4 max-w-xl leading-relaxed text-ink-600 dark:text-ink-300">{t('when.lede')}</p>
+
+    {/* ── 날짜 입력 ── */}
+    <section class="mt-10 rounded-3xl border border-ink-200 bg-white p-5 dark:border-white/10 dark:bg-white/5">
+      <div class="flex flex-wrap items-end gap-4">
+        <label class="flex-1 min-w-[9rem]">
+          <span class="block text-xs font-bold uppercase tracking-wider text-ink-400">{t('when.from')}</span>
+          <input
+            type="date"
+            id="trip-from"
+            class="mt-1.5 w-full rounded-xl border border-ink-200 bg-paper px-3 py-2.5 text-base dark:border-white/15 dark:bg-ink-900"
+          />
+        </label>
+        <label class="flex-1 min-w-[9rem]">
+          <span class="block text-xs font-bold uppercase tracking-wider text-ink-400">{t('when.to')}</span>
+          <input
+            type="date"
+            id="trip-to"
+            class="mt-1.5 w-full rounded-xl border border-ink-200 bg-paper px-3 py-2.5 text-base dark:border-white/15 dark:bg-ink-900"
+          />
+        </label>
+        <p id="trip-length" class="pb-2.5 text-sm font-bold text-ink-500 dark:text-ink-300"></p>
+      </div>
+      <p id="trip-error" class="mt-3 hidden text-sm font-bold text-rose-500"></p>
+    </section>
+
+    {/* ── 도시 순위 ── */}
+    <section class="mt-10" id="city-rank-section">
+      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">{t('when.cityRank')}</h2>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" id="city-rank">
+        {cities.map((city) => (
+          <a
+            href={localePath(`/${city.id}`, locale)}
+            class="city-chip rounded-2xl border border-ink-200 bg-white p-4 transition hover:border-rose-300 dark:border-white/10 dark:bg-white/5"
+            data-city={city.id}
+          >
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-display text-lg">{city.emoji} {city.name}</span>
+              <span class="city-score shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black"></span>
+            </div>
+            <div class="mt-2.5 h-1.5 overflow-hidden rounded-full bg-ink-100 dark:bg-white/10">
+              <div class="city-bar h-full rounded-full bg-rose-400 transition-all" style="width:0%"></div>
+            </div>
+            <p class="city-note mt-2 text-xs text-ink-500 dark:text-ink-400"></p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {/* ── 아무것도 없을 때 ── */}
+    <p
+      id="when-empty"
+      class="mt-10 hidden rounded-2xl border border-dashed border-ink-300 p-8 text-center text-ink-500 dark:border-white/15 dark:text-ink-400"
+    ></p>
+
+    {/* ── 명소 ── */}
+    <section class="mt-12" id="spots-section">
+      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
+        {t('when.spots')} <span id="spots-count" class="text-ink-300"></span>
+      </h2>
+      <div class="grid gap-3 sm:grid-cols-2" id="spots-list">
+        {spots.map((s) => (
+          <a
+            href={s.url}
+            class={cardClass}
+            data-kind="spot"
+            data-city={s.city}
+            data-season={s.season}
+            data-start={s.bloom.start}
+            data-peak={s.bloom.peak}
+            data-end={s.bloom.end}
+            data-avg={s.cityAverage ? '1' : ''}
+          >
+            {s.img && (
+              <img src={s.img} alt="" width="110" height="75" loading="lazy" decoding="async"
+                   class="h-[75px] w-[110px] shrink-0 rounded-xl object-cover" />
+            )}
+            <div class="min-w-0 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-display truncate text-base">{s.name}</h3>
+                <span class="score-badge shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black"></span>
+              </div>
+              <p class="mt-0.5 truncate text-xs text-ink-500 dark:text-ink-400">
+                <span class="font-bold text-ink-700 dark:text-ink-200">{s.cityEmoji} {s.cityName}</span>
+                {' · '}{SEASON_META[s.season].emoji} {s.area}
+              </p>
+              <p class="when-note mt-1.5 text-xs font-bold text-ink-600 dark:text-ink-300"></p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {/* ── 행사 ── */}
+    <section class="mt-12" id="events-section">
+      <h2 class="font-bold mb-4 text-sm uppercase tracking-wider text-ink-400">
+        {t('when.events')} <span id="events-count" class="text-ink-300"></span>
+      </h2>
+      <div class="grid gap-3 sm:grid-cols-2" id="events-list">
+        {events.map((e) => (
+          <a
+            href={e.url}
+            class={cardClass}
+            data-kind="event"
+            data-city={e.city}
+            data-season={e.season}
+            data-label={e.dateLabel}
+            data-month={e.month}
+            data-fixed={e.fixedDate ?? ''}
+          >
+            {e.img && (
+              <img src={e.img} alt="" width="110" height="75" loading="lazy" decoding="async"
+                   class="h-[75px] w-[110px] shrink-0 rounded-xl object-cover" />
+            )}
+            <div class="min-w-0 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-display truncate text-base">{e.name}</h3>
+                <span class="score-badge shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black"></span>
+              </div>
+              <p class="mt-0.5 truncate text-xs text-ink-500 dark:text-ink-400">
+                <span class="font-bold text-ink-700 dark:text-ink-200">{e.cityEmoji} {e.cityName}</span>
+                {' · '}{e.dateLabel}
+              </p>
+              <p class="when-note mt-1.5 text-xs font-bold text-ink-600 dark:text-ink-300"></p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <p class="mt-12 rounded-2xl bg-ink-50 p-4 text-xs leading-relaxed text-ink-500 dark:bg-white/5 dark:text-ink-400">
+      {t('when.caveat')}
+    </p>
+  </main>
+
+  <script is:inline type="application/json" id="when-strings" set:html={JSON.stringify(strings)} />
+</BaseLayout>
+
+<script>
+  import {
+    parseEventWindow,
+    bloomWindow,
+    bestDayFor,
+    overlapDays,
+    fromISO,
+    toISO,
+    day,
+    DAY_MS,
+    PRECISION_WEIGHT,
+  } from '../lib/when';
+
+  const S = JSON.parse(document.getElementById('when-strings')!.textContent!);
+
+  const fromInput = document.getElementById('trip-from') as HTMLInputElement;
+  const toInput = document.getElementById('trip-to') as HTMLInputElement;
+  const lengthOut = document.getElementById('trip-length')!;
+  const errorOut = document.getElementById('trip-error')!;
+  const emptyOut = document.getElementById('when-empty')!;
+
+  /** 기본값 — 오늘부터 일주일. 들어오자마자 결과가 보이게 한다 */
+  const today = new Date();
+  const iso = (d: Date) => d.toISOString().slice(0, 10);
+  fromInput.value ||= iso(today);
+  toInput.value ||= iso(new Date(today.getTime() + 6 * DAY_MS));
+
+  const dateFmt = new Intl.DateTimeFormat(S.locale, { month: 'long', day: 'numeric' });
+  const showDate = (d: number) => dateFmt.format(new Date(d));
+
+  /** 점수대별 색 — 절정 / 괜찮음 / 초입·막바지 */
+  function badgeStyle(score: number) {
+    if (score >= 0.85) return { cls: 'bg-rose-500 text-white', label: S.scoreFull };
+    if (score >= 0.6) return { cls: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', label: S.scoreGood };
+    return { cls: 'bg-ink-100 text-ink-600 dark:bg-white/10 dark:text-ink-300', label: S.scoreEdge };
+  }
+
+  function update() {
+    const fromVal = fromInput.value;
+    const toVal = toInput.value;
+    if (!fromVal || !toVal) return;
+
+    const trip = { from: fromISO(fromVal), to: fromISO(toVal) };
+
+    const fail = (msg: string) => {
+      errorOut.textContent = msg;
+      errorOut.classList.remove('hidden');
+    };
+    errorOut.classList.add('hidden');
+
+    if (trip.to < trip.from) return fail(S.invalid);
+    const nights = Math.round((trip.to - trip.from) / DAY_MS) + 1;
+    if (nights > 60) return fail(S.tooLong);
+
+    lengthOut.textContent = S.nights.replace('%n', String(nights));
+
+    // 여행 시작 연도로 날짜를 푼다. 연말에 걸친 여행은 when.ts 가 해를 넘겨 준다
+    const year = new Date(trip.from).getUTCFullYear();
+
+    /* 도시 점수를 '가장 좋은 한 곳'으로 매기면 11월 하순처럼 어디든 절정인 곳이
+       하나씩 있는 시기에 모든 도시가 만점으로 붙어 버린다. 실제로 그렇게 나왔고,
+       "그래서 어디로?"에 아무 답이 안 됐다. 상위 세 곳의 평균으로 줄을 세우고,
+       숫자 대신 몇 곳이 절정인지를 적는다. */
+    const stats: Record<string, { scores: number[]; spots: number; events: number; spotBest: number }> = {};
+    const stat = (city: string) => (stats[city] ??= { scores: [], spots: 0, events: 0, spotBest: 0 });
+    let shownSpots = 0;
+    let shownEvents = 0;
+
+    for (const card of document.querySelectorAll<HTMLAnchorElement>('.when-card')) {
+      const d = card.dataset;
+      let score = 0;
+      let note = '';
+      let badgeText = '';
+
+      if (d.kind === 'spot') {
+        const w = bloomWindow({ start: d.start!, peak: d.peak!, end: d.end! }, year);
+        // 단풍은 11월에 시작해 12월에 끝난다. 12월 여행이면 전해 기준으로도 본다
+        const alt = bloomWindow({ start: d.start!, peak: d.peak!, end: d.end! }, year - 1);
+        const best = [w, alt].filter(Boolean).map((x) => bestDayFor(trip, x!)).filter(Boolean);
+        const top = best.sort((a, b) => b!.score - a!.score)[0];
+        if (top) {
+          score = top.score;
+          note = S.bestDay.replace('%d', showDate(top.day));
+        }
+      } else {
+        for (const y of [year - 1, year]) {
+          const w = parseEventWindow(d.label!, Number(d.month), y, d.fixed || undefined);
+          const days = overlapDays(trip, w);
+          if (!days) continue;
+
+          /* 날짜를 얼마나 믿을 수 있느냐만 보면, 넉 달 내내 하는 일루미네이션과
+             그 주에만 열리는 눈축제가 같은 점수를 받는다. 실제로 2월 삿포로에서
+             눈축제가 일루미네이션 밑으로 밀렸다. 기간이 짧을수록 '그때 가야만
+             볼 수 있는 것'이므로 그만큼 올려 준다. */
+          const span = Math.round((w.to - w.from) / DAY_MS) + 1;
+          const tightness = Math.max(0, 1 - span / 60);
+          const s = PRECISION_WEIGHT[w.precision] * (0.75 + 0.25 * tightness);
+
+          if (s > score) {
+            score = s;
+            badgeText =
+              w.precision === 'exact' || w.precision === 'weekday' ? S.precise
+              : w.precision === 'approx' ? S.approx
+              : S.unknown;
+            // 여행 내내 열려 있으면 '6일 겹침'보다 '내내'가 알아듣기 쉽다
+            note = days >= nights ? S.allTrip : S.overlapDays.replace('%n', String(days));
+          }
+        }
+      }
+
+      const badge = card.querySelector<HTMLElement>('.score-badge')!;
+      const noteEl = card.querySelector<HTMLElement>('.when-note')!;
+
+      if (score <= 0) {
+        card.classList.add('hidden');
+        continue;
+      }
+      card.classList.remove('hidden');
+      d.kind === 'spot' ? shownSpots++ : shownEvents++;
+
+      const style = badgeStyle(score);
+      badge.className = `score-badge shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black ${style.cls}`;
+      // 명소는 절정도, 행사는 날짜를 얼마나 믿을 수 있는지가 알고 싶은 것이다
+      badge.textContent = d.kind === 'spot' ? style.label : badgeText;
+      noteEl.textContent = d.avg ? `${note} · ${S.approx}` : note;
+
+      // 점수가 높을수록 앞으로. order 는 정수라 100을 곱해 쓴다
+      card.style.order = String(1000 - Math.round(score * 100));
+
+      const agg = stat(d.city!);
+      agg.scores.push(score);
+      if (d.kind === 'spot') {
+        agg.spots++;
+        agg.spotBest = Math.max(agg.spotBest, score);
+      } else agg.events++;
+    }
+
+    /* 도시 줄 세우기. 두 번 고쳤다.
+       평균으로 하면 '얼마나 많은가'가 버려진다 — 2월 5~10일에 삿포로가 3위로
+       밀렸다. 눈축제 때문에 가는 시기인데 날짜가 확정된 다른 도시 행사 하나에 졌다.
+       그래서 합계로 바꿨더니 이번엔 양이 질을 눌렀다 — 연말에 흔한 일루미네이션
+       둘(오사카)이 섣달그믐 야사카 신사 오케라마이리(교토) 하나를 1.00 대 0.99로
+       이겼다.
+       뒤로 갈수록 가중치를 반씩 떨어뜨린다. 제일 좋은 하나가 기준이 되고,
+       그 다음부터는 덤으로만 얹힌다. */
+    const WEIGHTS = [1, 0.5, 0.25];
+    const topThree = (city: string) => (stats[city]?.scores ?? []).slice().sort((a, b) => b - a).slice(0, 3);
+    const rankOf = (city: string) =>
+      topThree(city).reduce((sum, s, i) => sum + s * WEIGHTS[i], 0);
+    const chips = [...document.querySelectorAll<HTMLElement>('.city-chip')];
+    const topRank = Math.max(...chips.map((c) => rankOf(c.dataset.city!)), 0);
+
+    for (const chip of chips) {
+      const agg = stats[chip.dataset.city!];
+      const rank = rankOf(chip.dataset.city!);
+      /* 절정/괜찮음 은 꽃과 단풍이 얼마나 폈는지를 가리키는 말이다. 행사 점수는
+         '날짜를 얼마나 믿을 수 있는가'라서 같은 자로 잴 수 없다. 한 자로 재었더니
+         삿포로 눈축제가 '초입/막바지'로 떴다 — 그 주가 축제의 한복판인데.
+         명소가 있는 도시에만 딱지를 붙이고, 행사뿐인 도시는 개수로만 말한다. */
+      const quality = agg?.spots ? agg.spotBest : 0;
+
+      const bar = chip.querySelector<HTMLElement>('.city-bar')!;
+      const label = chip.querySelector<HTMLElement>('.city-score')!;
+      const note = chip.querySelector<HTMLElement>('.city-note')!;
+
+      // 막대는 1위 도시를 기준으로 한 상대값 — 절대 점수는 비교에 쓸모가 없다
+      bar.style.width = `${topRank > 0 ? Math.round((rank / topRank) * 100) : 0}%`;
+      chip.style.order = String(1000 - Math.round(rank * 100));
+      chip.style.opacity = rank > 0 ? '1' : '0.45';
+
+      if (rank > 0) {
+        const parts: string[] = [];
+        if (agg.spots) parts.push(S.citySpots.replace('%n', String(agg.spots)));
+        if (agg.events) parts.push(S.cityEvents.replace('%n', String(agg.events)));
+        note.textContent = parts.join(' · ');
+
+        if (quality > 0) {
+          const style = badgeStyle(quality);
+          label.className = `city-score shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black ${style.cls}`;
+          label.textContent = style.label;
+        } else {
+          label.className = 'city-score';
+          label.textContent = '';
+        }
+      } else {
+        label.className = 'city-score';
+        label.textContent = '';
+        note.textContent = S.cityNone;
+      }
+    }
+
+    document.getElementById('spots-count')!.textContent = shownSpots ? String(shownSpots) : '';
+    document.getElementById('events-count')!.textContent = shownEvents ? String(shownEvents) : '';
+    document.getElementById('spots-section')!.classList.toggle('hidden', !shownSpots);
+    document.getElementById('events-section')!.classList.toggle('hidden', !shownEvents);
+
+    const nothing = !shownSpots && !shownEvents;
+    emptyOut.classList.toggle('hidden', !nothing);
+    if (nothing) emptyOut.textContent = S.empty;
+  }
+
+  /* 정렬이 먹으려면 컨테이너가 flex/grid 여야 한다 — grid 라 order 가 그대로 듣는다 */
+  fromInput.addEventListener('change', update);
+  toInput.addEventListener('change', update);
+  update();
+</script>

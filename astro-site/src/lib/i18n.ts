@@ -34,6 +34,39 @@ export function stripLocale(pathname: string): string {
 type Dict = Record<string, string>;
 
 const ko: Dict = {
+  'when.allTrip': '여행 기간 내내',
+
+  'when.citySpots': '명소 {n}곳',
+  'when.cityEvents': '행사 {n}개',
+  'when.cityNone': '이 시기엔 볼거리가 적어요',
+
+  'when.title': '날짜로 찾기',
+  'when.description': '여행 날짜를 넣으면 그때 볼 수 있는 벚꽃·단풍·마쓰리를 6개 도시에서 한 번에 찾아 줍니다.',
+  'when.lede': '휴가 날짜는 정해졌는데 어디로 갈지 모르겠다면. 기간을 넣으면 그때 절정인 곳부터 보여 드립니다.',
+  'when.from': '출발',
+  'when.to': '귀국',
+  'when.nights': '{n}일간',
+  'when.cityRank': '어느 도시로 갈까',
+  'when.spots': '그때 볼 수 있는 곳',
+  'when.events': '그때 열리는 행사',
+  'when.peakOn': '{date} 절정',
+  'when.bestDay': '{date}이 가장 좋아요',
+  'when.cityAverage': '{city} 평균 기준',
+  'when.overlapDays': '여행 중 {n}일 겹침',
+  'when.precise': '날짜 확정',
+  'when.approx': '대략 이맘때',
+  'when.unknown': '일정 확인 필요',
+  'when.empty': '그 기간에 절정인 곳을 찾지 못했습니다.',
+  'when.emptyHint': '일본의 비수기일 수 있어요. 가까운 시즌은 {season}입니다.',
+  'when.invalid': '귀국일이 출발일보다 빠릅니다.',
+  'when.tooLong': '기간이 너무 깁니다 — 60일까지 찾을 수 있어요.',
+  'when.caveat': '개화·단풍 시기는 평년 기준입니다. 그해 기온에 따라 1~2주 차이가 납니다.',
+  'when.viewGuide': '가이드 보기 →',
+  'when.scoreFull': '절정',
+  'when.scoreGood': '괜찮음',
+  'when.scoreEdge': '초입/막바지',
+  'when.nav': '날짜로 찾기',
+
   'nav.language': '언어',
   'nav.theme': '다크모드 전환',
 
@@ -121,6 +154,39 @@ const ko: Dict = {
 };
 
 const en: Dict = {
+  'when.allTrip': 'Runs throughout',
+
+  'when.citySpots': '{n} spots',
+  'when.cityEvents': '{n} events',
+  'when.cityNone': 'Little on during these dates',
+
+  'when.title': 'Find by date',
+  'when.description': 'Enter your travel dates and see which cherry blossoms, autumn leaves and festivals you can catch across six cities.',
+  'when.lede': "Dates fixed but no destination yet? Enter your trip and we'll rank what peaks while you're there.",
+  'when.from': 'Depart',
+  'when.to': 'Return',
+  'when.nights': '{n} days',
+  'when.cityRank': 'Which city',
+  'when.spots': "What's in bloom",
+  'when.events': "What's on",
+  'when.peakOn': 'Peaks {date}',
+  'when.bestDay': 'Best on {date}',
+  'when.cityAverage': '{city} average',
+  'when.overlapDays': '{n} days overlap',
+  'when.precise': 'Date confirmed',
+  'when.approx': 'Approximate',
+  'when.unknown': 'Check official dates',
+  'when.empty': 'Nothing is at its peak during those dates.',
+  'when.emptyHint': 'That may be an off-season stretch. The nearest season is {season}.',
+  'when.invalid': 'Your return date is before your departure.',
+  'when.tooLong': 'That range is too long — up to 60 days.',
+  'when.caveat': 'Bloom and foliage dates are long-term averages. A warm or cold year shifts them by one to two weeks.',
+  'when.viewGuide': 'Open guide →',
+  'when.scoreFull': 'Peak',
+  'when.scoreGood': 'Good',
+  'when.scoreEdge': 'Early / late',
+  'when.nav': 'By date',
+
   'nav.language': 'Language',
   'nav.theme': 'Toggle dark mode',
 
@@ -208,6 +274,39 @@ const en: Dict = {
 };
 
 const ja: Dict = {
+  'when.allTrip': '旅行中ずっと',
+
+  'when.citySpots': '名所{n}か所',
+  'when.cityEvents': '行事{n}件',
+  'when.cityNone': 'この時期は見どころが少なめ',
+
+  'when.title': '日程から探す',
+  'when.description': '旅行の日程を入れると、その時期に見られる桜・紅葉・祭りを6都市からまとめて探します。',
+  'when.lede': '日程は決まったけれど行き先が決まらないとき。期間を入れると、その時期に見頃を迎える場所から並べます。',
+  'when.from': '出発',
+  'when.to': '帰国',
+  'when.nights': '{n}日間',
+  'when.cityRank': 'どの都市へ',
+  'when.spots': 'その時期に見られる場所',
+  'when.events': 'その時期に開かれる行事',
+  'when.peakOn': '{date}が見頃',
+  'when.bestDay': '{date}が一番よい日',
+  'when.cityAverage': '{city}の平年値',
+  'when.overlapDays': '旅行中{n}日間重なります',
+  'when.precise': '日程確定',
+  'when.approx': 'おおよその時期',
+  'when.unknown': '日程は公式で確認',
+  'when.empty': 'その期間に見頃を迎える場所は見つかりませんでした。',
+  'when.emptyHint': '端境期かもしれません。最も近いシーズンは{season}です。',
+  'when.invalid': '帰国日が出発日より前です。',
+  'when.tooLong': '期間が長すぎます — 60日までです。',
+  'when.caveat': '開花・紅葉の時期は平年値です。その年の気温で1〜2週間ずれます。',
+  'when.viewGuide': 'ガイドを見る →',
+  'when.scoreFull': '見頃',
+  'when.scoreGood': '良好',
+  'when.scoreEdge': '咲き始め・終わり',
+  'when.nav': '日程から',
+
   'nav.language': '言語',
   'nav.theme': 'ダークモード切替',
 

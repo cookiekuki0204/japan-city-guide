@@ -45,10 +45,21 @@ const langLinks = LOCALES.map((l) => ({
           {s.emoji} {s.label}
         </a>
       ))}
+      <a
+        href={localePath('/when', locale)}
+        class="ml-1 rounded-full bg-rose-500/10 px-3 py-1.5 text-xs font-black tracking-tight whitespace-nowrap text-rose-600 no-underline transition-colors hover:bg-rose-500/20 dark:text-rose-300"
+      >
+        🗓 {t('when.nav')}
+      </a>
     </div>
 
     <div class="flex items-center gap-1.5">
       <div class="flex items-center gap-1 md:hidden">
+        <a
+          href={localePath('/when', locale)}
+          title={t('when.nav')}
+          class="flex size-8 items-center justify-center rounded-full bg-rose-500/10 text-sm no-underline hover:bg-rose-500/20"
+        >🗓</a>
         {seasonLinks.map((s) => (
           <a
             href={s.href}
