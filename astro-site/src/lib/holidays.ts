@@ -19,10 +19,22 @@ export interface Holiday {
   derived?: 'substitute' | 'bridge';
 }
 
-const WEEKDAY = ['일', '월', '화', '수', '목', '금', '토'] as const;
+/** 0 = 일요일. 주말 판정은 글자가 아니라 이 숫자로 한다 */
+export function weekdayIndexOf(date: string): number {
+  return new Date(`${date}T00:00:00`).getDay();
+}
 
-export function weekdayOf(date: string): string {
-  return WEEKDAY[new Date(`${date}T00:00:00`).getDay()];
+/* 요일 한 글자는 언어마다 다르다. 직접 들고 있으면 영어·일본어 표에
+   '월 화 수'가 그대로 나온다. Intl 의 짧은 요일이 세 언어 모두 맞다 */
+const WEEKDAY_FMT = new Map<string, Intl.DateTimeFormat>();
+
+export function weekdayOf(date: string, locale = 'ko'): string {
+  let fmt = WEEKDAY_FMT.get(locale);
+  if (!fmt) {
+    fmt = new Intl.DateTimeFormat(locale, { weekday: 'short', timeZone: 'UTC' });
+    WEEKDAY_FMT.set(locale, fmt);
+  }
+  return fmt.format(new Date(`${date}T00:00:00Z`));
 }
 
 const FIXED: Array<{ month: number; day: number; name: string; nameJa: string; nameEn: string }> = [
@@ -131,13 +143,18 @@ export function guideYear(today: Date = new Date()): number {
   return today.getMonth() >= 10 ? today.getFullYear() + 1 : today.getFullYear();
 }
 
+/* 구간 이름·설명·조언은 모두 화면 글자라 여기서 한국어로 들고 있으면
+   영어·일본어 공휴일 표에 '연말연시'가 그대로 나온다. 문구는 i18n 에 두고
+   여기서는 어느 문구를 쓸지와 거기 채울 값만 정한다. */
 export interface TravelPeriod {
-  name: string;
+  id: 'newYear' | 'goldenWeek' | 'obon' | 'silverWeek';
   range: string;
-  summary: string;
   /** 여행자에게 미치는 영향 */
   impact: 'high' | 'medium';
-  advice: string;
+  /** 그해 사정에 따라 말이 갈리는 구간이 있어 열쇠째로 넘긴다 */
+  summaryKey: string;
+  adviceKey: string;
+  vars: Record<string, string | number>;
 }
 
 const WEEKDAY_OFF = (date: string, holidays: Set<string>) => {
@@ -185,12 +202,12 @@ export function travelPeriodsOf(year: number): TravelPeriod[] {
   while (WEEKDAY_OFF(addDays(nyStart, -1), holidays)) nyStart = addDays(nyStart, -1);
   while (WEEKDAY_OFF(addDays(nyEnd, 1), holidays)) nyEnd = addDays(nyEnd, 1);
   periods.push({
-    name: '연말연시',
+    id: 'newYear',
     range: fmtRange(nyStart, nyEnd),
-    summary: '설날(1/1)을 낀 최대 명절 연휴. 귀성 이동이 집중된다.',
     impact: 'high',
-    advice:
-      '신칸센과 국내선이 가장 붐비는 시기입니다. 달력상 공휴일은 1/1 하나지만 관례적으로 12/29~1/3은 문을 닫는 개인 상점과 식당이 많으니 영업 여부를 미리 확인하세요. 반대로 신사·사찰은 하쓰모데로 붐빕니다.',
+    summaryKey: 'period.newYear.summary',
+    adviceKey: 'period.newYear.advice',
+    vars: {},
   });
 
   /* ── 골든위크 ── */
@@ -204,24 +221,23 @@ export function travelPeriodsOf(year: number): TravelPeriod[] {
       (h) => h.derived === 'substitute' && h.date >= gwRun.start && h.date <= gwRun.end
     );
     periods.push({
-      name: '골든위크',
+      id: 'goldenWeek',
       range: showaSeparate ? `${year}.4.29 · ${fmtRange(gwRun.start, gwRun.end)}` : fmtRange(gwRun.start, gwRun.end),
-      summary: `쇼와의 날(4/29)로 시작해 ${gwRun.days}일 연휴가 이어진다.`,
       impact: 'high',
-      advice: hasSubstitute
-        ? `${year}년은 연휴 중 공휴일이 일요일과 겹쳐 대체공휴일이 생기면서 쉬는 날이 늘었습니다. 항공·숙박 요금이 연중 최고 수준이니 두세 달 전 예약을 권합니다.`
-        : '항공·숙박 요금이 연중 최고 수준으로 오릅니다. 두세 달 전 예약을 권합니다.',
+      summaryKey: 'period.goldenWeek.summary',
+      adviceKey: hasSubstitute ? 'period.goldenWeek.adviceSubstitute' : 'period.goldenWeek.advice',
+      vars: { n: gwRun.days, year },
     });
   }
 
   /* ── 오봉 ── */
   periods.push({
-    name: '오봉',
+    id: 'obon',
     range: `${year}.8.13 ~ 8.16`,
-    summary: '법정 공휴일은 아니지만 대부분의 회사가 쉬는 최대 귀성 시즌.',
     impact: 'high',
-    advice:
-      '공휴일이 아니어서 달력에는 빨간 날이 없지만 실제로는 연중 가장 붐빕니다. 신칸센 지정석은 한 달 전 발매 직후 매진되는 구간이 많습니다.',
+    summaryKey: 'period.obon.summary',
+    adviceKey: 'period.obon.advice',
+    vars: {},
   });
 
   /* ── 실버위크 ── 요일이 맞아떨어지는 해에만 생긴다 */
@@ -232,14 +248,12 @@ export function travelPeriodsOf(year: number): TravelPeriod[] {
       (h) => h.derived === 'bridge' && h.date >= swRun.start && h.date <= swRun.end
     );
     periods.push({
-      name: '실버위크',
+      id: 'silverWeek',
       range: fmtRange(swRun.start, swRun.end),
-      summary: bridge
-        ? `경로의 날과 추분 사이 ${md(bridge.date)}에 국민의 휴일이 생겨 ${swRun.days}일 연휴.`
-        : `가을 공휴일이 이어져 ${swRun.days}일 연휴가 된다.`,
       impact: 'medium',
-      advice:
-        '이 연휴는 매년 생기지 않고 요일이 맞아떨어지는 해에만 나타납니다. 생기는 해에는 가을 초입 여행 수요가 몰립니다.',
+      summaryKey: bridge ? 'period.silverWeek.summaryBridge' : 'period.silverWeek.summary',
+      adviceKey: 'period.silverWeek.advice',
+      vars: { n: swRun.days, date: bridge ? md(bridge.date) : '' },
     });
   }
 

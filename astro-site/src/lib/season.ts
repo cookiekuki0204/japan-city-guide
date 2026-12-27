@@ -46,14 +46,8 @@ export const SEASON_META: Record<SeasonType, SeasonMeta> = {
 
 export const SEASON_TYPES = Object.keys(SEASON_META) as SeasonType[];
 
-/**
- * 절정 시기 3단계의 이름은 시즌마다 다르다.
- * 단풍에 '개화'라고 쓰면 틀리므로 시즌별로 따로 둔다.
- */
-export const PEAK_LABELS: Partial<Record<SeasonType, [string, string, string]>> = {
-  sakura: ['개화', '만개', '엔딩'],
-  koyo: ['물들기 시작', '절정', '낙엽'],
-};
+/* 절정 3단계의 이름은 i18n.ts 의 peak.<시즌>.<0|1|2> 로 옮겼다.
+   한국어만 들고 있으면 영어·일본어 화면에 그대로 새어 나간다 */
 
 export interface SeasonPeriod {
   /** 이 기간에 대표로 보여줄 시즌 */

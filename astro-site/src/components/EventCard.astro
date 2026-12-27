@@ -7,7 +7,7 @@ import { cycleNote, fixedDateNote, isMajorYear } from '../lib/event-cycle';
 import { guideYear } from '../lib/holidays';
 import { tr } from '../lib/content-i18n';
 import { mapsUrl } from '../lib/maps';
-import { DEFAULT_LOCALE } from '../lib/i18n';
+import { DEFAULT_LOCALE, useTranslations } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
 type Event = CollectionEntry<'seasonGuides'>['data']['events'][number];
@@ -21,6 +21,7 @@ interface Props {
 }
 
 const { event, accent, locale = DEFAULT_LOCALE, cityName } = Astro.props;
+const t = useTranslations(locale);
 
 const name = tr(event, locale, 'name');
 const dateLabel = tr(event, locale, 'dateLabel');
@@ -59,8 +60,8 @@ const hero = await resolveImage(event.image);
 const heroRemote = isRemote(event.image) ? event.image : null;
 
 const detailSections = [
-  { label: '관람 포인트', items: mapPlaces(event.bestSpots) },
-  { label: '먹거리', items: mapPlaces(event.food) },
+  { label: t('event.viewPoints'), items: mapPlaces(event.bestSpots) },
+  { label: t('event.food'), items: mapPlaces(event.food) },
 ].filter((s) => s.items.length > 0);
 ---
 
@@ -95,7 +96,7 @@ const detailSections = [
       )}
       {event.unescoHeritage && (
         <span class="rounded-full bg-amber-400/15 px-3 py-1 text-[11px] font-black text-amber-700 dark:text-amber-400">
-          🏛️ 유네스코 무형유산
+          🏛️ {t('event.unesco')}
         </span>
       )}
     </div>
@@ -148,14 +149,14 @@ const detailSections = [
 
     {crowd && (
       <div class="mt-5">
-        <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">혼잡도</p>
+        <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{t('event.crowd')}</p>
         <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{crowd}</p>
       </div>
     )}
 
     {tips.length > 0 && (
       <div class="mt-5">
-        <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">알아두면 좋은 팁</p>
+        <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{t('spot.tips')}</p>
         <ul class="mt-2 space-y-1.5">
           {tips.map((tip) => (
             <li class="flex gap-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">
@@ -191,13 +192,13 @@ const detailSections = [
       <div class="mt-6 grid gap-3 sm:grid-cols-2">
         {whatToWear && (
           <div class="rounded-xl border border-ink-200 px-4 py-3 dark:border-white/10">
-            <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">복장</p>
+            <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{t('event.wear')}</p>
             <p class="mt-1 text-xs leading-relaxed text-ink-600 dark:text-ink-300">{whatToWear}</p>
           </div>
         )}
         {budget && (
           <div class="rounded-xl border border-ink-200 px-4 py-3 dark:border-white/10">
-            <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">예산</p>
+            <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{t('event.budget')}</p>
             <p class="mt-1 text-xs leading-relaxed text-ink-600 dark:text-ink-300">{budget}</p>
           </div>
         )}
@@ -220,7 +221,7 @@ const detailSections = [
           class="shrink-0 text-xs font-black no-underline hover:underline"
           style={`color:${accent}`}
         >
-          공식 사이트 →
+          {t('event.official')}
         </a>
       )}
     </div>

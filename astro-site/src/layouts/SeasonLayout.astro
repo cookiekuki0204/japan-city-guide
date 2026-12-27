@@ -4,10 +4,11 @@ import SpotCard from '../components/SpotCard.astro';
 import EventCard from '../components/EventCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import type { CollectionEntry } from 'astro:content';
-import { SEASON_META, PEAK_LABELS } from '../lib/season';
+import { SEASON_META } from '../lib/season';
 import { guideYear } from '../lib/holidays';
 import { DEFAULT_LOCALE, cityName, localePath, seasonText, useTranslations } from '../lib/i18n';
 import { tr } from '../lib/content-i18n';
+import { seasonDate } from '../lib/season-date';
 import BloomStatus from '../components/BloomStatus.astro';
 import type { Locale } from '../lib/i18n';
 
@@ -28,14 +29,26 @@ const timelineNote = tr(guide.data, locale, 'timelineNote');
 const title = tr(guide.data, locale, 'title');
 
 const meta = SEASON_META[type];
-const peakLabels = PEAK_LABELS[type] ?? ['시작', '절정', '마무리'];
+
+/* 단계 이름은 화면 글자지 콘텐츠가 아니다. 콘텐츠의 label 은 한국어 원문이라
+   영어·일본어 화면에서는 사전 쪽을 쓰고, 사전에 없는 시즌만 원문으로 떨어진다.
+   t() 는 모르는 열쇠를 열쇠 그대로 돌려주므로 그걸로 있고 없고를 가른다 */
+const labelOf = (prefix: string, i: number, fallback: string) => {
+  const key = `${prefix}.${type}.${i}`;
+  const got = t(key);
+  return got === key ? fallback : got;
+};
+const peakLabels = [0, 1, 2].map((i) =>
+  labelOf('peak', i, t(`peak.default.${i}`))
+) as [string, string, string];
 
 const countLabel = events.length
   ? t('season.eventCount', { n: events.length })
   : t('season.spotCount', { n: spots.length });
+const seo = { year: guideYear(), city: cityLabel, season: seasonLabel };
 const description = events.length
-  ? `${guideYear()} ${city.data.name} ${meta.label} 완벽 가이드. 마쓰리·하나비 ${events.length}개 행사의 일정, 관람 포인트, 혼잡도까지.`
-  : `${guideYear()} ${city.data.name} ${meta.label} 완벽 가이드. 명소 ${spots.length}곳의 시기, 팁, 주변 카페·맛집까지.`;
+  ? t('seo.eventGuide', { ...seo, n: events.length })
+  : t('seo.spotGuide', { ...seo, n: spots.length });
 
 const TIER_LABEL = {
   best: t('tier.best'),
@@ -95,10 +108,13 @@ const jsonLd = {
 
     {timeline && timeline.length > 0 && (
       <div class="mt-10 grid grid-cols-3 gap-3">
-        {timeline.map((t) => (
-          <div class="rounded-2xl border border-ink-200 bg-white px-4 py-5 text-center dark:border-white/10 dark:bg-white/5">
-            <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{t.label}</p>
-            <p class="mt-1 text-2xl font-black tabular-nums" style={`color:${meta.accent}`}>{t.date}</p>
+        {/* 폰에서 3칸이면 한 칸이 70px 남짓이다. 줄바꿈을 막으면 'March 24'가
+            칸 밖으로 비어져 나가고, 그냥 두면 한국어가 '4월 7 / 일'처럼
+            낱말 가운데서 끊긴다. break-keep 으로 띄어쓰기에서만 끊는다 */}
+        {timeline.map((row, i) => (
+          <div class="rounded-2xl border border-ink-200 bg-white px-2 py-5 text-center sm:px-4 dark:border-white/10 dark:bg-white/5">
+            <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{labelOf('timeline', i, row.label)}</p>
+            <p class="mt-1 break-keep text-lg font-black tabular-nums sm:text-2xl" style={`color:${meta.accent}`}>{seasonDate(row.date, locale)}</p>
           </div>
         ))}
       </div>

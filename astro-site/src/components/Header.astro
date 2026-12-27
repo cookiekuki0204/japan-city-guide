@@ -28,10 +28,15 @@ const langLinks = LOCALES.map((l) => ({
 }));
 ---
 
+{/* 폰에서는 한 줄에 들어가지 않는다. 로고·시즌 아이콘 여섯·언어·테마를
+    375px 안에 밀어 넣다가 언어 단추와 테마 단추가 알약 밖으로 밀려나
+    아예 누를 수 없었다. 그래서 좁은 화면에서는 시즌 아이콘 줄만
+    `w-full` 로 접어 두 줄로 쓴다. 단추를 한 벌만 두어야 언어 메뉴의
+    id 가 겹치지 않으므로, 복제하지 않고 줄바꿈으로 푼다. */}
 <header class="sticky top-0 z-50 px-4 sm:px-6">
-  <nav class="mx-auto mt-4 flex max-w-6xl items-center justify-between gap-3 rounded-full border border-white/50 bg-white/70 px-4 py-2.5 shadow-sm backdrop-blur-md dark:border-white/10 dark:bg-ink-900/70">
+  <nav class="mx-auto mt-4 flex max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 rounded-3xl border border-white/50 bg-white/70 px-4 py-2.5 shadow-sm backdrop-blur-md md:flex-nowrap md:rounded-full dark:border-white/10 dark:bg-ink-900/70">
     <a href={localePath("/", locale)} class="flex shrink-0 items-center gap-2 no-underline">
-      <span class="text-lg font-black tracking-tight text-rose-500 uppercase">
+      <span class="text-base font-black tracking-tight text-rose-500 uppercase sm:text-lg">
         Japan City <span class="text-rose-600">Guide</span>
       </span>
     </a>
@@ -53,23 +58,25 @@ const langLinks = LOCALES.map((l) => ({
       </a>
     </div>
 
-    <div class="flex items-center gap-1.5">
-      <div class="flex items-center gap-1 md:hidden">
+    {/* 둘째 줄 — 좁은 화면에서만. order-last 로 언어·테마 뒤로 보낸다 */}
+    <div class="order-last flex w-full items-center justify-center gap-1 md:hidden">
+      <a
+        href={localePath('/when', locale)}
+        title={t('when.nav')}
+        class="flex size-8 items-center justify-center rounded-full bg-rose-500/10 text-sm no-underline hover:bg-rose-500/20"
+      >🗓</a>
+      {seasonLinks.map((s) => (
         <a
-          href={localePath('/when', locale)}
-          title={t('when.nav')}
-          class="flex size-8 items-center justify-center rounded-full bg-rose-500/10 text-sm no-underline hover:bg-rose-500/20"
-        >🗓</a>
-        {seasonLinks.map((s) => (
-          <a
-            href={s.href}
-            title={s.label}
-            class="flex size-8 items-center justify-center rounded-full text-sm no-underline hover:bg-rose-500/10"
-          >
-            {s.emoji}
-          </a>
-        ))}
-      </div>
+          href={s.href}
+          title={s.label}
+          class="flex size-8 items-center justify-center rounded-full text-sm no-underline hover:bg-rose-500/10"
+        >
+          {s.emoji}
+        </a>
+      ))}
+    </div>
+
+    <div class="flex items-center gap-1.5">
       <div class="relative" id="lang-switch">
         <button
           type="button"

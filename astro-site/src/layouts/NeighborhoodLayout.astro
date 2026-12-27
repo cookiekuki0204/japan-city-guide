@@ -24,14 +24,14 @@ const photos = (await Promise.all(gallery.map((g) => resolveImage(g)))).filter(B
 const cardImages = (await Promise.all(cards.map((c) => resolveImage(c)))).filter(Boolean);
 
 const eateries = [
-  { label: '카페', items: cafes },
-  { label: '맛집', items: restaurants },
+  { label: t('spot.cafes'), items: cafes },
+  { label: t('spot.restaurants'), items: restaurants },
 ].filter((g) => g.items.length > 0);
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: `${title} 여행 가이드`,
+  headline: t('nbhd.headline', { title }),
   description,
   about: { '@type': 'Place', name: title },
 };
@@ -182,7 +182,7 @@ const jsonLd = {
           {photos.map((photo, i) => (
             <Image
               src={photo!}
-              alt={`${title} 풍경 ${i + 1}`}
+              alt={t('nbhd.photoAlt', { title, n: i + 1 })}
               widths={[300, 600]}
               sizes="(min-width: 640px) 240px, 45vw"
               quality={65}
@@ -203,7 +203,7 @@ const jsonLd = {
           {cardImages.map((card, i) => (
             <Image
               src={card!}
-              alt={`${title} 카드 ${i + 1}`}
+              alt={t('nbhd.photoAlt', { title, n: i + 1 })}
               widths={[320, 640]}
               sizes="280px"
               quality={72}

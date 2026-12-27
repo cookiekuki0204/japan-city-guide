@@ -1,24 +1,50 @@
 ---
-import { DEFAULT_LOCALE, localePath, useTranslations } from '../lib/i18n';
+import { SEASON_META, SEASON_TYPES } from '../lib/season';
+import { DEFAULT_LOCALE, localePath, seasonText, useTranslations } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
 interface Props { locale?: Locale }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = useTranslations(locale);
 
-const links = [
-  { href: localePath('/holidays', locale), label: t('footer.holidays') },
+/* 공휴일은 About·Contact·Privacy 와 나란히 서 있었다. 그 셋은 사이트 안내문이고
+   공휴일은 읽으러 오는 가이드인데, 한 줄에 섞어 두니 법적 고지처럼 보였다.
+   게다가 공휴일로 가는 길은 사이트를 통틀어 여기 하나뿐이다. 둘을 갈라
+   가이드 쪽에 세운다. */
+const guideLinks = [
+  { href: localePath('/when', locale), label: `🗓 ${t('when.nav')}` },
+  { href: localePath('/holidays', locale), label: `📅 ${t('footer.holidays')}` },
+  ...SEASON_TYPES.map((type) => ({
+    href: localePath(`/${type}`, locale),
+    label: `${SEASON_META[type].emoji} ${seasonText(type, locale).label}`,
+  })),
+];
+
+const siteLinks = [
   { href: localePath('/about', locale), label: 'About' },
   { href: localePath('/contact', locale), label: 'Contact' },
   { href: localePath('/privacy', locale), label: 'Privacy' },
 ];
 ---
 
-<footer class="mt-24 border-t border-ink-200 px-6 py-10 dark:border-white/10">
-  <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 text-center text-sm text-ink-500 dark:text-ink-400 sm:flex-row sm:justify-between sm:text-left">
-    <p>&copy; {new Date().getFullYear()} Japan City Guide</p>
-    <nav class="flex flex-wrap justify-center gap-5">
-      {links.map((l) => <a href={l.href} class="no-underline hover:text-rose-500">{l.label}</a>)}
+<footer class="mt-24 border-t border-ink-200 px-6 py-10 text-ink-500 dark:border-white/10 dark:text-ink-400">
+  <div class="mx-auto max-w-6xl">
+    <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{t('footer.guide')}</p>
+    <nav class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold">
+      {guideLinks.map((l) => (
+        <a href={l.href} class="whitespace-nowrap no-underline hover:text-rose-500">{l.label}</a>
+      ))}
     </nav>
+
+    <div
+      class="mt-8 flex flex-col items-center gap-3 border-t border-ink-200 pt-6 text-xs dark:border-white/10 sm:flex-row sm:justify-between"
+    >
+      <p>&copy; {new Date().getFullYear()} Japan City Guide</p>
+      <nav class="flex flex-wrap justify-center gap-5">
+        {siteLinks.map((l) => (
+          <a href={l.href} class="no-underline hover:text-rose-500">{l.label}</a>
+        ))}
+      </nav>
+    </div>
   </div>
 </footer>

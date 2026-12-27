@@ -3,9 +3,10 @@ import { Image } from 'astro:assets';
 import { resolveImage, isRemote } from '../lib/images';
 import type { CollectionEntry } from 'astro:content';
 import { tr } from '../lib/content-i18n';
+import { seasonDate } from '../lib/season-date';
 import { mapsUrl } from '../lib/maps';
 import PhotoCredit from './PhotoCredit.astro';
-import { DEFAULT_LOCALE } from '../lib/i18n';
+import { DEFAULT_LOCALE, useTranslations } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
 type Spot = CollectionEntry<'seasonGuides'>['data']['spots'][number];
@@ -21,6 +22,8 @@ interface Props {
 }
 
 const { spot, cityName, accent, peakLabels, locale = DEFAULT_LOCALE } = Astro.props;
+/* 아래 템플릿의 map 이 t 를 쓰고 있어 번역 함수는 tx 로 받는다 */
+const tx = useTranslations(locale);
 
 /* 번역이 있으면 그걸, 없으면 한국어 원문을 쓴다 */
 const name = tr(spot, locale, 'name');
@@ -97,7 +100,7 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
       )}
       {crowd && (
         <span class="rounded-full bg-ink-100 px-3 py-1 text-[11px] font-black text-ink-500 dark:bg-white/10 dark:text-ink-400">
-          혼잡도 {crowd}
+          {tx('spot.crowd', { v: crowd })}
         </span>
       )}
     </div>
@@ -121,10 +124,10 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
           { label: peakLabels[0], date: spot.bloom.start },
           { label: peakLabels[1], date: spot.bloom.peak },
           { label: peakLabels[2], date: spot.bloom.end },
-        ].map((t) => (
+        ].map((row) => (
           <div class="rounded-xl bg-ink-50 px-3 py-2.5 text-center dark:bg-white/5">
-            <p class="text-[10px] font-black uppercase tracking-wider text-ink-400">{t.label}</p>
-            <p class="mt-0.5 text-sm font-black" style={`color:${accent}`}>{t.date}</p>
+            <p class="text-[10px] font-black uppercase tracking-wider text-ink-400">{row.label}</p>
+            <p class="mt-0.5 text-sm font-black" style={`color:${accent}`}>{seasonDate(row.date, locale)}</p>
           </div>
         ))}
       </div>
@@ -151,7 +154,7 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
 
     {spot.attractions.length > 0 && (
       <div class="mt-6">
-        <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">주변 볼거리</p>
+        <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{tx('spot.nearby')}</p>
         <div class="mt-2 grid gap-2 sm:grid-cols-3">
           {attractions.map((a) => {
             const thumb = a.thumb;
@@ -186,8 +189,8 @@ const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, loca
     {(spot.cafes.length > 0 || spot.restaurants.length > 0) && (
       <div class="mt-6 grid gap-5 sm:grid-cols-2">
         {[
-          { title: '카페', items: cafes },
-          { title: '맛집', items: restaurants },
+          { title: tx('spot.cafes'), items: cafes },
+          { title: tx('spot.restaurants'), items: restaurants },
         ].filter((g) => g.items.length > 0).map((group) => (
           <div>
             <p class="text-[11px] font-black uppercase tracking-wider text-ink-400">{group.title}</p>
