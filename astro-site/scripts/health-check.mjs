@@ -248,6 +248,18 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   const ads = fs.readFileSync(path.join(ROOT, 'src/lib/ads.ts'), 'utf8');
   const empty = [...ads.matchAll(/^\s*(\w+):\s*''/gm)].map((m) => m[1]);
   if (empty.length) add('info', '광고', `슬롯 ID가 비어 광고가 나가지 않는 위치 ${empty.length}곳`, empty);
+
+  /* ads.txt 가 없으면 AdSense 관리 화면에 '수익 손실 위험' 경고가 뜬다.
+     화면은 멀쩡해 보이므로 눈으로는 알 수 없다 — 그래서 여기서 본다 */
+  const pub = /ADSENSE_CLIENT\s*=\s*'ca-(pub-\d+)'/.exec(ads)?.[1];
+  const adsTxtPath = path.join(ROOT, 'public/ads.txt');
+  if (!fs.existsSync(adsTxtPath)) {
+    add('error', '광고', 'public/ads.txt 가 없습니다',
+      ['AdSense 가 "수익 손실 위험"으로 경고하고 일부 구매자가 입찰하지 않습니다.']);
+  } else if (pub && !fs.readFileSync(adsTxtPath, 'utf8').includes(pub)) {
+    add('error', '광고', `ads.txt 에 퍼블리셔 ID(${pub})가 없습니다`,
+      ['ads.ts 의 ADSENSE_CLIENT 와 ads.txt 가 어긋났습니다.']);
+  }
 }
 
 /* ── 6. 춘분·추분 표가 몇 년 남았는지 ────────────────────── */
