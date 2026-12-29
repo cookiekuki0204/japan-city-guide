@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SeasonHero from '../components/SeasonHero.astro';
 import AdSlot from '../components/AdSlot.astro';
+import { tr } from '../lib/content-i18n';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { guideYear } from '../lib/holidays';
@@ -36,7 +37,7 @@ const cityCards = await Promise.all(
       id: city.id,
       name: cityName(city.id, locale, city.data.name),
       nameJa: city.data.nameJa,
-      description: city.data.description,
+      description: tr(city.data, locale, 'description'),
       emoji: city.data.emoji,
       photo,
     };

@@ -10,11 +10,26 @@
     "신주쿠에서 지하철로 두 정거장인데도 관광객이 몰리지 않아, 도쿄 도심에서 느긋하게 걷기 좋은 몇 안 되는 곳입니다."
   ],
   "facts": [
-    { "label": "Access", "value": "신주쿠 2분" },
-    { "label": "Station", "value": "가구라자카역" },
-    { "label": "Vibe", "value": "에도 감성" },
-    { "label": "Best", "value": "주말 오후" },
-    { "label": "Spots", "value": "7곳" }
+    {
+      "label": "Access",
+      "value": "신주쿠 2분"
+    },
+    {
+      "label": "Station",
+      "value": "가구라자카역"
+    },
+    {
+      "label": "Vibe",
+      "value": "에도 감성"
+    },
+    {
+      "label": "Best",
+      "value": "주말 오후"
+    },
+    {
+      "label": "Spots",
+      "value": "7곳"
+    }
   ],
   "route": [
     {
@@ -65,5 +80,147 @@
     "images/kagurazaka/7.jpg",
     "images/kagurazaka/8.jpg",
     "images/kagurazaka/9.jpg"
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Kagurazaka",
+      "description": "A hybrid neighbourhood where French restaurants sit alongside Japanese tradition — Edo-era cobbled alleys and modern architecture within the same block.",
+      "intro": [
+        "Kagurazaka began as an Edo-period entertainment quarter and is now home to a French community — a neighbourhood with a character all its own, even by Tokyo standards. Step one pace off the main street and the cobbled alleys begin, with ryotei and bistros standing side by side.",
+        "The hill gives the place two faces. Lower down there is the bustle of the shopping street; up in the alleys it is quiet enough to hear your own footsteps. The way to enjoy this neighbourhood is to turn deliberately into the side streets rather than navigate to a destination.",
+        "It is two subway stops from Shinjuku and yet the crowds never arrive, which makes it one of the few places in central Tokyo where you can walk at your own pace."
+      ],
+      "facts": [
+        {
+          "label": "Access",
+          "value": "Two minutes from Shinjuku"
+        },
+        {
+          "label": "Station",
+          "value": "Kagurazaka Station"
+        },
+        {
+          "label": "Vibe",
+          "value": "The feel of Edo"
+        },
+        {
+          "label": "Best",
+          "value": "Weekend afternoons"
+        },
+        {
+          "label": "Spots",
+          "value": "7 places"
+        }
+      ],
+      "route": [
+        {
+          "name": "Kagurazaka Station",
+          "description": "The start of the walk, on the Tozai subway line",
+          "time": "14:00",
+          "badge": "Start"
+        },
+        {
+          "name": "LA KAGU",
+          "description": "A select store in a converted warehouse — fashion, books and a café in one building",
+          "time": "14:05"
+        },
+        {
+          "name": "Akagi Shrine",
+          "description": "Designed by Kengo Kuma, a shrine where modern architecture and tradition sit together",
+          "time": "14:40"
+        },
+        {
+          "name": "Hyogo Yokocho",
+          "description": "A former geisha street where the Edo-period alleys survive intact",
+          "time": "15:05"
+        },
+        {
+          "name": "Kinozen",
+          "description": "A long-established house opened in 1948. Its matcha bavarois is the thing to order",
+          "time": "15:30"
+        },
+        {
+          "name": "400℃ PIZZA TOKYO",
+          "description": "A Michelin-listed pizzeria. Reservation only",
+          "time": "16:05"
+        },
+        {
+          "name": "Canal Cafe",
+          "description": "A terrace café looking onto the moat of Edo Castle",
+          "time": "17:10",
+          "badge": "End"
+        }
+      ]
+    },
+    "ja": {
+      "title": "神楽坂",
+      "description": "フレンチレストランと日本の伝統が共存する街。江戸時代からの石畳の路地とモダンな建築が、同じ一画に並んでいます。",
+      "intro": [
+        "神楽坂は江戸時代の花街から始まり、いまではフランス人コミュニティが根づいた、東京でも際立って個性のある街です。大通りから一歩入れば石畳の細い路地が続き、その中に料亭とビストロが並んで立っています。",
+        "坂を境に、上と下で違う顔をしています。下のほうは商店街の活気が、上の路地は足音が聞こえるほどの静けさがあります。地図で目的地を探すよりも、あえて路地に入ってみるほうが、この街の楽しみ方です。",
+        "新宿から地下鉄で二駅でありながら観光客が押し寄せず、東京の都心でゆっくり歩ける数少ない場所です。"
+      ],
+      "facts": [
+        {
+          "label": "アクセス",
+          "value": "新宿から2分"
+        },
+        {
+          "label": "駅",
+          "value": "神楽坂駅"
+        },
+        {
+          "label": "雰囲気",
+          "value": "江戸の趣"
+        },
+        {
+          "label": "ベスト",
+          "value": "週末の午後"
+        },
+        {
+          "label": "スポット",
+          "value": "7か所"
+        }
+      ],
+      "route": [
+        {
+          "name": "神楽坂駅",
+          "description": "散歩の出発点。地下鉄東西線を利用します",
+          "time": "14:00",
+          "badge": "出発"
+        },
+        {
+          "name": "ラ カグ",
+          "description": "倉庫を改装した複合セレクトショップ。ファッションと本とカフェが一つの建物に",
+          "time": "14:05"
+        },
+        {
+          "name": "赤城神社",
+          "description": "隈研吾の設計。モダンな建築と伝統が共存する神社",
+          "time": "14:40"
+        },
+        {
+          "name": "兵庫横丁",
+          "description": "江戸時代の路地がそのまま残る、かつての芸者町",
+          "time": "15:05"
+        },
+        {
+          "name": "紀の善",
+          "description": "1948年に開いた老舗。抹茶ババロアが看板メニューです",
+          "time": "15:30"
+        },
+        {
+          "name": "400℃ ピッツァ トウキョウ",
+          "description": "ミシュランに名を連ねたピッツェリア。完全予約制",
+          "time": "16:05"
+        },
+        {
+          "name": "カナルカフェ",
+          "description": "江戸城の外堀を望むテラスカフェ",
+          "time": "17:10",
+          "badge": "終点"
+        }
+      ]
+    }
+  }
 }

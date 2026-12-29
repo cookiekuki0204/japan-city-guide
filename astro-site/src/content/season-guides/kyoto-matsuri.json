@@ -36,13 +36,33 @@
       "bestSpots": [
         {
           "name": "가모가와 강변 (鴨川河川敷)",
-          "description": "교토 특유의 납량(더위를 식히는) 분위기 속에서 불꽃을 즐기는 포인트. 강변에 돗자리를 깔고 기다리는 교토 로컬 스타일이 독특해요."
+          "description": "교토 특유의 납량(더위를 식히는) 분위기 속에서 불꽃을 즐기는 포인트. 강변에 돗자리를 깔고 기다리는 교토 로컬 스타일이 독특해요.",
+          "i18n": {
+            "en": {
+              "name": "The Kamo River bank",
+              "description": "A spot for watching fireworks in the cool-of-the-evening atmosphere Kyoto does so well. Spreading out a mat on the bank and waiting is the local way here."
+            },
+            "ja": {
+              "name": "鴨川の河川敷",
+              "description": "京都らしい納涼の雰囲気の中で花火を楽しむポイント。河川敷に茣蓙を敷いて待つ京都のローカルなスタイルが独特です。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "가모가와 납량 요리",
-          "description": "기온 가모가와 강변 레스토랑의 납량 테라스 자리(유카座)를 미리 예약하면 식사와 불꽃을 동시에 즐길 수 있어요."
+          "description": "기온 가모가와 강변 레스토랑의 납량 테라스 자리(유카座)를 미리 예약하면 식사와 불꽃을 동시에 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Kamogawa yuka dining",
+              "description": "Book a yuka terrace seat at one of the Gion riverside restaurants in advance and you can have dinner and the fireworks at once."
+            },
+            "ja": {
+              "name": "鴨川の納涼床",
+              "description": "祇園の鴨川沿いのレストランの納涼床を事前に予約すれば、食事と花火を同時に楽しめます。"
+            }
+          }
         }
       ],
       "nameJa": "鴨川納涼花火",
@@ -69,7 +89,13 @@
           "whatToWear": "July summer clothes. Yukata suits the setting.",
           "budget": "Free to watch. Riverside terrace restaurants ¥5,000–15,000 per person.",
           "venueName": "Kamo riverbank",
-          "venueAccess": "Gion-Shijo Station, Sanjo Station"
+          "venueAccess": "Gion-Shijo Station, Sanjo Station",
+          "tags": [
+            "Cool of the evening",
+            "Kamo River",
+            "Small scale",
+            "Gion"
+          ]
         },
         "ja": {
           "name": "鴨川納涼花火",
@@ -89,7 +115,13 @@
           "whatToWear": "7月の夏服で。浴衣が景色によく合います。",
           "budget": "観覧無料。納涼床のお店は一人5,000〜15,000円。",
           "venueName": "鴨川河川敷",
-          "venueAccess": "祇園四条駅、三条駅"
+          "venueAccess": "祇園四条駅、三条駅",
+          "tags": [
+            "納涼",
+            "鴨川",
+            "小規模",
+            "祇園"
+          ]
         }
       },
       "image": "images/kamogawa_summer.jpg",
@@ -132,13 +164,33 @@
       "bestSpots": [
         {
           "name": "요도가와 강변 (淀川河川敷)",
-          "description": "교토와 오사카 경계를 흐르는 요도가와 강변에서 즐기는 불꽃. 드넓은 제방이 자연 관람 스탠드가 돼요."
+          "description": "교토와 오사카 경계를 흐르는 요도가와 강변에서 즐기는 불꽃. 드넓은 제방이 자연 관람 스탠드가 돼요.",
+          "i18n": {
+            "en": {
+              "name": "The Yodo River bank",
+              "description": "Fireworks seen from the Yodo River, which runs along the boundary between Kyoto and Osaka. The broad embankment makes a natural grandstand."
+            },
+            "ja": {
+              "name": "淀川の河川敷",
+              "description": "京都と大阪の境を流れる淀川の河川敷で楽しむ花火。広々とした堤防が自然の観覧スタンドになります。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "강변 포장마차",
-          "description": "야키소바·야키토리 등 여름 마츠리 정석 먹거리가 있어요."
+          "description": "야키소바·야키토리 등 여름 마츠리 정석 먹거리가 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Riverside stalls",
+              "description": "Yakisoba, yakitori and the rest of the summer festival standards."
+            },
+            "ja": {
+              "name": "河川敷の屋台",
+              "description": "焼きそばや焼き鳥など、夏祭りの定番の味が並びます。"
+            }
+          }
         }
       ],
       "nameJa": "淀川納涼花火（京都南部）",
@@ -165,7 +217,13 @@
           "whatToWear": "Late July to August summer clothes. There is a breeze off the river, so bring a light layer.",
           "budget": "Free to watch.",
           "venueName": "Yodo riverbank (southern Kyoto)",
-          "venueAccess": "Yodo Station (Keihan Main Line)"
+          "venueAccess": "Yodo Station (Keihan Main Line)",
+          "tags": [
+            "Yodo",
+            "Small scale",
+            "Local fireworks",
+            "South Kyoto"
+          ]
         },
         "ja": {
           "name": "淀川納涼花火（京都南部）",
@@ -185,7 +243,13 @@
           "whatToWear": "7月下旬から8月の夏服で。川風があるので薄い羽織ものがあると安心です。",
           "budget": "観覧無料。",
           "venueName": "淀地区河川敷（京都府南部）",
-          "venueAccess": "淀駅（京阪本線）"
+          "venueAccess": "淀駅（京阪本線）",
+          "tags": [
+            "淀",
+            "小規模",
+            "ローカル花火",
+            "京都南部"
+          ]
         }
       },
       "image": "images/yodogawa_hanabi_kyoto.jpg",
@@ -230,29 +294,89 @@
       "bestSpots": [
         {
           "name": "야마보코 순행 (山鉾巡行) 메인 루트 — 시조·가라스마 교차로",
-          "description": "7/17·24에 열리는 야마보코 순행 코스의 하이라이트. 3층 높이 거대 수레가 교차로를 꺾는 '쓰지마와시(辻廻し)' 장면이 압권이에요. 이른 아침부터 자리 경쟁이 치열해요."
+          "description": "7/17·24에 열리는 야마보코 순행 코스의 하이라이트. 3층 높이 거대 수레가 교차로를 꺾는 '쓰지마와시(辻廻し)' 장면이 압권이에요. 이른 아침부터 자리 경쟁이 치열해요.",
+          "i18n": {
+            "en": {
+              "name": "The Yamaboko procession route — the Shijo–Karasuma crossing",
+              "description": "The highlight of the procession route on 17 and 24 July. Tsujimawashi — swinging the three-storey floats around the corner — is the great set piece. Competition for a place starts early in the morning."
+            },
+            "ja": {
+              "name": "山鉾巡行のメインコース — 四条・烏丸交差点",
+              "description": "7月17日・24日に行われる山鉾巡行のハイライト。3階建ての高さの巨大な山鉾が交差点を曲がる「辻廻し」の場面は圧巻です。早朝から場所取りの競争が激しくなります。"
+            }
+          }
         },
         {
           "name": "요이야마 (宵山, 7/14~16·21~23) 거리",
-          "description": "수레가 등불을 밝히고 사람들이 몰려드는 밤 축제. 낮보다 덜 덥고 분위기가 독특해요. 구경하며 걷는 것만으로도 충분히 즐거워요."
+          "description": "수레가 등불을 밝히고 사람들이 몰려드는 밤 축제. 낮보다 덜 덥고 분위기가 독특해요. 구경하며 걷는 것만으로도 충분히 즐거워요.",
+          "i18n": {
+            "en": {
+              "name": "The Yoiyama streets (14–16 and 21–23 July)",
+              "description": "The night festival, with the floats lit by lanterns and crowds filling the streets. Cooler than the daytime, and quite its own thing — simply walking and looking is enough."
+            },
+            "ja": {
+              "name": "宵山（7月14〜16日・21〜23日）の通り",
+              "description": "山鉾に提灯が灯り、人が集まる夜の祭り。昼より暑さがやわらぎ、雰囲気も独特です。歩いて眺めるだけでも十分に楽しめます。"
+            }
+          }
         },
         {
           "name": "야사카 신사 (八坂神社) 경내",
-          "description": "마츠리의 중심 신사. 7월 내내 행사가 열려요. 관광 혼잡도가 낮은 아침 일찍 방문을 추천해요."
+          "description": "마츠리의 중심 신사. 7월 내내 행사가 열려요. 관광 혼잡도가 낮은 아침 일찍 방문을 추천해요.",
+          "i18n": {
+            "en": {
+              "name": "Yasaka Shrine grounds",
+              "description": "The shrine at the heart of the festival, with events running right through July. Best visited early in the morning, when the crowds are thinner."
+            },
+            "ja": {
+              "name": "八坂神社 境内",
+              "description": "祭りの中心となる神社。7月の間ずっと行事が続きます。観光の混雑が少ない早朝の訪問がおすすめです。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "교토 마츠리 도시락 (마츠리 벤토)",
-          "description": "기온 마츠리 기간 교토 백화점·노포에서 한정 판매하는 도시락. 고급 교토 요리를 야외에서 즐길 수 있어요."
+          "description": "기온 마츠리 기간 교토 백화점·노포에서 한정 판매하는 도시락. 고급 교토 요리를 야외에서 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Gion Matsuri bento",
+              "description": "Bento sold only during Gion Matsuri at Kyoto’s department stores and long-established restaurants — refined Kyoto cooking you can eat outdoors."
+            },
+            "ja": {
+              "name": "祇園祭の祭り弁当",
+              "description": "祇園祭の期間中、京都の百貨店や老舗で限定販売される弁当。上質な京料理を屋外で楽しめます。"
+            }
+          }
         },
         {
           "name": "니시키 시장 (錦市場) 꼬치 거리",
-          "description": "기온 인근 니시키 시장에서 두부 꼬치·새우 꼬치 등 교토 스타일 포장 음식 투어를 추천."
+          "description": "기온 인근 니시키 시장에서 두부 꼬치·새우 꼬치 등 교토 스타일 포장 음식 투어를 추천.",
+          "i18n": {
+            "en": {
+              "name": "Nishiki Market skewers",
+              "description": "Nishiki Market, near Gion, is good for a walking tour of Kyoto-style street food — tofu skewers, prawn skewers and more."
+            },
+            "ja": {
+              "name": "錦市場の串もの",
+              "description": "祇園近くの錦市場で、豆腐の串や海老の串など京都らしい食べ歩きをどうぞ。"
+            }
+          }
         },
         {
           "name": "빙수 (가키코리)",
-          "description": "교토식 말차·유자 시럽 빙수를 기온 인근 카페에서 꼭 먹어보세요."
+          "description": "교토식 말차·유자 시럽 빙수를 기온 인근 카페에서 꼭 먹어보세요.",
+          "i18n": {
+            "en": {
+              "name": "Kakigori shaved ice",
+              "description": "Kyoto-style shaved ice with matcha or yuzu syrup, at a café near Gion."
+            },
+            "ja": {
+              "name": "かき氷",
+              "description": "京都らしい抹茶や柚子シロップのかき氷を、祇園近くのカフェでぜひ。"
+            }
+          }
         }
       ],
       "nameJa": "祇園祭",
@@ -284,7 +408,13 @@
           "whatToWear": "Yukata suits the Yoiyama evenings, but for the daytime procession technical clothing for the heat is wiser.",
           "budget": "Free to watch. Paid grandstand seats ¥2,000–4,000.",
           "venueName": "Yasaka Shrine & central Kyoto",
-          "venueAccess": "Gion-Shijo Station, 5 min walk"
+          "venueAccess": "Gion-Shijo Station, 5 min walk",
+          "tags": [
+            "Three Great Festivals of Japan",
+            "UNESCO",
+            "Yamaboko",
+            "Gion"
+          ]
         },
         "ja": {
           "name": "祇園祭",
@@ -307,7 +437,13 @@
           "whatToWear": "宵山の夜は浴衣がよく似合いますが、昼の巡行観覧は暑さ対策の機能性素材のほうが安全です。",
           "budget": "観覧無料。有料観覧席は2,000〜4,000円。",
           "venueName": "八坂神社・京都市内中心部",
-          "venueAccess": "祇園四条駅 徒歩5分"
+          "venueAccess": "祇園四条駅 徒歩5分",
+          "tags": [
+            "日本三大祭",
+            "ユネスコ",
+            "山鉾",
+            "祇園"
+          ]
         }
       },
       "image": "images/gion_matsuri.jpg",
@@ -351,17 +487,47 @@
       "bestSpots": [
         {
           "name": "시모가모 신사 미타라시이케 (御手洗池)",
-          "description": "행사의 핵심인 미타라시이케 연못. 신사 발원 냉수에 발을 담그고 촛불을 손에 들고 걷는 '아시츠케 신지(足つけ神事)'. 교토에서 가장 직접 체험할 수 있는 여름 의식이에요."
+          "description": "행사의 핵심인 미타라시이케 연못. 신사 발원 냉수에 발을 담그고 촛불을 손에 들고 걷는 '아시츠케 신지(足つけ神事)'. 교토에서 가장 직접 체험할 수 있는 여름 의식이에요.",
+          "i18n": {
+            "en": {
+              "name": "Mitarashi Pond at Shimogamo Shrine",
+              "description": "The pond at the centre of the rite. In Ashitsuke Shinji you wade into the shrine’s cold spring water carrying a candle — the summer ritual in Kyoto you can most directly take part in yourself."
+            },
+            "ja": {
+              "name": "下鴨神社 御手洗池",
+              "description": "行事の核心となる御手洗池。神社の湧き水に足を浸し、ろうそくを手に歩く「足つけ神事」。京都で最も直接体験できる夏の神事です。"
+            }
+          }
         },
         {
           "name": "타다스노모리 (糺の森) 숲길",
-          "description": "시모가모 신사로 이어지는 고대 원시림 길. 여름에도 그늘이 짙고 기온이 낮아 산책 자체가 피서가 돼요."
+          "description": "시모가모 신사로 이어지는 고대 원시림 길. 여름에도 그늘이 짙고 기온이 낮아 산책 자체가 피서가 돼요.",
+          "i18n": {
+            "en": {
+              "name": "The Tadasu-no-Mori woodland path",
+              "description": "The ancient primeval forest path leading to Shimogamo Shrine. Deep shade and lower temperatures even in summer make the walk itself a way to escape the heat."
+            },
+            "ja": {
+              "name": "糺の森の森の道",
+              "description": "下鴨神社へ続く古代からの原生林の道。夏でも木陰が濃く気温が低いため、歩くこと自体が避暑になります。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "미타라시 경단 (みたらし団子)",
-          "description": "미타라시 다이사이의 발상지로 알려진 시모가모 신사 근처 '가자리야'의 경단은 직접 구워 달콤 짭조름한 소스를 발라주는 원조 스타일."
+          "description": "미타라시 다이사이의 발상지로 알려진 시모가모 신사 근처 '가자리야'의 경단은 직접 구워 달콤 짭조름한 소스를 발라주는 원조 스타일.",
+          "i18n": {
+            "en": {
+              "name": "Mitarashi dango",
+              "description": "Kazariya, near Shimogamo Shrine — said to be where mitarashi dango began — grills them to order and brushes on the sweet-salty sauce, the original way."
+            },
+            "ja": {
+              "name": "みたらし団子",
+              "description": "みたらし団子の発祥地とされる下鴨神社近くの「加茂みたらし茶屋」の団子は、その場で焼いて甘辛いたれを塗る元祖のスタイルです。"
+            }
+          }
         }
       ],
       "nameJa": "みたらし大祭",
@@ -392,7 +558,13 @@
           "whatToWear": "You will be stepping into water, so sandals or shoes you can slip off are essential.",
           "budget": "Free to enter the shrine. The wading rite costs ¥300.",
           "venueName": "Shimogamo Shrine",
-          "venueAccess": "Demachiyanagi Station, 10 min walk"
+          "venueAccess": "Demachiyanagi Station, 10 min walk",
+          "tags": [
+            "Mitarashi",
+            "Pond",
+            "Warding off ill fortune",
+            "Shimogamo"
+          ]
         },
         "ja": {
           "name": "みたらし祭",
@@ -414,7 +586,13 @@
           "whatToWear": "池に足を入れる行事なので、サンダルか脱ぎやすい靴が欠かせません。",
           "budget": "境内の参拝は無料。足つけ神事の初穂料は300円。",
           "venueName": "下鴨神社（賀茂御祖神社）",
-          "venueAccess": "出町柳駅 徒歩10分"
+          "venueAccess": "出町柳駅 徒歩10分",
+          "tags": [
+            "御手洗",
+            "池",
+            "厄除け",
+            "下鴨"
+          ]
         }
       },
       "image": "images/mitarashi_matsuri.jpg",
@@ -458,21 +636,61 @@
       "bestSpots": [
         {
           "name": "우지가와 (宇治川) 강변 제방",
-          "description": "JR·게이한 우지역에서 도보 10분 거리의 강변. 넓은 제방에서 여유있게 자리를 잡고 불꽃을 즐길 수 있어요."
+          "description": "JR·게이한 우지역에서 도보 10분 거리의 강변. 넓은 제방에서 여유있게 자리를 잡고 불꽃을 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The Uji River embankment",
+              "description": "The riverside is ten minutes on foot from JR or Keihan Uji Station. The wide embankment leaves room to settle in and watch at your ease."
+            },
+            "ja": {
+              "name": "宇治川の堤防",
+              "description": "JR・京阪の宇治駅から徒歩10分の川沿い。広い堤防でゆったりと場所を取って花火を楽しめます。"
+            }
+          }
         },
         {
           "name": "우지바시 다리 주변",
-          "description": "유네스코 세계유산 우지카미 신사·뵤도인 근처로 역사적 배경과 어우러지는 불꽃 감상 포인트."
+          "description": "유네스코 세계유산 우지카미 신사·뵤도인 근처로 역사적 배경과 어우러지는 불꽃 감상 포인트.",
+          "i18n": {
+            "en": {
+              "name": "Around Uji Bridge",
+              "description": "Close to the UNESCO World Heritage sites of Ujigami Shrine and Byodo-in — fireworks against a historic backdrop."
+            },
+            "ja": {
+              "name": "宇治橋 周辺",
+              "description": "ユネスコ世界遺産の宇治上神社や平等院の近くで、歴史的な背景とともに花火を眺めるポイント。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "우지 말차 아이스크림",
-          "description": "우지역 근처 말차 전문점에서 파는 진한 말차 소프트크림은 꼭 먹어봐야 해요."
+          "description": "우지역 근처 말차 전문점에서 파는 진한 말차 소프트크림은 꼭 먹어봐야 해요.",
+          "i18n": {
+            "en": {
+              "name": "Uji matcha ice cream",
+              "description": "The deeply flavoured matcha soft serve at the specialist shops near Uji Station is not to be missed."
+            },
+            "ja": {
+              "name": "宇治抹茶のアイスクリーム",
+              "description": "宇治駅近くの抹茶専門店で売られる濃厚な抹茶ソフトクリームは必食です。"
+            }
+          }
         },
         {
           "name": "포장마차",
-          "description": "강변에 야키소바·가키고리 등 포장마차가 늘어서요."
+          "description": "강변에 야키소바·가키고리 등 포장마차가 늘어서요.",
+          "i18n": {
+            "en": {
+              "name": "Food stalls",
+              "description": "Yakisoba, kakigori and the rest line the riverbank."
+            },
+            "ja": {
+              "name": "屋台",
+              "description": "河川敷に焼きそばやかき氷などの屋台が並びます。"
+            }
+          }
         }
       ],
       "nameJa": "宇治川花火大会",
@@ -502,7 +720,13 @@
           "budget": "Free to watch.",
           "venueName": "Uji riverbank (Uji, Kyoto)",
           "venueAccess": "Uji Station (JR Nara Line / Keihan Uji Line)",
-          "scale": "5,000 shells"
+          "scale": "5,000 shells",
+          "tags": [
+            "Uji River",
+            "World Heritage",
+            "5,000 shells",
+            "South Kyoto"
+          ]
         },
         "ja": {
           "name": "宇治川花火大会",
@@ -524,7 +748,13 @@
           "budget": "観覧無料。",
           "venueName": "宇治川河川敷（京都府宇治市）",
           "venueAccess": "宇治駅（JR奈良線・京阪宇治線）",
-          "scale": "5,000発"
+          "scale": "5,000発",
+          "tags": [
+            "宇治川",
+            "世界遺産",
+            "5000発",
+            "京都南部"
+          ]
         }
       },
       "image": "images/ujigawa_hanabi.jpg",
@@ -569,25 +799,75 @@
       "bestSpots": [
         {
           "name": "가모가와 강변 (鴨川河川敷)",
-          "description": "기온 인근 가모가와 강변에서 '大' 자를 비롯한 여러 오쿠리비를 동시에 볼 수 있어요. 강변 전체가 돗자리를 깔고 기다리는 사람들로 가득해요."
+          "description": "기온 인근 가모가와 강변에서 '大' 자를 비롯한 여러 오쿠리비를 동시에 볼 수 있어요. 강변 전체가 돗자리를 깔고 기다리는 사람들로 가득해요.",
+          "i18n": {
+            "en": {
+              "name": "The Kamo River bank",
+              "description": "From the Kamo River bank near Gion you can see several of the okuribi fires at once, the great 大 character among them. The whole bank fills with people waiting on mats."
+            },
+            "ja": {
+              "name": "鴨川の河川敷",
+              "description": "祇園近くの鴨川の河川敷からは「大」の字をはじめ複数の送り火を同時に見られます。河川敷一帯が茣蓙を敷いて待つ人で埋まります。"
+            }
+          }
         },
         {
           "name": "히에이잔 산록 료칸·호텔",
-          "description": "특정 방향에서만 볼 수 있는 오쿠리비가 있어요. 모든 글자를 보려면 여러 포인트를 이동해야 하므로, 료칸 옥상이나 호텔 뷰 레스토랑 예약이 효율적이에요."
+          "description": "특정 방향에서만 볼 수 있는 오쿠리비가 있어요. 모든 글자를 보려면 여러 포인트를 이동해야 하므로, 료칸 옥상이나 호텔 뷰 레스토랑 예약이 효율적이에요.",
+          "i18n": {
+            "en": {
+              "name": "Ryokan and hotels on the slopes of Hieizan",
+              "description": "Some of the fires can only be seen from particular directions, so seeing every character means moving between vantage points. Booking a ryokan rooftop or a hotel restaurant with a view is the efficient answer."
+            },
+            "ja": {
+              "name": "比叡山麓の旅館・ホテル",
+              "description": "特定の方角からしか見られない送り火があります。すべての字を見るには複数のポイントを移動する必要があるため、旅館の屋上やホテルの眺めのよいレストランの予約が効率的です。"
+            }
+          }
         },
         {
           "name": "기타야마·기누카케노미치 언덕",
-          "description": "'妙法' 오쿠리비를 가장 가까이서 볼 수 있는 포인트. 오후부터 자리 경쟁이 시작돼요."
+          "description": "'妙法' 오쿠리비를 가장 가까이서 볼 수 있는 포인트. 오후부터 자리 경쟁이 시작돼요.",
+          "i18n": {
+            "en": {
+              "name": "The Kitayama and Kinukake-no-michi hills",
+              "description": "The closest view of the 妙法 fires. Competition for places begins in the afternoon."
+            },
+            "ja": {
+              "name": "北山・きぬかけの路の丘",
+              "description": "「妙法」の送り火を最も近くで見られるポイント。午後から場所取りが始まります。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "오쿠리비 도시락",
-          "description": "교토 노포 요리집에서 한정 제공하는 오쿠리비 관람용 도시락. 사전 예약이 필요해요."
+          "description": "교토 노포 요리집에서 한정 제공하는 오쿠리비 관람용 도시락. 사전 예약이 필요해요.",
+          "i18n": {
+            "en": {
+              "name": "Okuribi viewing bento",
+              "description": "Kyoto’s long-established restaurants offer limited bento for watching the fires. Order in advance."
+            },
+            "ja": {
+              "name": "送り火の観覧弁当",
+              "description": "京都の老舗料理店が送り火の観覧用に限定で用意する弁当。事前の予約が必要です。"
+            }
+          }
         },
         {
           "name": "가모가와 강변 포장마차",
-          "description": "여름 기간 가모가와 강변에서 음식 트럭·포장마차가 운영돼요. 맥주·야키토리를 들고 강변에 자리 잡으세요."
+          "description": "여름 기간 가모가와 강변에서 음식 트럭·포장마차가 운영돼요. 맥주·야키토리를 들고 강변에 자리 잡으세요.",
+          "i18n": {
+            "en": {
+              "name": "Kamo River stalls",
+              "description": "Food trucks and stalls run along the Kamo River through the summer. Take a beer and some yakitori and find a place on the bank."
+            },
+            "ja": {
+              "name": "鴨川の河川敷の屋台",
+              "description": "夏の間、鴨川の河川敷ではフードトラックや屋台が営業します。ビールと焼き鳥を手に河川敷に腰を下ろしてください。"
+            }
+          }
         }
       ],
       "nameJa": "大文字五山送り火",
@@ -619,7 +899,13 @@
           "whatToWear": "August nights in Kyoto are still hot. Light fabrics and a fan. Yukata is fine for watching.",
           "budget": "Free to watch. Restaurant and hotel rooftop packages from about ¥5,000 per person.",
           "venueName": "Five mountains around Kyoto (Higashiyama and others)",
-          "venueAccess": "Viewed from the Kamo riverbank, Kyoto Tower and elsewhere"
+          "venueAccess": "Viewed from the Kamo riverbank, Kyoto Tower and elsewhere",
+          "tags": [
+            "Obon",
+            "Daimonji",
+            "Five mountains",
+            "Sending off the spirits"
+          ]
         },
         "ja": {
           "name": "五山送り火",
@@ -642,7 +928,13 @@
           "whatToWear": "8月の京都は夜も暑さが残ります。薄い生地の夏服と扇子を。浴衣での観覧も問題ありません。",
           "budget": "観覧無料。眺めのよいレストランやホテル屋上のプランは一人5,000円ほどから。",
           "venueName": "京都市内五山（東山ほか）",
-          "venueAccess": "鴨川沿い、京都タワーなどから観賞"
+          "venueAccess": "鴨川沿い、京都タワーなどから観賞",
+          "tags": [
+            "お盆",
+            "大文字",
+            "五山",
+            "送り火"
+          ]
         }
       },
       "image": "images/gozan_okuribi.jpg",

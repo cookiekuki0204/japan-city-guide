@@ -50,6 +50,11 @@
             "Glühwein and sausages from German-style wooden huts",
             "Held at Tenjin and Hakata Station at once, so both are easy to reach",
             "A great tree and lights fill the whole plaza"
+          ],
+          "tags": [
+            "Christmas market",
+            "Tenjin",
+            "Hakata Station"
           ]
         },
         "ja": {
@@ -66,6 +71,11 @@
             "ドイツ風の木造小屋でグリューワインとソーセージを売ります",
             "天神と博多駅の二か所で同時に開かれ、行きやすい場所です",
             "大きなクリスマスツリーと照明が広場全体を満たします"
+          ],
+          "tags": [
+            "クリスマスマーケット",
+            "天神",
+            "博多駅"
           ]
         }
       },
@@ -118,6 +128,11 @@
           "highlights": [
             "The facades of the old harbour buildings are lit, turning the street into a stage",
             "It can be seen together with the night view over the Kanmon Strait"
+          ],
+          "tags": [
+            "Mojiko",
+            "Retro",
+            "Kitakyushu"
           ]
         },
         "ja": {
@@ -132,6 +147,11 @@
           "highlights": [
             "古い港の建物の外壁を照らし、通り全体が舞台になります",
             "関門海峡の夜景とあわせて眺められます"
+          ],
+          "tags": [
+            "門司港",
+            "レトロ",
+            "北九州"
           ]
         }
       },
@@ -188,6 +208,11 @@
             "In the dark, worshippers exchange carved wooden uso (bullfinches) with one another",
             "The idea is to trade away the past year’s falsehoods and bad luck",
             "Onisube, which follows, is counted among Japan’s three great fire festivals"
+          ],
+          "tags": [
+            "Dazaifu",
+            "Traditional rite",
+            "New Year"
           ]
         },
         "ja": {
@@ -204,6 +229,11 @@
             "暗がりのなか、参拝者どうしが木彫りの鷽を取り替えます",
             "前の年の偽りと厄を替えて落とす、という意味をもつ行事です",
             "続いて行われる鬼すべは、日本三大火祭のひとつに数えられます"
+          ],
+          "tags": [
+            "太宰府",
+            "伝統行事",
+            "正月"
           ]
         }
       },

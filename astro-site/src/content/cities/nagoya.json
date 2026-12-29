@@ -5,5 +5,15 @@
   "region": "chubu",
   "emoji": "🏯",
   "color": "#d97706",
-  "description": "3영걸의 도시. 아쓰타 마쓰리와 나고야성이 살아있는 역사 도시"
+  "description": "3영걸의 도시. 아쓰타 마쓰리와 나고야성이 살아있는 역사 도시",
+  "i18n": {
+    "en": {
+      "name": "Nagoya",
+      "description": "City of the three unifiers — history still alive in Atsuta Matsuri and Nagoya Castle"
+    },
+    "ja": {
+      "name": "名古屋",
+      "description": "三英傑の街。熱田まつりと名古屋城に歴史が息づく"
+    }
+  }
 }

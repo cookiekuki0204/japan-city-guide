@@ -38,17 +38,47 @@
       "bestSpots": [
         {
           "name": "쇼만인 (勝鬘院) 경내",
-          "description": "아이젠 마츠리의 본거지. 경내를 가득 채운 등롱과 참배객의 모습이 독특한 분위기를 연출해요. 입구의 커다란 아이젠 사루보보(붉은 원숭이 인형) 장식이 포토스팟."
+          "description": "아이젠 마츠리의 본거지. 경내를 가득 채운 등롱과 참배객의 모습이 독특한 분위기를 연출해요. 입구의 커다란 아이젠 사루보보(붉은 원숭이 인형) 장식이 포토스팟.",
+          "i18n": {
+            "en": {
+              "name": "Shomanin temple grounds",
+              "description": "The home of Aizen Matsuri. Lanterns fill the grounds and worshippers crowd in, which gives the place a character all its own. The big red Aizen monkey figure at the entrance is the photograph everyone takes."
+            },
+            "ja": {
+              "name": "勝鬘院 境内",
+              "description": "愛染まつりの本拠地。境内を埋める提灯と参拝客の姿が独特の雰囲気をつくります。入口の大きな愛染さるぼぼの飾りが撮影スポットです。"
+            }
+          }
         },
         {
           "name": "신사 앞 포장마차 거리",
-          "description": "쇼만인으로 향하는 길목에 포장마차가 늘어서요. 참배 전후로 여유롭게 즐기기 좋아요."
+          "description": "쇼만인으로 향하는 길목에 포장마차가 늘어서요. 참배 전후로 여유롭게 즐기기 좋아요.",
+          "i18n": {
+            "en": {
+              "name": "The stall street before the temple",
+              "description": "Stalls line the approach to Shomanin. A good place to linger before or after paying your respects."
+            },
+            "ja": {
+              "name": "寺の前の屋台通り",
+              "description": "勝鬘院へ向かう参道に屋台が並びます。参拝の前後にゆっくり楽しめます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "마쓰리 포장마차 정식 코스",
-          "description": "야키토리·타코야키·초코 바나나 등 일본 여름 마츠리 포장마차 음식을 한자리에서 즐길 수 있어요."
+          "description": "야키토리·타코야키·초코 바나나 등 일본 여름 마츠리 포장마차 음식을 한자리에서 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The full festival stall line-up",
+              "description": "Yakitori, takoyaki, chocolate bananas — the whole Japanese summer festival repertoire in one place."
+            },
+            "ja": {
+              "name": "祭りの屋台の定番",
+              "description": "焼き鳥、たこ焼き、チョコバナナなど、日本の夏祭りの屋台の味が一堂に揃います。"
+            }
+          }
         }
       ],
       "nameJa": "愛染まつり",
@@ -79,7 +109,13 @@
           "whatToWear": "Plenty of worshippers, so yukata fits in naturally. Late June and early July in Osaka combine rain and heat — choose light fabric.",
           "budget": "Free to enter. Charms and votive plaques ¥500–1,000.",
           "venueName": "Shomanin (Aizendo)",
-          "venueAccess": "Shitennoji-mae Yuhigaoka Station, 2 min walk"
+          "venueAccess": "Shitennoji-mae Yuhigaoka Station, 2 min walk",
+          "tags": [
+            "Prayers for love",
+            "Aizen",
+            "Yukata",
+            "Ornate treasure boat"
+          ]
         },
         "ja": {
           "name": "愛染まつり",
@@ -102,7 +138,13 @@
           "whatToWear": "参拝の方が多く、浴衣でも自然です。6月末から7月初めの大阪は梅雨と暑さが重なるので、薄い生地をおすすめします。",
           "budget": "入場無料。お守り・絵馬などは500〜1,000円台。",
           "venueName": "勝鬘院（愛染堂）",
-          "venueAccess": "四天王寺前夕陽ヶ丘駅 徒歩2分"
+          "venueAccess": "四天王寺前夕陽ヶ丘駅 徒歩2分",
+          "tags": [
+            "恋愛祈願",
+            "愛染",
+            "浴衣",
+            "宝恵駕籠"
+          ]
         }
       },
       "image": "images/aizen_matsuri.jpg",
@@ -145,17 +187,47 @@
       "bestSpots": [
         {
           "name": "오카와강 (大川) 강변",
-          "description": "텐만구 마츠리 선상 행렬과 불꽃을 동시에 즐길 수 있는 최고의 자리. 7/25 오후 4시 이전에 자리 확보를 추천해요."
+          "description": "텐만구 마츠리 선상 행렬과 불꽃을 동시에 즐길 수 있는 최고의 자리. 7/25 오후 4시 이전에 자리 확보를 추천해요.",
+          "i18n": {
+            "en": {
+              "name": "The Okawa riverbank",
+              "description": "The best place to take in the Tenmangu boat procession and the fireworks at once. Claim your spot before 4pm on the 25th."
+            },
+            "ja": {
+              "name": "大川の河川敷",
+              "description": "天満宮の船渡御と花火を同時に楽しめる最高の場所。7月25日の午後4時より前に場所を取ることをおすすめします。"
+            }
+          }
         },
         {
           "name": "텐마바시역 인근 강변",
-          "description": "지하철 텐마바시역에서 바로 이어지는 강변으로 접근성이 좋아요."
+          "description": "지하철 텐마바시역에서 바로 이어지는 강변으로 접근성이 좋아요.",
+          "i18n": {
+            "en": {
+              "name": "The riverside by Temmabashi Station",
+              "description": "The riverside leads directly out of Temmabashi subway station, which makes it easy to reach."
+            },
+            "ja": {
+              "name": "天満橋駅近くの川沿い",
+              "description": "地下鉄の天満橋駅からそのままつながる川沿いで、アクセスが良好です。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "텐마 포장마차 거리 음식",
-          "description": "야키토리·꼬치·오사카식 타코야키 등이 강변 포장마차에 가득해요."
+          "description": "야키토리·꼬치·오사카식 타코야키 등이 강변 포장마차에 가득해요.",
+          "i18n": {
+            "en": {
+              "name": "Tenma stall street food",
+              "description": "Yakitori, skewers and Osaka-style takoyaki fill the riverside stalls."
+            },
+            "ja": {
+              "name": "天満の屋台通りの食べもの",
+              "description": "焼き鳥や串もの、大阪流のたこ焼きなどが河川敷の屋台に並びます。"
+            }
+          }
         }
       ],
       "nameJa": "天神祭奉納花火",
@@ -185,7 +257,13 @@
           "budget": "Free to watch. Pleasure boats in the tens of thousands of yen. Street food ¥500–1,000.",
           "venueName": "Okawa river near Temmabashi",
           "venueAccess": "Temmabashi Station, 5 min walk",
-          "scale": "5,000 shells"
+          "scale": "5,000 shells",
+          "tags": [
+            "Dedicatory fireworks",
+            "Reflected on the river",
+            "Viewed from boats",
+            "Tenjin Matsuri"
+          ]
         },
         "ja": {
           "name": "天神祭奉納花火",
@@ -206,7 +284,13 @@
           "budget": "観覧無料。遊覧船は数万円。屋台は500〜1,000円。",
           "venueName": "大川 天満橋付近",
           "venueAccess": "天満橋駅 徒歩5分",
-          "scale": "5,000発"
+          "scale": "5,000発",
+          "tags": [
+            "奉納花火",
+            "川面の反射",
+            "船上観覧",
+            "天神祭"
+          ]
         }
       },
       "image": "images/tenjin_hanabi.jpg",
@@ -251,29 +335,89 @@
       "bestSpots": [
         {
           "name": "오카와강 (大川) 선착장 일대",
-          "description": "후나토교 행렬(선상 행렬)을 강변에서 볼 수 있는 최고의 명당. 강 위에서 펼쳐지는 행렬은 다른 마츠리에서는 볼 수 없는 텐진 마츠리만의 광경이에요."
+          "description": "후나토교 행렬(선상 행렬)을 강변에서 볼 수 있는 최고의 명당. 강 위에서 펼쳐지는 행렬은 다른 마츠리에서는 볼 수 없는 텐진 마츠리만의 광경이에요.",
+          "i18n": {
+            "en": {
+              "name": "The Okawa landing area",
+              "description": "The prime position for watching the Funatogyo boat procession from the bank. A procession held on the water is Tenjin Matsuri’s alone — no other festival offers it."
+            },
+            "ja": {
+              "name": "大川の船着き場一帯",
+              "description": "船渡御を河川敷から見られる絶好の場所。川の上で繰り広げられる行列は、他の祭りでは見られない天神祭ならではの光景です。"
+            }
+          }
         },
         {
           "name": "텐마바시 다리 (天満橋)",
-          "description": "행렬 선박이 지나가는 것을 정면에서 볼 수 있는 포인트. 다리 위에 사람이 많이 몰리므로 이른 시간에 자리 확보 필요."
+          "description": "행렬 선박이 지나가는 것을 정면에서 볼 수 있는 포인트. 다리 위에 사람이 많이 몰리므로 이른 시간에 자리 확보 필요.",
+          "i18n": {
+            "en": {
+              "name": "Temmabashi Bridge",
+              "description": "A spot that puts you face-on to the passing boats. The bridge gets very crowded, so arrive early."
+            },
+            "ja": {
+              "name": "天満橋",
+              "description": "行列の船が通るのを正面から見られるポイント。橋の上は大変混み合うので、早い時間に場所を確保する必要があります。"
+            }
+          }
         },
         {
           "name": "오사카 텐만구 (大阪天満宮) 경내",
-          "description": "마츠리의 출발지. 7/25 오전에 열리는 신사 의식은 비교적 한산하게 볼 수 있어요."
+          "description": "마츠리의 출발지. 7/25 오전에 열리는 신사 의식은 비교적 한산하게 볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Osaka Tenmangu grounds",
+              "description": "Where the festival begins. The shrine rites on the morning of the 25th can be watched in relative calm."
+            },
+            "ja": {
+              "name": "大阪天満宮 境内",
+              "description": "祭りの出発地。7月25日の午前に行われる神事は、比較的空いた中で見られます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "타코야키 (たこ焼き)",
-          "description": "오사카 마츠리 포장마차의 왕. 원조 오사카 스타일로 꼭 먹어봐야 해요."
+          "description": "오사카 마츠리 포장마차의 왕. 원조 오사카 스타일로 꼭 먹어봐야 해요.",
+          "i18n": {
+            "en": {
+              "name": "Takoyaki",
+              "description": "King of the Osaka festival stalls. The original Osaka style has to be tried."
+            },
+            "ja": {
+              "name": "たこ焼き",
+              "description": "大阪の祭りの屋台の王様。元祖の大阪スタイルをぜひ味わってください。"
+            }
+          }
         },
         {
           "name": "오코노미야키 포장마차",
-          "description": "마츠리 기간 강변에 임시 포장마차가 늘어서요."
+          "description": "마츠리 기간 강변에 임시 포장마차가 늘어서요.",
+          "i18n": {
+            "en": {
+              "name": "Okonomiyaki stalls",
+              "description": "Temporary stalls line the riverbank during the festival."
+            },
+            "ja": {
+              "name": "お好み焼きの屋台",
+              "description": "祭りの期間中、河川敷に臨時の屋台が並びます。"
+            }
+          }
         },
         {
           "name": "텐마 포장마차 거리",
-          "description": "텐마바시 주변 상설 포장마차 거리. 마츠리 기간 더욱 활기차고 메뉴도 풍성해요."
+          "description": "텐마바시 주변 상설 포장마차 거리. 마츠리 기간 더욱 활기차고 메뉴도 풍성해요.",
+          "i18n": {
+            "en": {
+              "name": "Tenma stall street",
+              "description": "The permanent stall street around Temmabashi, livelier than ever during the festival and with more on offer."
+            },
+            "ja": {
+              "name": "天満の屋台通り",
+              "description": "天満橋周辺の常設の屋台通り。祭りの期間はいっそう活気づき、メニューも豊富になります。"
+            }
+          }
         }
       ],
       "nameJa": "天神祭",
@@ -305,7 +449,13 @@
           "whatToWear": "Late July in Osaka is extremely hot and humid. If you wear yukata, choose a quick-drying fabric. The riverside stays warm into the evening.",
           "budget": "Free to attend. Boat viewing tickets ¥10,000–30,000 depending on the vessel. Street food from ¥500.",
           "venueName": "Osaka Tenmangu & the Okawa",
-          "venueAccess": "Minami-morimachi Station, 5 min walk"
+          "venueAccess": "Minami-morimachi Station, 5 min walk",
+          "tags": [
+            "Three Great Festivals of Japan",
+            "Land procession",
+            "Boat procession",
+            "Tenmangu"
+          ]
         },
         "ja": {
           "name": "天神祭",
@@ -328,7 +478,13 @@
           "whatToWear": "7月末の大阪はきわめて蒸し暑くなります。浴衣なら吸湿速乾の生地を。川沿いも夕方まで暑さが残ります。",
           "budget": "入場無料。船上観覧チケットは10,000〜30,000円（船の等級による）。屋台は500円ほどから。",
           "venueName": "大阪天満宮・大川",
-          "venueAccess": "南森町駅 徒歩5分"
+          "venueAccess": "南森町駅 徒歩5分",
+          "tags": [
+            "日本三大祭",
+            "陸渡御",
+            "船渡御",
+            "天満宮"
+          ]
         }
       },
       "image": "images/tenjin_matsuri.jpg",
@@ -372,17 +528,47 @@
       "bestSpots": [
         {
           "name": "요도가와 강변 제방 (淀川河川敷)",
-          "description": "드넓은 강변 제방이 천연 관람 스탠드가 돼요. 자리가 넓어서 돗자리 펼치기도 좋고, 스미다가와보다 비교적 여유있게 즐길 수 있어요."
+          "description": "드넓은 강변 제방이 천연 관람 스탠드가 돼요. 자리가 넓어서 돗자리 펼치기도 좋고, 스미다가와보다 비교적 여유있게 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The Yodo River embankment",
+              "description": "The broad embankment makes a natural grandstand. There is room enough to spread a mat, and it is less pressed than Sumidagawa."
+            },
+            "ja": {
+              "name": "淀川の河川敷の堤防",
+              "description": "広々とした堤防が天然の観覧スタンドになります。場所が広いので茣蓙も敷きやすく、隅田川より比較的ゆったり楽しめます。"
+            }
+          }
         },
         {
           "name": "주소혼마치역·미나토마치역 인근 강변",
-          "description": "지하철 접근이 쉬운 관람 포인트. 다양한 각도에서 즐길 수 있어요."
+          "description": "지하철 접근이 쉬운 관람 포인트. 다양한 각도에서 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The riverside near Juso-honmachi and Minatomachi stations",
+              "description": "Easy to reach by subway, and the fireworks can be enjoyed from a variety of angles."
+            },
+            "ja": {
+              "name": "十三本町駅・湊町駅近くの川沿い",
+              "description": "地下鉄で行きやすい観覧ポイント。さまざまな角度から楽しめます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "강변 포장마차",
-          "description": "요도가와 강변 포장마차 거리가 불꽃 날 폭발적으로 늘어요."
+          "description": "요도가와 강변 포장마차 거리가 불꽃 날 폭발적으로 늘어요.",
+          "i18n": {
+            "en": {
+              "name": "Riverside stalls",
+              "description": "The stall street along the Yodo River multiplies on the night of the fireworks."
+            },
+            "ja": {
+              "name": "河川敷の屋台",
+              "description": "淀川の河川敷の屋台通りは、花火の日には爆発的に軒数が増えます。"
+            }
+          }
         }
       ],
       "nameJa": "なにわ淀川花火大会",
@@ -412,7 +598,13 @@
           "budget": "Free to watch. Some paid seating available.",
           "venueName": "Yodogawa riverbank, Shin-Kitano",
           "venueAccess": "Hankyu Juso Station, 15 min walk",
-          "scale": "10,000 shells"
+          "scale": "10,000 shells",
+          "tags": [
+            "Niagara",
+            "Yodo River",
+            "Waterfall fireworks",
+            "10,000 shells"
+          ]
         },
         "ja": {
           "name": "なにわ淀川花火大会",
@@ -434,7 +626,13 @@
           "budget": "観覧無料。一部に有料観覧席あり。",
           "venueName": "淀川河川敷 新北野地区",
           "venueAccess": "阪急十三駅 徒歩15分",
-          "scale": "1万発"
+          "scale": "1万発",
+          "tags": [
+            "ナイアガラ",
+            "淀川",
+            "滝型花火",
+            "1万発"
+          ]
         }
       },
       "image": "images/naniwa_yodogawa_hanabi.jpg",
@@ -478,17 +676,47 @@
       "bestSpots": [
         {
           "name": "PL 교단 (富田林市) 전용 회장",
-          "description": "12만 발이 1시간 만에 터지는 압도적인 스케일. 4km 상공까지 올라가는 불꽃은 오사카 시내에서도 보일 정도예요."
+          "description": "12만 발이 1시간 만에 터지는 압도적인 스케일. 4km 상공까지 올라가는 불꽃은 오사카 시내에서도 보일 정도예요.",
+          "i18n": {
+            "en": {
+              "name": "The PL grounds at Tondabayashi",
+              "description": "An overwhelming scale: 120,000 shells in a single hour. Shells rising to 4km are visible from central Osaka."
+            },
+            "ja": {
+              "name": "PL教団（富田林市）の専用会場",
+              "description": "12万発が1時間で打ち上がる圧倒的なスケール。上空4kmまで上がる花火は大阪市内からも見えるほどです。"
+            }
+          }
         },
         {
           "name": "도미타바야시 시내 높은 곳",
-          "description": "PL 회장 입장이 어려울 경우 시내 높은 지점에서도 원경으로 충분히 감상할 수 있어요."
+          "description": "PL 회장 입장이 어려울 경우 시내 높은 지점에서도 원경으로 충분히 감상할 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "High ground in central Tondabayashi",
+              "description": "If getting into the PL grounds proves difficult, high ground in town gives a perfectly good distant view."
+            },
+            "ja": {
+              "name": "富田林市街の高台",
+              "description": "PL会場への入場が難しい場合でも、市街の高い場所から遠景で十分に鑑賞できます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "도미타바야시 인근 편의점·포장마차",
-          "description": "현장 포장마차 외에 편의점 도시락과 음료를 미리 준비해 원경 감상 자리에서 즐기는 것을 추천."
+          "description": "현장 포장마차 외에 편의점 도시락과 음료를 미리 준비해 원경 감상 자리에서 즐기는 것을 추천.",
+          "i18n": {
+            "en": {
+              "name": "Convenience stores and stalls around Tondabayashi",
+              "description": "Besides the stalls on site, it is worth picking up a convenience-store bento and drinks beforehand to take to your distant viewing spot."
+            },
+            "ja": {
+              "name": "富田林周辺のコンビニ・屋台",
+              "description": "現地の屋台のほかに、コンビニの弁当や飲み物をあらかじめ用意して遠景の観覧場所で楽しむのがおすすめです。"
+            }
+          }
         }
       ],
       "nameJa": "PL花火芸術",
@@ -518,7 +746,13 @@
           "budget": "Free to watch from a distance. Budget only for food and drink nearby.",
           "venueName": "Near PL headquarters (Tondabayashi)",
           "venueAccess": "Kaminoike Station (Kintetsu Nagano Line)",
-          "scale": "120,000 shells · 60 min"
+          "scale": "120,000 shells · 60 min",
+          "tags": [
+            "Largest in Japan",
+            "120,000 shells",
+            "PL",
+            "Tondabayashi"
+          ]
         },
         "ja": {
           "name": "PL花火芸術",
@@ -540,7 +774,13 @@
           "budget": "遠景からの観覧は無料。近くでの飲食の予算だけご用意ください。",
           "venueName": "PL教団本部周辺（富田林市）",
           "venueAccess": "神前駅（近鉄長野線）",
-          "scale": "12万発・60分"
+          "scale": "12万発・60分",
+          "tags": [
+            "日本最大",
+            "12万発",
+            "PL教団",
+            "富田林"
+          ]
         }
       },
       "image": "images/pl_hanabi.jpg",
@@ -584,21 +824,61 @@
       "bestSpots": [
         {
           "name": "기시와다성 주변 메인 루트",
-          "description": "단지리(수레)가 고속으로 코너를 도는 '야리마와시(やりまわし)' 장면의 최고 포인트. 수레가 굉음을 내며 방향을 전환하는 순간은 숨이 막혀요."
+          "description": "단지리(수레)가 고속으로 코너를 도는 '야리마와시(やりまわし)' 장면의 최고 포인트. 수레가 굉음을 내며 방향을 전환하는 순간은 숨이 막혀요.",
+          "i18n": {
+            "en": {
+              "name": "The main route around Kishiwada Castle",
+              "description": "The best place for yarimawashi — the danjiri floats taking corners at speed. The moment a float roars round and changes direction takes your breath away."
+            },
+            "ja": {
+              "name": "岸和田城周辺のメインコース",
+              "description": "だんじりが高速で角を曲がる「やりまわし」の最高のポイント。地響きとともに方向を変える瞬間は息をのみます。"
+            }
+          }
         },
         {
           "name": "기시와다역 앞 광장",
-          "description": "각 동네 단지리가 집결하는 출발·도착 포인트. 단지리를 가장 가까이서 볼 수 있는 기회예요."
+          "description": "각 동네 단지리가 집결하는 출발·도착 포인트. 단지리를 가장 가까이서 볼 수 있는 기회예요.",
+          "i18n": {
+            "en": {
+              "name": "The plaza in front of Kishiwada Station",
+              "description": "Where the danjiri from each neighbourhood gather to set off and return — the closest look you will get at them."
+            },
+            "ja": {
+              "name": "岸和田駅前広場",
+              "description": "各町のだんじりが集まる出発・到着のポイント。だんじりを最も間近に見られる機会です。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "기시와다 명물 도리메시 (鳥めし)",
-          "description": "기시와다 지역 닭고기 도시락. 마츠리 기간 주변 가게에서 한정 판매해요."
+          "description": "기시와다 지역 닭고기 도시락. 마츠리 기간 주변 가게에서 한정 판매해요.",
+          "i18n": {
+            "en": {
+              "name": "Kishiwada torimeshi",
+              "description": "A local chicken-and-rice bento, sold in limited numbers at nearby shops during the festival."
+            },
+            "ja": {
+              "name": "岸和田名物の鳥めし",
+              "description": "岸和田の鶏肉の弁当。祭りの期間、周辺の店で限定販売されます。"
+            }
+          }
         },
         {
           "name": "포장마차 음식 전반",
-          "description": "야키이카·야키토리·초코 바나나 등 전형적인 마츠리 먹거리가 가득해요."
+          "description": "야키이카·야키토리·초코 바나나 등 전형적인 마츠리 먹거리가 가득해요.",
+          "i18n": {
+            "en": {
+              "name": "Festival stall food generally",
+              "description": "Grilled squid, yakitori, chocolate bananas — all the usual festival fare."
+            },
+            "ja": {
+              "name": "屋台の食べもの全般",
+              "description": "焼きいか、焼き鳥、チョコバナナなど、祭りらしい食べものが揃います。"
+            }
+          }
         }
       ],
       "nameJa": "岸和田だんじり祭",
@@ -629,7 +909,13 @@
           "whatToWear": "September in Osaka is still hot. Light clothes you can move in. Things can fly near the running route.",
           "budget": "Free to attend. Paid seating available in the low thousands of yen. Street food ¥500–1,000.",
           "venueName": "Throughout Kishiwada city",
-          "venueAccess": "Kishiwada Station (Nankai Main Line)"
+          "venueAccess": "Kishiwada Station (Nankai Main Line)",
+          "tags": [
+            "Danjiri",
+            "Yarimawashi",
+            "Floats",
+            "400 years"
+          ]
         },
         "ja": {
           "name": "岸和田だんじり祭",
@@ -651,7 +937,13 @@
           "whatToWear": "9月でも大阪はまだ暑く、軽くて動きやすい服装をおすすめします。地車が走る区間の近くでは物が飛ぶことがあります。",
           "budget": "入場無料。有料指定席あり（数千円台）。屋台は500〜1,000円。",
           "venueName": "岸和田市内一円",
-          "venueAccess": "岸和田駅（南海本線）"
+          "venueAccess": "岸和田駅（南海本線）",
+          "tags": [
+            "だんじり",
+            "やりまわし",
+            "地車",
+            "400年の歴史"
+          ]
         }
       },
       "image": "images/kishiwada_danjiri.jpg",

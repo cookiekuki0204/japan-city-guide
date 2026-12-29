@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 import { resolveImage } from '../lib/images';
 import type { CollectionEntry } from 'astro:content';
 import { DEFAULT_LOCALE, localePath, useTranslations } from '../lib/i18n';
+import { tr } from '../lib/content-i18n';
 import type { Locale } from '../lib/i18n';
 
 interface Props {
@@ -14,10 +15,18 @@ interface Props {
 
 const { entry, cityName, locale = DEFAULT_LOCALE } = Astro.props;
 const t = useTranslations(locale);
-const {
-  title, nameJa, nameEn, description, intro,
-  heroImage, facts, route, seasons, cafes, restaurants, gallery, cards,
-} = entry.data;
+const { nameJa, nameEn, heroImage, gallery, cards } = entry.data;
+
+/* 동네 글은 제목부터 코스 설명까지 전부 번역 대상이다. 한 꼭지만
+   빼놓으면 영어 화면에서 그 줄만 한국어로 남아 눈에 걸린다 */
+const title = tr(entry.data, locale, 'title');
+const description = tr(entry.data, locale, 'description');
+const intro = tr(entry.data, locale, 'intro');
+const facts = tr(entry.data, locale, 'facts');
+const route = tr(entry.data, locale, 'route');
+const seasons = tr(entry.data, locale, 'seasons');
+const cafes = tr(entry.data, locale, 'cafes');
+const restaurants = tr(entry.data, locale, 'restaurants');
 
 const hero = await resolveImage(heroImage);
 const photos = (await Promise.all(gallery.map((g) => resolveImage(g)))).filter(Boolean);

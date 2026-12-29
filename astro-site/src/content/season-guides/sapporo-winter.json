@@ -56,7 +56,12 @@
             "The Tsudome site is hands-on — snow slides and the like — which suits children"
           ],
           "scale": "Large",
-          "crowd": "Very busy throughout. The sculptures are lit only after dark, so the evening is the most crowded; mornings are better for unhurried photographs."
+          "crowd": "Very busy throughout. The sculptures are lit only after dark, so the evening is the most crowded; mornings are better for unhurried photographs.",
+          "tags": [
+            "Snow sculptures",
+            "Odori Park",
+            "Sapporo’s own"
+          ]
         },
         "ja": {
           "name": "さっぽろ雪まつり",
@@ -75,7 +80,12 @@
             "つどーむ会場は雪の滑り台など体験が中心で、子ども連れに向いています"
           ],
           "scale": "大規模",
-          "crowd": "会期のあいだずっとたいへん混み合います。雪像のライトアップは日が暮れてからなので夕方の時間帯がもっとも混み、写真をゆっくり撮るなら午前のほうが向いています。"
+          "crowd": "会期のあいだずっとたいへん混み合います。雪像のライトアップは日が暮れてからなので夕方の時間帯がもっとも混み、写真をゆっくり撮るなら午前のほうが向いています。",
+          "tags": [
+            "雪像",
+            "大通公園",
+            "札幌を代表する"
+          ]
         }
       },
       "image": "images/sapporo_yukimatsuri.jpg",
@@ -131,6 +141,11 @@
             "Candles in glass floats are set on the canal, so light runs across the water",
             "Thousands of small snow lanterns follow the old rail line",
             "Handmade and plain rather than monumental — that is the point of it"
+          ],
+          "tags": [
+            "Canal",
+            "Candles",
+            "Night view"
           ]
         },
         "ja": {
@@ -147,6 +162,11 @@
             "ガラス玉のなかのろうそくを運河に浮かべ、水の上を光が流れます",
             "雪でつくった小さな灯りが数千、旧手宮線に沿って続きます",
             "大きな造形よりも、手づくりの素朴な演出が中心です"
+          ],
+          "tags": [
+            "運河",
+            "ろうそく",
+            "夜景"
           ]
         }
       },
@@ -203,6 +223,11 @@
             "You can walk through the ice caves and towers",
             "Lighting that changes colour each night stains the ice through",
             "It sits inside the onsen town, so the festival and a bath go together"
+          ],
+          "tags": [
+            "Ice sculptures",
+            "Hot spring",
+            "Daisetsuzan"
           ]
         },
         "ja": {
@@ -219,6 +244,11 @@
             "氷の洞窟と塔を歩いて通り抜けられます",
             "夜ごとに色を変える照明が、氷をまるごと染めます",
             "温泉町のなかにあるため、祭りと湯をあわせて楽しめます"
+          ],
+          "tags": [
+            "氷像",
+            "温泉",
+            "大雪山"
           ]
         }
       },
@@ -272,6 +302,10 @@
             "Begun in 1981, Japan’s first city illumination",
             "The Odori Park section runs to mid-March, so the season is long",
             "During the Snow Festival the sculptures and the lights can be seen together"
+          ],
+          "tags": [
+            "Illuminations",
+            "Odori Park"
           ]
         },
         "ja": {
@@ -287,6 +321,10 @@
             "1981年にはじまった、日本で最初の都市イルミネーションです",
             "大通公園の区間は3月中旬まで続き、期間が長いです",
             "雪まつりの時期には雪像と照明を一緒に見られます"
+          ],
+          "tags": [
+            "イルミネーション",
+            "大通公園"
           ]
         }
       },

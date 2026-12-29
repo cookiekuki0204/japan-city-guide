@@ -35,9 +35,11 @@ const description = tr(spot, locale, 'description');
 const tips = tr(spot, locale, 'tips');
 const station = tr(spot, locale, 'station');
 
-function eateryHref(e: { link?: string; mapQuery?: string; name: string }) {
+function eateryHref(e: { link?: string; mapQuery?: string; mapName?: string; name: string }) {
   if (e.link) return e.link;
-  const query = `${e.mapQuery ?? e.name} ${cityName}`;
+  /* 화면에 보이는 이름은 번역된 것이라 지도 검색에는 맞지 않는다.
+     'Tokumasa' 보다 '得正' 로 찾아야 그 가게가 나온다 */
+  const query = `${e.mapQuery ?? e.mapName ?? e.name} ${cityName}`;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
@@ -59,8 +61,17 @@ const attractions = await Promise.all(
     thumb: await resolveImage(a.image),
   }))
 );
-const cafes = spot.cafes.map((e) => ({ ...e, description: tr(e, locale, 'description') }));
-const restaurants = spot.restaurants.map((e) => ({ ...e, description: tr(e, locale, 'description') }));
+/* 가게 이름도 번역한다. 설명만 옮기고 이름을 두면 영어 화면에
+   '토쿠마사 — the original branch of a legendary curry udon' 처럼
+   한 줄 안에서 언어가 갈려, 번역이 덜 된 것보다 더 어수선해 보인다 */
+const eatery = (e: (typeof spot.cafes)[number]) => ({
+  ...e,
+  name: tr(e, locale, 'name'),
+  description: tr(e, locale, 'description'),
+  mapName: (e.i18n?.ja?.name as string | undefined) ?? e.name,
+});
+const cafes = spot.cafes.map(eatery);
+const restaurants = spot.restaurants.map(eatery);
 ---
 
 <article class="overflow-hidden rounded-3xl border border-ink-200 bg-white dark:border-white/10 dark:bg-white/5">

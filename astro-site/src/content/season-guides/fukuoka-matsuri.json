@@ -38,25 +38,75 @@
       "bestSpots": [
         {
           "name": "쿠시다 신사 (櫛田神社) 경내",
-          "description": "야마카사의 시작과 끝. 7/1~15 경내에 전시된 거대 가자리야마(飾り山, 장식 수레)는 10m 이상의 박력이 있어요. 경내 사진 촬영 자유."
+          "description": "야마카사의 시작과 끝. 7/1~15 경내에 전시된 거대 가자리야마(飾り山, 장식 수레)는 10m 이상의 박력이 있어요. 경내 사진 촬영 자유.",
+          "i18n": {
+            "en": {
+              "name": "Kushida Shrine grounds",
+              "description": "Where Yamakasa begins and ends. From 1–15 July the giant kazariyama floats displayed in the grounds stand over 10m tall — genuinely imposing. Photography is unrestricted inside the grounds."
+            },
+            "ja": {
+              "name": "櫛田神社 境内",
+              "description": "山笠が始まり、そして終わる場所。7月1日〜15日に境内へ飾られる飾り山は10mを超える迫力です。境内での写真撮影は自由。"
+            }
+          }
         },
         {
           "name": "오이야마 (追い山, 7/15 새벽 4:59) 루트",
-          "description": "15일 새벽 약 5km 루트를 1톤짜리 수레가 달리는 클라이맥스. 루트변 관람 포인트에 전날부터 자리를 잡는 사람도 있어요."
+          "description": "15일 새벽 약 5km 루트를 1톤짜리 수레가 달리는 클라이맥스. 루트변 관람 포인트에 전날부터 자리를 잡는 사람도 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The Oiyama route (15 July, 4:59am)",
+              "description": "The climax: one-tonne floats race a roughly 5km course at dawn on the 15th. Some people take their places along the route the evening before."
+            },
+            "ja": {
+              "name": "追い山（7月15日 午前4時59分）のコース",
+              "description": "15日未明、約5kmのコースを1トンの舁き山が駆け抜けるクライマックス。沿道の観覧ポイントには前日から場所を取る人もいます。"
+            }
+          }
         },
         {
           "name": "카와바타 상점가 (川端商店街) 전시 야마",
-          "description": "쿠시다 신사 외에도 하카타 곳곳에 가자리야마가 전시돼요. 무료로 자유 관람 가능."
+          "description": "쿠시다 신사 외에도 하카타 곳곳에 가자리야마가 전시돼요. 무료로 자유 관람 가능.",
+          "i18n": {
+            "en": {
+              "name": "Kawabata shopping arcade floats",
+              "description": "Kazariyama are displayed around Hakata, not only at Kushida Shrine. Free to see, at your own pace."
+            },
+            "ja": {
+              "name": "川端商店街の飾り山",
+              "description": "櫛田神社以外にも博多の各所に飾り山が立ちます。無料で自由に見られます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "하카타 라멘",
-          "description": "마츠리 기간 하카타 라멘 가게들은 새벽 영업을 하기도 해요. 오이야마 새벽 관람 후 먹는 라멘은 별미."
+          "description": "마츠리 기간 하카타 라멘 가게들은 새벽 영업을 하기도 해요. 오이야마 새벽 관람 후 먹는 라멘은 별미.",
+          "i18n": {
+            "en": {
+              "name": "Hakata ramen",
+              "description": "Some Hakata ramen shops open through the small hours during the festival. A bowl after watching Oiyama at dawn is something else."
+            },
+            "ja": {
+              "name": "博多ラーメン",
+              "description": "祭りの期間中、博多ラーメンの店は早朝から営業することがあります。追い山を未明に見たあとの一杯は格別です。"
+            }
+          }
         },
         {
           "name": "가와바타 상점가 모츠나베",
-          "description": "하카타 명물 모츠나베(곱창 전골) 골목이 인근에 있어요. 마츠리 후 저녁으로 추천."
+          "description": "하카타 명물 모츠나베(곱창 전골) 골목이 인근에 있어요. 마츠리 후 저녁으로 추천.",
+          "i18n": {
+            "en": {
+              "name": "Motsunabe in the Kawabata arcade",
+              "description": "There is a street of motsunabe (offal hotpot) restaurants, a Hakata speciality, close by. A good dinner after the festival."
+            },
+            "ja": {
+              "name": "川端商店街のもつ鍋",
+              "description": "博多名物のもつ鍋の店が集まる一帯が近くにあります。祭りのあとの夕食におすすめ。"
+            }
+          }
         }
       ],
       "nameJa": "博多祇園山笠",
@@ -88,7 +138,13 @@
           "scale": "Large",
           "crowd": "Extremely crowded from before dawn on 15 July, the day of Oiyama. Avoiding that day and seeing only the kazariyama displays between 1 and 14 July still gives you the festival properly.",
           "whatToWear": "Fukuoka in July is extremely hot and humid. Light, breathable clothing, and something to keep you hydrated.",
-          "budget": "The kazariyama displays are free. Paid seats for Oiyama can run to tens of thousands of yen. Stall food 500–1,000 yen."
+          "budget": "The kazariyama displays are free. Paid seats for Oiyama can run to tens of thousands of yen. Stall food 500–1,000 yen.",
+          "tags": [
+            "UNESCO",
+            "Yamakasa",
+            "Flat-out sprint",
+            "Hakata"
+          ]
         },
         "ja": {
           "name": "博多祇園山笠",
@@ -111,7 +167,13 @@
           "scale": "大規模",
           "crowd": "追い山の当日、7月15日は未明から極度に混み合います。この日を避けて7月1〜14日の飾り山だけを見ても、祭りの空気は十分に伝わります。",
           "whatToWear": "7月の福岡はきわめて暑く湿気が強いです。軽く風の通る装いと、水分を補うものを。",
-          "budget": "飾り山の見物は無料です。追い山の有料席は数万円に達することもあります。屋台の食べ物は500〜1,000円。"
+          "budget": "飾り山の見物は無料です。追い山の有料席は数万円に達することもあります。屋台の食べ物は500〜1,000円。",
+          "tags": [
+            "ユネスコ",
+            "山笠",
+            "全力疾走",
+            "博多"
+          ]
         }
       },
       "image": "images/hakata_yamakasa.jpg",
@@ -155,17 +217,47 @@
       "bestSpots": [
         {
           "name": "나가사키 항구 수변 관람 구역",
-          "description": "12명이 노를 젓는 장식 용선(페론)이 속도를 겨루는 경주를 가장 가까이서 볼 수 있는 곳. 출발·결승 지점 근처가 박력 있어요."
+          "description": "12명이 노를 젓는 장식 용선(페론)이 속도를 겨루는 경주를 가장 가까이서 볼 수 있는 곳. 출발·결승 지점 근처가 박력 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The Nagasaki harbour viewing area",
+              "description": "The closest view of the races, where decorated dragon boats crewed by twelve rowers compete for speed. The start and finish lines are the most thrilling spots."
+            },
+            "ja": {
+              "name": "長崎港の水辺観覧エリア",
+              "description": "12人が漕ぐ飾り船（ペーロン）が速さを競うレースを、最も間近で見られる場所。スタートとゴール付近が迫力あります。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "나가사키 짬뽕 (長崎ちゃんぽん)",
-          "description": "나가사키 명물 짬뽕을 항구 인근 노포에서 꼭 먹어보세요."
+          "description": "나가사키 명물 짬뽕을 항구 인근 노포에서 꼭 먹어보세요.",
+          "i18n": {
+            "en": {
+              "name": "Nagasaki champon",
+              "description": "Do try Nagasaki’s famous champon at one of the long-established shops near the harbour."
+            },
+            "ja": {
+              "name": "長崎ちゃんぽん",
+              "description": "長崎名物のちゃんぽんを、港近くの老舗でぜひ味わってください。"
+            }
+          }
         },
         {
           "name": "카스텔라 (カステラ)",
-          "description": "후쿠사야·쇼오켄 등 나가사키 노포 카스텔라를 기념품으로 챙기세요."
+          "description": "후쿠사야·쇼오켄 등 나가사키 노포 카스텔라를 기념품으로 챙기세요.",
+          "i18n": {
+            "en": {
+              "name": "Castella",
+              "description": "Pick up castella from one of Nagasaki’s old houses — Fukusaya or Shooken — to take home."
+            },
+            "ja": {
+              "name": "カステラ",
+              "description": "福砂屋や松翁軒など、長崎の老舗のカステラをお土産にどうぞ。"
+            }
+          }
         }
       ],
       "nameJa": "長崎ペーロン選手権大会",
@@ -195,7 +287,13 @@
           "scale": "Medium",
           "crowd": "Busiest on the afternoon of the final. The morning heats are relatively relaxed.",
           "whatToWear": "Nagasaki in July is sultry and humid. Light, quick-drying clothes, a hat and sunscreen.",
-          "budget": "Free to watch. Budget separately for food and souvenirs nearby."
+          "budget": "Free to watch. Budget separately for food and souvenirs nearby.",
+          "tags": [
+            "Peron",
+            "Dragon boat",
+            "Nagasaki",
+            "400 years"
+          ]
         },
         "ja": {
           "name": "長崎ペーロン選手権大会",
@@ -217,7 +315,13 @@
           "scale": "中規模",
           "crowd": "決勝が行われる日の午後がもっとも混み合います。午前の予選は比較的ゆとりがあります。",
           "whatToWear": "7月の長崎は蒸し暑いです。軽く乾きの早い服、帽子と日焼け止めを。",
-          "budget": "見物は無料です。近くでの食事や土産は別に見ておいてください。"
+          "budget": "見物は無料です。近くでの食事や土産は別に見ておいてください。",
+          "tags": [
+            "ペーロン",
+            "ドラゴンボート",
+            "長崎",
+            "400年の歴史"
+          ]
         }
       },
       "image": "images/nagasaki_peron.jpg",
@@ -260,13 +364,33 @@
       "bestSpots": [
         {
           "name": "우미노나카미치 해변 공원 (海の中道海浜公園) 일대",
-          "description": "하카타만을 배경으로 터지는 불꽃. 해변과 불꽃의 조합이 아름다워요. 넓은 공원이라 자리 확보가 비교적 쉬워요."
+          "description": "하카타만을 배경으로 터지는 불꽃. 해변과 불꽃의 조합이 아름다워요. 넓은 공원이라 자리 확보가 비교적 쉬워요.",
+          "i18n": {
+            "en": {
+              "name": "Uminonakamichi Seaside Park and around",
+              "description": "Fireworks bursting over Hakata Bay. The combination of shoreline and fireworks is lovely, and the park is large enough that finding a spot is relatively easy."
+            },
+            "ja": {
+              "name": "海の中道海浜公園 一帯",
+              "description": "博多湾を背に上がる花火。海辺と花火の取り合わせが美しく、広い公園なので場所取りは比較的楽です。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "하카타 포장마차 (야타이)",
-          "description": "불꽃 후 하카타 중심부 포장마차 거리(야타이)에서 라멘·교자를 즐기는 것을 추천."
+          "description": "불꽃 후 하카타 중심부 포장마차 거리(야타이)에서 라멘·교자를 즐기는 것을 추천.",
+          "i18n": {
+            "en": {
+              "name": "Hakata yatai food stalls",
+              "description": "After the fireworks, head for the yatai stalls in central Hakata for ramen and gyoza."
+            },
+            "ja": {
+              "name": "博多の屋台",
+              "description": "花火のあとは博多中心部の屋台街でラーメンや餃子をどうぞ。"
+            }
+          }
         }
       ],
       "nameJa": "福岡市東区花火大会",
@@ -295,7 +419,13 @@
           "scale": "10,000 shells",
           "crowd": "Relatively quiet compared with events in central Hakata.",
           "whatToWear": "August summer clothes. It is on the shore and there is wind, so sunscreen is essential.",
-          "budget": "Free to watch. Some paid seating."
+          "budget": "Free to watch. Some paid seating.",
+          "tags": [
+            "Genkai Sea",
+            "Fireworks on the shore",
+            "Fukuoka",
+            "10,000 shells"
+          ]
         },
         "ja": {
           "name": "福岡市東区花火大会",
@@ -316,7 +446,13 @@
           "scale": "1万発",
           "crowd": "博多の中心部の行事に比べると、比較的すいています。",
           "whatToWear": "8月の夏の装いで。浜辺で風があるため日焼け止めは欠かせません。",
-          "budget": "無料で見られます。一部に有料席があります。"
+          "budget": "無料で見られます。一部に有料席があります。",
+          "tags": [
+            "玄界灘",
+            "海辺の花火",
+            "福岡",
+            "1万発"
+          ]
         }
       },
       "image": "images/uminonakamichi_hanabi.jpg",
@@ -359,17 +495,47 @@
       "bestSpots": [
         {
           "name": "오이타 해변 공원 회장",
-          "description": "오이타만을 배경으로 하는 불꽃 행사. 바다를 배경으로 수직으로 솟아오르는 불꽃이 압권이에요."
+          "description": "오이타만을 배경으로 하는 불꽃 행사. 바다를 배경으로 수직으로 솟아오르는 불꽃이 압권이에요.",
+          "i18n": {
+            "en": {
+              "name": "Oita Seaside Park, the main site",
+              "description": "Fireworks set against Oita Bay. Shells rising straight up with the sea behind them are the highlight."
+            },
+            "ja": {
+              "name": "大分の海浜公園 会場",
+              "description": "大分湾を背景にした花火大会。海を背に垂直に上がる花火が圧巻です。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "오이타 분고규 (豊後牛)",
-          "description": "오이타 명물 분고규(분고 쇠고기) 구이나 스테이크를 행사 전 저녁 식사로 즐겨보세요."
+          "description": "오이타 명물 분고규(분고 쇠고기) 구이나 스테이크를 행사 전 저녁 식사로 즐겨보세요.",
+          "i18n": {
+            "en": {
+              "name": "Bungo beef",
+              "description": "Make Oita’s famous Bungo beef — grilled or as steak — your dinner before the show."
+            },
+            "ja": {
+              "name": "豊後牛",
+              "description": "大分名物の豊後牛の焼肉やステーキを、花火の前の夕食にどうぞ。"
+            }
+          }
         },
         {
           "name": "벳부 지옥찜 (地獄蒸し) 먹거리",
-          "description": "벳부에서 이동한다면 온천 증기로 찐 해산물·야채를 맛볼 수 있어요."
+          "description": "벳부에서 이동한다면 온천 증기로 찐 해산물·야채를 맛볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Beppu jigoku-mushi",
+              "description": "If you are coming from Beppu, try seafood and vegetables steamed over the hot-spring vents."
+            },
+            "ja": {
+              "name": "別府の地獄蒸し",
+              "description": "別府から移動するなら、温泉の蒸気で蒸した海鮮や野菜を味わえます。"
+            }
+          }
         }
       ],
       "nameJa": "大分いこいの道スーパー花火大会",
@@ -398,7 +564,13 @@
           "scale": "10,000 shells",
           "crowd": "A regional-scale event, so there is more room than at a big-city display.",
           "whatToWear": "August summer clothes. By the water there is wind — sunscreen and insect repellent are advisable.",
-          "budget": "Free to watch. Paid seats available, in the thousands of yen."
+          "budget": "Free to watch. Paid seats available, in the thousands of yen.",
+          "tags": [
+            "Oita",
+            "Starmine",
+            "Beppu Onsen",
+            "East Kyushu"
+          ]
         },
         "ja": {
           "name": "大分大平原花火大会",
@@ -419,7 +591,13 @@
           "scale": "1万発",
           "crowd": "大分の地域規模の行事なので、大都市の花火に比べてゆとりがあります。",
           "whatToWear": "8月の夏の装いで。水辺は風があるため日焼け止めと虫よけをおすすめします。",
-          "budget": "無料で見られます。有料席もあります（数千円台）。"
+          "budget": "無料で見られます。有料席もあります（数千円台）。",
+          "tags": [
+            "大分",
+            "スターマイン",
+            "別府温泉",
+            "九州東部"
+          ]
         }
       },
       "image": "images/oita_hanabi.jpg",
@@ -463,13 +641,33 @@
       "bestSpots": [
         {
           "name": "야마가 시내 중심가 공연 루트",
-          "description": "등롱 춤(히토토모시)이 펼쳐지는 메인 거리. 수백 명의 여성들이 금박 등롱을 머리에 올리고 춤을 추는 장면은 환상적이에요."
+          "description": "등롱 춤(히토토모시)이 펼쳐지는 메인 거리. 수백 명의 여성들이 금박 등롱을 머리에 올리고 춤을 추는 장면은 환상적이에요.",
+          "i18n": {
+            "en": {
+              "name": "The performance route through central Yamaga",
+              "description": "The main street where the lantern dance takes place. Hundreds of women dancing with gold-leaf lanterns balanced on their heads is a remarkable sight."
+            },
+            "ja": {
+              "name": "山鹿市街の演舞コース",
+              "description": "灯籠踊り（ひとともし）が繰り広げられるメインストリート。数百人の女性が金箔の灯籠を頭に載せて舞う光景は幻想的です。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "구마모토 명물 바사시 (馬刺し, 말고기 회)",
-          "description": "야마가 주변 향토 음식점에서 구마모토 명물을 맛볼 수 있어요."
+          "description": "야마가 주변 향토 음식점에서 구마모토 명물을 맛볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Basashi — Kumamoto’s raw horse meat",
+              "description": "Kumamoto’s best-known dish, served at local restaurants around Yamaga."
+            },
+            "ja": {
+              "name": "馬刺し（熊本名物）",
+              "description": "山鹿周辺の郷土料理店で熊本名物を味わえます。"
+            }
+          }
         }
       ],
       "nameJa": "山鹿灯籠まつり",
@@ -500,7 +698,13 @@
           "scale": "Medium",
           "crowd": "Far from central Kumamoto, so visitor density is low. Of the two days, the 16th is busier.",
           "whatToWear": "Kumamoto in August is very hot. Light, cool clothing is essential.",
-          "budget": "Free to watch. Staying at a nearby onsen ryokan with two meals from 12,000 yen."
+          "budget": "Free to watch. Staying at a nearby onsen ryokan with two meals from 12,000 yen.",
+          "tags": [
+            "Lanterns",
+            "Thousand-woman dance",
+            "Kumamoto",
+            "Yamaga"
+          ]
         },
         "ja": {
           "name": "山鹿灯籠まつり",
@@ -522,7 +726,13 @@
           "scale": "中規模",
           "crowd": "熊本の中心部から遠く、観光客の密度は低めです。二日のうち16日のほうが混み合います。",
           "whatToWear": "8月の熊本はたいへん暑いです。軽く涼しい装いが欠かせません。",
-          "budget": "見物は無料です。近くの温泉旅館に泊まる場合、一泊二食で12,000円から。"
+          "budget": "見物は無料です。近くの温泉旅館に泊まる場合、一泊二食で12,000円から。",
+          "tags": [
+            "灯籠",
+            "千人踊り",
+            "熊本",
+            "山鹿"
+          ]
         }
       },
       "image": "images/yamaga_toro.jpg",
@@ -566,13 +776,33 @@
       "bestSpots": [
         {
           "name": "야츠시로 강변 (球磨川 河川敷) 메인 회장",
-          "description": "구마가와 강변 넓은 회장이 메인 관람지. 전국에서 선발된 명인들의 불꽃이 경연을 벌여요. 스타마인의 예술적 완성도가 타 불꽃과 차원이 달라요."
+          "description": "구마가와 강변 넓은 회장이 메인 관람지. 전국에서 선발된 명인들의 불꽃이 경연을 벌여요. 스타마인의 예술적 완성도가 타 불꽃과 차원이 달라요.",
+          "i18n": {
+            "en": {
+              "name": "The Kuma River bank, the main site",
+              "description": "The broad riverbank is the main viewing ground. Master pyrotechnists chosen from across Japan compete here, and the artistry of the starmine sequences is on another level entirely."
+            },
+            "ja": {
+              "name": "球磨川 河川敷のメイン会場",
+              "description": "球磨川の広い河川敷がメインの観覧地。全国から選ばれた名人の花火が競演し、スターマインの芸術性は他の大会とは次元が違います。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "야츠시로·구마모토 향토 음식",
-          "description": "구마모토 명물 바사시(말고기회)·가라시렌콘(연근 튀김)을 강변 포장마차나 인근 식당에서 즐겨보세요."
+          "description": "구마모토 명물 바사시(말고기회)·가라시렌콘(연근 튀김)을 강변 포장마차나 인근 식당에서 즐겨보세요.",
+          "i18n": {
+            "en": {
+              "name": "Yatsushiro and Kumamoto local food",
+              "description": "Try Kumamoto specialities — basashi and karashi-renkon (lotus root stuffed with mustard) — at the riverside stalls or nearby restaurants."
+            },
+            "ja": {
+              "name": "八代・熊本の郷土料理",
+              "description": "熊本名物の馬刺しやからし蓮根を、河川敷の屋台や近くの食堂で味わってみてください。"
+            }
+          }
         }
       ],
       "nameJa": "やつしろ全国花火競技大会",
@@ -602,7 +832,13 @@
           "scale": "15,000 shells",
           "crowd": "October, so the weather is pleasant. It draws people nationwide, and transport and lodging fill early.",
           "whatToWear": "Kyushu in October is mild by day but cool at night. A light jacket is advisable.",
-          "budget": "Free to watch. Paid reserved seats 2,000–5,000 yen."
+          "budget": "Free to watch. Paid reserved seats 2,000–5,000 yen.",
+          "tags": [
+            "Three Great Fireworks of Japan",
+            "Competition",
+            "Yatsushiro",
+            "Kumamoto"
+          ]
         },
         "ja": {
           "name": "やつしろ全国花火競技大会",
@@ -624,7 +860,13 @@
           "scale": "1万5千発",
           "crowd": "10月で天気が心地よいです。全国から人が集まるため、交通と宿は早くに埋まります。",
           "whatToWear": "10月の九州は昼は穏やかですが夜は冷えます。軽い上着をおすすめします。",
-          "budget": "無料で見られます。有料の指定席は2,000〜5,000円。"
+          "budget": "無料で見られます。有料の指定席は2,000〜5,000円。",
+          "tags": [
+            "日本三大花火",
+            "競技大会",
+            "八代",
+            "熊本"
+          ]
         }
       },
       "image": "images/yatsushiro_hanabi.jpg",

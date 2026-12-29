@@ -5,5 +5,15 @@
   "region": "kyushu",
   "emoji": "🌊",
   "color": "#0d9488",
-  "description": "규슈의 관문, 박력 넘치는 하카타 마쓰리의 본고장"
+  "description": "규슈의 관문, 박력 넘치는 하카타 마쓰리의 본고장",
+  "i18n": {
+    "en": {
+      "name": "Fukuoka",
+      "description": "The gateway to Kyushu and home of the thunderous Hakata festivals"
+    },
+    "ja": {
+      "name": "福岡",
+      "description": "九州の玄関口。迫力あふれる博多の祭りの本場"
+    }
+  }
 }

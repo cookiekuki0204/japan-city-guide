@@ -37,21 +37,61 @@
       "bestSpots": [
         {
           "name": "아쓰타 신궁 경내 (본전 주변)",
-          "description": "헌등이 늘어선 경내 참도가 메인 포인트예요. 저녁부터 불이 들어오는 헌등 행렬은 幻想的인 분위기예요. 일찍 입장해 본전 앞에서 감상하세요."
+          "description": "헌등이 늘어선 경내 참도가 메인 포인트예요. 저녁부터 불이 들어오는 헌등 행렬은 幻想的인 분위기예요. 일찍 입장해 본전 앞에서 감상하세요.",
+          "i18n": {
+            "en": {
+              "name": "Atsuta Jingu grounds, around the main hall",
+              "description": "The approach lined with votive lanterns is the main spot. Once they are lit in the evening the procession of lights is otherworldly. Arrive early and watch from in front of the main hall."
+            },
+            "ja": {
+              "name": "熱田神宮 境内（本宮周辺）",
+              "description": "献灯が並ぶ参道がメインのポイントです。夕方から灯が入る献灯の列は幻想的な雰囲気。早めに入って本宮の前から眺めてください。"
+            }
+          }
         },
         {
           "name": "불꽃놀이 관람 포인트 (신궁 인근 강변)",
-          "description": "마쓰리 당일 저녁 불꽃놀이는 신궁 인근 강변에서 관람 가능해요. 탁 트인 시야로 여름 불꽃을 즐길 수 있어요."
+          "description": "마쓰리 당일 저녁 불꽃놀이는 신궁 인근 강변에서 관람 가능해요. 탁 트인 시야로 여름 불꽃을 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Fireworks viewing — the riverside near the shrine",
+              "description": "The evening fireworks on the day of the festival can be watched from the riverside near the shrine, with an open view of the summer sky."
+            },
+            "ja": {
+              "name": "花火の観覧ポイント（神宮近くの川沿い）",
+              "description": "祭り当日の夕方の花火は、神宮近くの川沿いから観覧できます。視界が開けていて夏の花火を楽しめます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "히쓰마부시 (ひつまぶし)",
-          "description": "아쓰타 신궁 인근은 나고야 명물 히쓰마부시(장어덮밥)의 본고장이에요. '봉조헌(蓬莱軒)' 등 유명 가게에서 점심 식사를 추천해요."
+          "description": "아쓰타 신궁 인근은 나고야 명물 히쓰마부시(장어덮밥)의 본고장이에요. '봉조헌(蓬莱軒)' 등 유명 가게에서 점심 식사를 추천해요.",
+          "i18n": {
+            "en": {
+              "name": "Hitsumabushi",
+              "description": "The area around Atsuta Jingu is the home of hitsumabushi, Nagoya’s famous grilled eel over rice. Horaiken and other well-known houses are good for lunch."
+            },
+            "ja": {
+              "name": "ひつまぶし",
+              "description": "熱田神宮の周辺は名古屋名物ひつまぶしの本場です。蓬莱軒などの有名店での昼食がおすすめ。"
+            }
+          }
         },
         {
           "name": "마쓰리 포장마차",
-          "description": "마쓰리 당일 경내 주변에 다코야키·야키소바 등 포장마차가 줄지어요. 현지 분위기 속에서 즐겨보세요."
+          "description": "마쓰리 당일 경내 주변에 다코야키·야키소바 등 포장마차가 줄지어요. 현지 분위기 속에서 즐겨보세요.",
+          "i18n": {
+            "en": {
+              "name": "Festival food stalls",
+              "description": "On the day, stalls selling takoyaki, yakisoba and the like line the streets around the grounds. Worth joining in."
+            },
+            "ja": {
+              "name": "祭りの屋台",
+              "description": "祭り当日は境内の周りにたこ焼きや焼きそばの屋台が並びます。地元の雰囲気の中で楽しんでみてください。"
+            }
+          }
         }
       ],
       "nameJa": "熱田まつり",
@@ -83,7 +123,13 @@
           "scale": "Large",
           "crowd": "Nagoya’s largest festival, so the shrine grounds and the streets around them are very crowded on the day. It peaks after the lanterns are lit and just before the fireworks; take your viewing spot an hour ahead.",
           "whatToWear": "June in Nagoya is the rainy season and can be hot. Breathable summer clothes, and an umbrella or raincoat. Please avoid very revealing dress at the shrine.",
-          "budget": "Free entry. Hitsumabushi 3,500–5,000 yen. The fireworks are free to watch."
+          "budget": "Free entry. Hitsumabushi 3,500–5,000 yen. The fireworks are free to watch.",
+          "tags": [
+            "Atsuta Jingu",
+            "Lantern festival",
+            "Traditional dedication",
+            "Largest in Nagoya"
+          ]
         },
         "ja": {
           "name": "熱田まつり（尚武祭）",
@@ -105,7 +151,13 @@
           "scale": "大規模",
           "crowd": "名古屋最大の祭りのため、当日は神宮の境内と周辺がたいへん混み合います。献灯の点灯後と花火の直前がもっとも混むので、見物の場所は一時間前に確保してください。",
           "whatToWear": "6月の名古屋は梅雨どきで蒸し暑くなります。風の通る夏の装いと、傘か雨具を。神宮の参拝では露出の多い装いをお控えください。",
-          "budget": "入場は無料です。ひつまぶしの食事は3,500〜5,000円。花火の見物は無料です。"
+          "budget": "入場は無料です。ひつまぶしの食事は3,500〜5,000円。花火の見物は無料です。",
+          "tags": [
+            "熱田神宮",
+            "献灯まつり",
+            "伝統の奉納",
+            "名古屋最大"
+          ]
         }
       },
       "image": "images/atsuta_matsuri.jpg",
@@ -149,17 +201,47 @@
       "bestSpots": [
         {
           "name": "야스나강 강변 메인 회장",
-          "description": "2km에 달하는 강변 회장 어디서나 관람 가능해요. 유료석 외에도 넓은 무료 관람 구역이 있어요."
+          "description": "2km에 달하는 강변 회장 어디서나 관람 가능해요. 유료석 외에도 넓은 무료 관람 구역이 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The main site on the Yahagi riverbank",
+              "description": "The riverside site runs some 2km, and you can watch from anywhere along it. Besides the paid seating there are wide free viewing areas."
+            },
+            "ja": {
+              "name": "矢作川の河川敷 メイン会場",
+              "description": "2kmにわたる河川敷の会場はどこからでも観覧できます。有料席のほかに広い無料観覧エリアがあります。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "회장 포장마차",
-          "description": "야키소바·다코야키·가라아게 등 여름 축제 포장마차가 줄지어요."
+          "description": "야키소바·다코야키·가라아게 등 여름 축제 포장마차가 줄지어요.",
+          "i18n": {
+            "en": {
+              "name": "Stalls at the site",
+              "description": "Yakisoba, takoyaki, karaage — the usual line-up of summer festival stalls."
+            },
+            "ja": {
+              "name": "会場の屋台",
+              "description": "焼きそば、たこ焼き、唐揚げなど、夏祭りの屋台が並びます。"
+            }
+          }
         },
         {
           "name": "나고야 미소 쿠시카쓰",
-          "description": "도요타시 인근 식당에서 나고야 스타일 핫초미소 소스 꼬치구이를 맛볼 수 있어요."
+          "description": "도요타시 인근 식당에서 나고야 스타일 핫초미소 소스 꼬치구이를 맛볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Nagoya miso kushikatsu",
+              "description": "Restaurants around Toyota serve skewers in Nagoya’s hatcho miso sauce."
+            },
+            "ja": {
+              "name": "名古屋の味噌串カツ",
+              "description": "豊田市周辺の食堂で、名古屋流の八丁味噌だれの串カツを味わえます。"
+            }
+          }
         }
       ],
       "nameJa": "豊田おいでんまつり花火大会",
@@ -189,7 +271,13 @@
           "scale": "23,000 shells",
           "crowd": "The largest display near Nagoya, so quite busy. The site is wide enough to feel less penned in than a city display, but the journey home is very congested.",
           "whatToWear": "Aichi in July is hot and humid. Light, breathable clothing, and insect repellent for the riverside.",
-          "budget": "Free to watch. Paid reserved seats 2,000–4,000 yen. Return fare from Nagoya about 1,600 yen."
+          "budget": "Free to watch. Paid reserved seats 2,000–4,000 yen. Return fare from Nagoya about 1,600 yen.",
+          "tags": [
+            "Largest near Nagoya",
+            "23,000 shells",
+            "Toyota City",
+            "Yahagi River"
+          ]
         },
         "ja": {
           "name": "豊田おいでんまつり 花火大会",
@@ -211,7 +299,13 @@
           "scale": "2万3千発",
           "crowd": "名古屋近郊で最大の花火の行事なので、かなり混み合います。会場が広く街なかの花火ほど窮屈ではありませんが、帰りの交通はたいへん混雑します。",
           "whatToWear": "7月の愛知の夏は暑く湿気が強いです。軽く風の通る装いが欠かせません。川沿いなので虫よけもお持ちください。",
-          "budget": "無料で見られます。有料の指定席は2,000〜4,000円。名古屋からの往復の運賃は約1,600円。"
+          "budget": "無料で見られます。有料の指定席は2,000〜4,000円。名古屋からの往復の運賃は約1,600円。",
+          "tags": [
+            "名古屋近郊最大",
+            "2万3千発",
+            "豊田市",
+            "矢作川"
+          ]
         }
       },
       "image": "images/toyota_oiden_hanabi.jpg",
@@ -254,13 +348,33 @@
       "bestSpots": [
         {
           "name": "나고야항 가이드웨이 선착장 주변",
-          "description": "항구를 정면으로 바라보는 최적의 관람 포인트예요. 수족관 방향 강변도 불꽃을 넓게 볼 수 있어요."
+          "description": "항구를 정면으로 바라보는 최적의 관람 포인트예요. 수족관 방향 강변도 불꽃을 넓게 볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Around the Nagoya Port guideway pier",
+              "description": "The best spot, looking straight out over the harbour. The waterfront towards the aquarium also gives a wide view of the fireworks."
+            },
+            "ja": {
+              "name": "名古屋港ガーデンふ頭 周辺",
+              "description": "港を正面に望む最適の観覧ポイント。水族館側の岸辺からも花火を広く見渡せます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "나고야항 주변 레스토랑",
-          "description": "이탈리안 빌리지·포트빌딩 주변 레스토랑에서 저녁 식사 후 불꽃을 즐기는 코스를 추천해요. 예약 필수."
+          "description": "이탈리안 빌리지·포트빌딩 주변 레스토랑에서 저녁 식사 후 불꽃을 즐기는 코스를 추천해요. 예약 필수.",
+          "i18n": {
+            "en": {
+              "name": "Restaurants around Nagoya Port",
+              "description": "Dinner at one of the restaurants around Italian Village or the Port Building, then the fireworks — a good plan, but book ahead."
+            },
+            "ja": {
+              "name": "名古屋港周辺のレストラン",
+              "description": "イタリア村やポートビル周辺のレストランで夕食をとってから花火を楽しむコースがおすすめ。予約は必須です。"
+            }
+          }
         }
       ],
       "nameJa": "名古屋港まつり花火大会",
@@ -289,7 +403,13 @@
           "scale": "8,000 shells",
           "crowd": "The site is wide, so relatively relaxed — quieter than the big events in central Nagoya.",
           "whatToWear": "The harbour in July can be hot. Light, breathable summer clothes, and a light outer layer for the sea breeze.",
-          "budget": "Free to watch. Dinner 2,000–5,000 yen a head."
+          "budget": "Free to watch. Dinner 2,000–5,000 yen a head.",
+          "tags": [
+            "Nagoya Port",
+            "Fireworks over water",
+            "Harbour at night",
+            "City fireworks"
+          ]
         },
         "ja": {
           "name": "名古屋港まつり 花火大会",
@@ -310,7 +430,13 @@
           "scale": "8,000発",
           "crowd": "会場が広く比較的ゆとりがあります。名古屋市内の大きな行事に比べるとすいています。",
           "whatToWear": "7月の港は暑くなることがあります。軽く風の通る夏の装いで、海風があるので軽い上着があるとよいでしょう。",
-          "budget": "見物は無料です。夕食は一人2,000〜5,000円。"
+          "budget": "見物は無料です。夕食は一人2,000〜5,000円。",
+          "tags": [
+            "名古屋港",
+            "海上花火",
+            "港の夜景",
+            "都心花火"
+          ]
         }
       },
       "image": "images/nagoyako_hanabi.jpg",
@@ -355,17 +481,47 @@
       "bestSpots": [
         {
           "name": "덴노강 강변 요마쓰리 포인트",
-          "description": "마키와라 배가 흐르는 덴노강 강변 어디서나 관람 가능해요. 쓰시마 신사 앞 강변이 배경과 함께 가장 아름다운 각도예요."
+          "description": "마키와라 배가 흐르는 덴노강 강변 어디서나 관람 가능해요. 쓰시마 신사 앞 강변이 배경과 함께 가장 아름다운 각도예요.",
+          "i18n": {
+            "en": {
+              "name": "The Tennogawa riverside, for the evening festival",
+              "description": "You can watch the makiwara boats from anywhere along the Tennogawa. The bank in front of Tsushima Shrine gives the loveliest angle, with the shrine behind."
+            },
+            "ja": {
+              "name": "天王川の川沿い 宵まつりポイント",
+              "description": "まきわら船が進む天王川沿いはどこからでも観覧できます。津島神社前の川辺が、背景も含めて最も美しい角度です。"
+            }
+          }
         },
         {
           "name": "요마쓰리(宵まつり) 야간 관람",
-          "description": "토요일 저녁 요마쓰리가 메인이에요. 해가 지고 초롱불이 켜지는 저녁 7시 전후에 현장에 있어야 최고의 장면을 볼 수 있어요."
+          "description": "토요일 저녁 요마쓰리가 메인이에요. 해가 지고 초롱불이 켜지는 저녁 7시 전후에 현장에 있어야 최고의 장면을 볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "The evening festival (yoimatsuri)",
+              "description": "Saturday evening is the main event. Be in place around 7pm, as the sun goes down and the lanterns come on, for the best of it."
+            },
+            "ja": {
+              "name": "宵まつりの夜間観覧",
+              "description": "土曜の夕方の宵まつりがメインです。日が落ちて提灯に火が入る午後7時前後に現地にいると、最高の場面を見られます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "쓰시마 향토 음식",
-          "description": "쓰시마시 상점가에서 아이치 향토 요리를 즐겨보세요. 마쓰리 기간엔 포장마차도 운영돼요."
+          "description": "쓰시마시 상점가에서 아이치 향토 요리를 즐겨보세요. 마쓰리 기간엔 포장마차도 운영돼요.",
+          "i18n": {
+            "en": {
+              "name": "Tsushima local food",
+              "description": "Try Aichi home cooking in the Tsushima shopping street. Stalls also run during the festival."
+            },
+            "ja": {
+              "name": "津島の郷土料理",
+              "description": "津島市の商店街で愛知の郷土料理を楽しめます。祭りの期間中は屋台も出ます。"
+            }
+          }
         }
       ],
       "nameJa": "尾張津島天王まつり",
@@ -396,7 +552,13 @@
           "scale": "Medium",
           "crowd": "A local tradition, so less crowded than events in Nagoya itself. The popular riverside spots for yoi-matsuri do fill, so arriving an hour ahead is advisable.",
           "whatToWear": "Aichi in July is hot and humid. Breathable summer clothes are essential, and the riverside has mosquitoes — bring repellent.",
-          "budget": "Free to watch. Return fare from Nagoya about 1,200 yen."
+          "budget": "Free to watch. Return fare from Nagoya about 1,200 yen.",
+          "tags": [
+            "Boat festival",
+            "Important Cultural Property",
+            "Lanterns",
+            "Tsushima"
+          ]
         },
         "ja": {
           "name": "尾張津島天王祭",
@@ -419,7 +581,13 @@
           "scale": "中規模",
           "crowd": "地域に根ざした祭りで、名古屋の市内より混み具合はゆるやかです。ただし宵祭の川沿いの人気の場所は人が多いので、一時間前の到着をおすすめします。",
           "whatToWear": "7月の愛知県は暑く湿気が強いです。風の通る夏の装いが欠かせません。川沿いは蚊が多いので虫よけの備えをおすすめします。",
-          "budget": "見物は無料です。名古屋からの往復の運賃は約1,200円。"
+          "budget": "見物は無料です。名古屋からの往復の運賃は約1,200円。",
+          "tags": [
+            "船祭り",
+            "国の重要無形民俗文化財",
+            "提灯",
+            "津島"
+          ]
         }
       },
       "image": "images/tsushima_tenno.jpg",
@@ -463,21 +631,61 @@
       "bestSpots": [
         {
           "name": "오토가와 강변 메인 회장",
-          "description": "오카자키성이 배경으로 보이는 강변 회장이 메인이에요. 성과 불꽃의 콜라보는 역사 도시에서만 볼 수 있는 특별한 광경이에요."
+          "description": "오카자키성이 배경으로 보이는 강변 회장이 메인이에요. 성과 불꽃의 콜라보는 역사 도시에서만 볼 수 있는 특별한 광경이에요.",
+          "i18n": {
+            "en": {
+              "name": "The main site on the Oto riverbank",
+              "description": "The riverside site, with Okazaki Castle behind, is the main ground. Castle and fireworks together is something only a historic city can offer."
+            },
+            "ja": {
+              "name": "乙川の河川敷 メイン会場",
+              "description": "岡崎城を背景に望む河川敷の会場がメインです。城と花火の共演は、歴史ある街でしか見られない特別な光景です。"
+            }
+          }
         },
         {
           "name": "오카자키공원 주변",
-          "description": "오카자키성·오카자키공원 방향에서도 불꽃이 잘 보여요. 공원 벤치에 자리 잡으면 여유롭게 감상할 수 있어요."
+          "description": "오카자키성·오카자키공원 방향에서도 불꽃이 잘 보여요. 공원 벤치에 자리 잡으면 여유롭게 감상할 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Around Okazaki Park",
+              "description": "The fireworks are clearly visible from the castle and park side too. Take a bench in the park and watch at your leisure."
+            },
+            "ja": {
+              "name": "岡崎公園 周辺",
+              "description": "岡崎城・岡崎公園の方角からも花火がよく見えます。公園のベンチに腰かければゆっくり鑑賞できます。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "오카자키 핫초미소 요리",
-          "description": "오카자키는 나고야 명물 핫초미소의 발원지예요. 미소카쓰·미소 오뎅을 시내 식당에서 꼭 맛보세요."
+          "description": "오카자키는 나고야 명물 핫초미소의 발원지예요. 미소카쓰·미소 오뎅을 시내 식당에서 꼭 맛보세요.",
+          "i18n": {
+            "en": {
+              "name": "Okazaki hatcho miso cooking",
+              "description": "Okazaki is where Nagoya’s famous hatcho miso comes from. Do try miso katsu and miso oden at a restaurant in town."
+            },
+            "ja": {
+              "name": "岡崎の八丁味噌料理",
+              "description": "岡崎は名古屋名物の八丁味噌の発祥地です。味噌カツや味噌おでんを市内の食堂でぜひ。"
+            }
+          }
         },
         {
           "name": "오카자키 축제 포장마차",
-          "description": "불꽃 회장 주변 포장마차에서 간단한 축제 음식을 즐길 수 있어요."
+          "description": "불꽃 회장 주변 포장마차에서 간단한 축제 음식을 즐길 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Festival stalls at Okazaki",
+              "description": "Stalls around the fireworks site serve the usual festival snacks."
+            },
+            "ja": {
+              "name": "岡崎の祭りの屋台",
+              "description": "花火会場の周りの屋台で、手軽な祭りの食べものを楽しめます。"
+            }
+          }
         }
       ],
       "nameJa": "岡崎城下家康公まつり花火大会",
@@ -507,7 +715,13 @@
           "scale": "20,000 shells",
           "crowd": "A regional event, so more relaxed than a big-city display. Still, at 20,000 shells it draws a considerable crowd, and the good riverside places fill two or three hours ahead.",
           "whatToWear": "The Aichi riverside in August is hot and full of mosquitoes. Breathable summer clothes and repellent are both essential.",
-          "budget": "Free to watch. Paid reserved seats available. Return fare from Nagoya about 1,200 yen."
+          "budget": "Free to watch. Paid reserved seats available. Return fare from Nagoya about 1,200 yen.",
+          "tags": [
+            "Tokugawa Ieyasu",
+            "Okazaki Castle",
+            "Historic fireworks",
+            "Near Nagoya"
+          ]
         },
         "ja": {
           "name": "岡崎城下 花火大会",
@@ -529,7 +743,13 @@
           "scale": "2万発",
           "crowd": "地域の行事で、大都市の花火に比べればゆとりがあります。ただし二万発の規模なのでかなりの人出があり、川沿いのよい場所は二、三時間前から埋まります。",
           "whatToWear": "8月の愛知の川沿いは暑く蚊が多いです。風の通る夏の装いと虫よけが欠かせません。",
-          "budget": "無料で見られます。有料の指定席もあります。名古屋からの往復の運賃は約1,200円。"
+          "budget": "無料で見られます。有料の指定席もあります。名古屋からの往復の運賃は約1,200円。",
+          "tags": [
+            "徳川家康",
+            "岡崎城",
+            "歴史花火",
+            "名古屋近郊"
+          ]
         }
       },
       "image": "images/okazaki_hanabi.jpg",
@@ -574,21 +794,61 @@
       "bestSpots": [
         {
           "name": "히사야오도리 공원 (출발 지점)",
-          "description": "퍼레이드 출발 지점으로 3영걸 복장을 가장 가까이서 볼 수 있어요. 사카에역에서 도보 5분."
+          "description": "퍼레이드 출발 지점으로 3영걸 복장을 가장 가까이서 볼 수 있어요. 사카에역에서 도보 5분.",
+          "i18n": {
+            "en": {
+              "name": "Hisaya-odori Park (the start)",
+              "description": "The parade sets off here, and it is the closest view of the three unifiers in costume. Five minutes on foot from Sakae Station."
+            },
+            "ja": {
+              "name": "久屋大通公園（出発地点）",
+              "description": "パレードの出発地点で、三英傑の装束を最も間近に見られます。栄駅から徒歩5分。"
+            }
+          }
         },
         {
           "name": "나고야성 앞 (도착 지점)",
-          "description": "퍼레이드 종점인 나고야성 앞에서 성을 배경으로 화려한 갑옷 행렬을 감상할 수 있어요. 기념사진 포인트로 최고예요."
+          "description": "퍼레이드 종점인 나고야성 앞에서 성을 배경으로 화려한 갑옷 행렬을 감상할 수 있어요. 기념사진 포인트로 최고예요.",
+          "i18n": {
+            "en": {
+              "name": "In front of Nagoya Castle (the finish)",
+              "description": "The parade ends in front of Nagoya Castle, where you can watch the armoured procession with the castle behind it — the best spot for photographs."
+            },
+            "ja": {
+              "name": "名古屋城前（到着地点）",
+              "description": "パレードの終点である名古屋城前では、城を背景に華やかな甲冑行列を鑑賞できます。記念撮影には最高のポイントです。"
+            }
+          }
         }
       ],
       "food": [
         {
           "name": "나고야 모닝 서비스",
-          "description": "나고야 카페의 명물 '모닝 서비스' — 커피 한 잔 값으로 토스트·삶은 달걀이 함께 나와요. 마쓰리 당일 아침 현지 카페에서 꼭 경험해보세요."
+          "description": "나고야 카페의 명물 '모닝 서비스' — 커피 한 잔 값으로 토스트·삶은 달걀이 함께 나와요. 마쓰리 당일 아침 현지 카페에서 꼭 경험해보세요.",
+          "i18n": {
+            "en": {
+              "name": "Nagoya’s morning service",
+              "description": "A Nagoya café institution: order a coffee and toast and a boiled egg come with it. Worth doing at a local café on the morning of the festival."
+            },
+            "ja": {
+              "name": "名古屋のモーニングサービス",
+              "description": "名古屋の喫茶店の名物「モーニングサービス」。コーヒー一杯の値段でトーストとゆで卵が付いてきます。祭り当日の朝に地元の喫茶店でぜひ。"
+            }
+          }
         },
         {
           "name": "미소 돈카츠 (味噌カツ)",
-          "description": "나고야 명물. 돼지고기 커틀릿에 진한 핫초미소 소스를 얹은 요리. '야바톤' 등에서 맛볼 수 있어요."
+          "description": "나고야 명물. 돼지고기 커틀릿에 진한 핫초미소 소스를 얹은 요리. '야바톤' 등에서 맛볼 수 있어요.",
+          "i18n": {
+            "en": {
+              "name": "Miso tonkatsu",
+              "description": "A Nagoya speciality: a pork cutlet under a rich hatcho miso sauce. Yabaton is one place to try it."
+            },
+            "ja": {
+              "name": "味噌カツ",
+              "description": "名古屋名物。豚カツに濃厚な八丁味噌だれをかけた一品。矢場とんなどで味わえます。"
+            }
+          }
         }
       ],
       "nameJa": "名古屋まつり",
@@ -620,7 +880,13 @@
           "scale": "Large",
           "crowd": "One of Nagoya’s largest events, so the whole centre is busy. Public transport is strongly advised, and restaurants nearby fill up — eat lunch early.",
           "whatToWear": "October days in Nagoya are pleasant but evenings turn cool. Bring a light jacket.",
-          "budget": "Free to watch. Nagoya Castle admission 500 yen. Meals 1,000–2,000 yen a head."
+          "budget": "Free to watch. Nagoya Castle admission 500 yen. Meals 1,000–2,000 yen a head.",
+          "tags": [
+            "Three unifiers parade",
+            "Largest in Tokai",
+            "Historical costume",
+            "Nagoya Castle"
+          ]
         },
         "ja": {
           "name": "名古屋まつり",
@@ -643,7 +909,13 @@
           "scale": "大規模",
           "crowd": "名古屋で最大級の行事のため、都心全体が混み合います。公共交通の利用を強くおすすめします。周りの飲食店は満席になりやすいので、昼食は早めに済ませてください。",
           "whatToWear": "10月の名古屋は日中は心地よいものの夕方は冷えます。軽い上着をお持ちください。",
-          "budget": "見物は無料です。名古屋城の入場は500円。食事は一人1,000〜2,000円。"
+          "budget": "見物は無料です。名古屋城の入場は500円。食事は一人1,000〜2,000円。",
+          "tags": [
+            "三英傑パレード",
+            "東海最大",
+            "歴史衣装",
+            "名古屋城"
+          ]
         }
       },
       "image": "images/nagoya_matsuri.jpg",

@@ -169,5 +169,311 @@
     "images/nakameguro/7.png",
     "images/nakameguro/8.png",
     "images/nakameguro/9.png"
-  ]
+  ],
+  "i18n": {
+    "en": {
+      "title": "Nakameguro",
+      "description": "Tokyo’s most romantic neighbourhood, where 800 cherry trees follow the Meguro River. A riverside walk lined with cafés and boutiques that wears a different face each season.",
+      "intro": [
+        "The pink tunnel formed by 800 cherry trees along the Meguro River is Tokyo at its most romantic. After dark the pink lanterns come on, and petals drift on the water — the image travellers the world over come for.",
+        "But Nakameguro is not only about the blossoms. The narrow streets on either bank are packed with specialty coffee roasters, small boutiques and old izakaya, so the walking stays good in the seasons when nothing is in flower.",
+        "It is one stop from Shibuya, yet it lacks the clamour of a tourist district. This is a neighbourhood for following the river slowly and stepping into whatever shop appeals, rather than setting out for a destination."
+      ],
+      "facts": [
+        {
+          "label": "Access",
+          "value": "One stop from Shibuya"
+        },
+        {
+          "label": "Station",
+          "value": "Nakameguro Station"
+        },
+        {
+          "label": "Vibe",
+          "value": "A walk along the river"
+        },
+        {
+          "label": "Best",
+          "value": "Late March · dusk"
+        },
+        {
+          "label": "Spots",
+          "value": "7 places"
+        }
+      ],
+      "route": [
+        {
+          "name": "Nakameguro Station",
+          "description": "The start of the walk, on the Tokyu Toyoko and Hibiya lines",
+          "time": "15:00",
+          "badge": "Start"
+        },
+        {
+          "name": "Onibus Coffee",
+          "description": "Specialty coffee in a converted old house beside the railway. From the window upstairs you watch the trains go by",
+          "time": "15:10"
+        },
+        {
+          "name": "The Meguro River walk",
+          "description": "The stretch where 800 cherry trees close over the water. Good walking along the bank in any season",
+          "time": "15:40"
+        },
+        {
+          "name": "Horaibashi Bridge",
+          "description": "The official photo spot, where river and blossom fill the widest frame",
+          "time": "16:00"
+        },
+        {
+          "name": "Traveler’s Factory",
+          "description": "The flagship of the vintage stationery brand built around the pleasure of travel — the home of the Traveler’s Notebook",
+          "time": "16:20"
+        },
+        {
+          "name": "Starbucks Reserve Roastery",
+          "description": "The largest Starbucks in the world. The fourth-floor terrace is the best seat of the cherry season",
+          "time": "17:00"
+        },
+        {
+          "name": "Seirinkan",
+          "description": "Counted among Tokyo’s three great wood-fired pizzerias. Two pizzas only: margherita and marinara",
+          "time": "18:30",
+          "badge": "End"
+        }
+      ],
+      "seasons": [
+        {
+          "season": "Spring",
+          "note": "The trees open around 20 March, reach full bloom about the 27th and are over by 3 April. They are lit until 8pm after sunset, and in this season the whole riverside fills with people."
+        },
+        {
+          "season": "Summer",
+          "note": "The cherry trees turn deep green and shade the bank. The crowds thin out considerably, and this is the easiest season to get a table at a café."
+        },
+        {
+          "season": "Autumn",
+          "note": "The cherry leaves turn red and the walk becomes an avenue of autumn colour. It is far less known than the blossom season, so the walking is quiet."
+        },
+        {
+          "season": "Winter",
+          "note": "Some years the bare branches are strung with lights. The riverside is empty, and the indoor cafés and izakaya become the centre of the neighbourhood instead."
+        }
+      ],
+      "cafes": [
+        {
+          "name": "Starbucks Reserve Roastery Tokyo",
+          "description": "The largest in the world, and the terrace for the blossom",
+          "score": "4.2",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13231942/"
+        },
+        {
+          "name": "I'm Donut? Nakameguro",
+          "description": "Tokyo’s best-known raw doughnuts",
+          "score": "3.9",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13269567/"
+        },
+        {
+          "name": "Onibus Coffee",
+          "description": "Specialty coffee in an old house beside the railway",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13191293/"
+        },
+        {
+          "name": "Cafe Facon",
+          "description": "A craftsman’s café, brewing by nel drip",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13056736/"
+        },
+        {
+          "name": "Sidewalk Stand",
+          "description": "An espresso stand for the riverside walk",
+          "score": "3.6",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13180768/"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Seirinkan",
+          "description": "The summit of Tokyo’s three great wood-fired pizzas",
+          "score": "4.1",
+          "link": "https://tabelog.com/tokyo/A1317/A131701/13003188/"
+        },
+        {
+          "name": "Kushiwakamaru",
+          "description": "The temple of yakitori at an unbeatable price",
+          "score": "4.0",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13003193/"
+        },
+        {
+          "name": "Oniyanma Nakameguro",
+          "description": "A modern, finely judged udon house",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13199054/"
+        },
+        {
+          "name": "Beef Kitchen",
+          "description": "Wagyu yakiniku at a sensible price",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13054178/"
+        },
+        {
+          "name": "Totorou",
+          "description": "An izakaya specialising in fresh seafood",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13212411/"
+        }
+      ]
+    },
+    "ja": {
+      "title": "中目黒",
+      "description": "目黒川沿いに800本の桜が続く、東京で最もロマンチックな街。川沿いのカフェやセレクトショップが並ぶ散歩道は、季節ごとに違う顔を見せます。",
+      "intro": [
+        "目黒川沿いに続く800本の桜がつくる桜色のトンネルは、東京随一のロマンです。夜になると灯るピンクの提灯と、川面に映る花びら。世界中の旅行者が憧れる光景です。",
+        "もっとも、中目黒は桜だけの街ではありません。川の両側に伸びる細い道には、スペシャルティコーヒーの焙煎所、小さなセレクトショップ、古い居酒屋がぎっしりと並び、花のない季節でも歩く楽しさはそのまま残ります。",
+        "渋谷から一駅という近さでありながら、観光地にありがちな騒がしさがありません。目的地を決めるよりも、川沿いをゆっくり歩いて気に入った店に入る。そのほうがこの街には似合います。"
+      ],
+      "facts": [
+        {
+          "label": "アクセス",
+          "value": "渋谷から一駅"
+        },
+        {
+          "label": "駅",
+          "value": "中目黒駅"
+        },
+        {
+          "label": "雰囲気",
+          "value": "川沿いの散歩"
+        },
+        {
+          "label": "ベスト",
+          "value": "3月下旬・夕暮れ"
+        },
+        {
+          "label": "スポット",
+          "value": "7か所"
+        }
+      ],
+      "route": [
+        {
+          "name": "中目黒駅",
+          "description": "散歩の出発点。東急東横線と日比谷線が通ります",
+          "time": "15:00",
+          "badge": "出発"
+        },
+        {
+          "name": "オニバスコーヒー",
+          "description": "線路脇の古民家を改装したスペシャルティコーヒー。2階の窓際から通り過ぎる電車が見えます",
+          "time": "15:10"
+        },
+        {
+          "name": "目黒川の遊歩道",
+          "description": "800本の桜が川を覆う区間。桜の季節でなくても水辺を歩くのが気持ちよい道です",
+          "time": "15:40"
+        },
+        {
+          "name": "宝来橋",
+          "description": "川と桜が最も広く収まる公式の撮影スポット",
+          "time": "16:00"
+        },
+        {
+          "name": "トラベラーズファクトリー",
+          "description": "旅のときめきをテーマにしたヴィンテージ文具の本店。トラベラーズノートの聖地です",
+          "time": "16:20"
+        },
+        {
+          "name": "スターバックス リザーブ ロースタリー",
+          "description": "世界最大規模のスターバックス。4階のテラスが桜の季節の特等席です",
+          "time": "17:00"
+        },
+        {
+          "name": "聖林館",
+          "description": "東京三大石窯ピッツァに数えられる店。マルゲリータとマリナーラの二種類だけ",
+          "time": "18:30",
+          "badge": "終点"
+        }
+      ],
+      "seasons": [
+        {
+          "season": "春",
+          "note": "3月20日ごろに開花し、3月27日前後に満開、4月3日ごろには散ります。日没後は午後8時までライトアップされ、この時期は川沿い一帯が人で埋まります。"
+        },
+        {
+          "season": "夏",
+          "note": "桜が濃い緑になり、川沿いに木陰をつくります。人が大きく減り、カフェの席を取るのが最も楽な季節です。"
+        },
+        {
+          "season": "秋",
+          "note": "桜の葉が赤く色づき、紅葉の散歩道になります。桜の季節ほど知られていないので、静かに歩けます。"
+        },
+        {
+          "season": "冬",
+          "note": "葉の落ちた枝に照明が掛かる年があります。川沿いは閑散とし、代わりに屋内のカフェや居酒屋がこの街の中心になります。"
+        }
+      ],
+      "cafes": [
+        {
+          "name": "スターバックス リザーブ ロースタリー 東京",
+          "description": "世界最大規模であり、桜のテラスをもつ店",
+          "score": "4.2",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13231942/"
+        },
+        {
+          "name": "アイムドーナツ？ 中目黒",
+          "description": "東京を代表する生ドーナツの名店",
+          "score": "3.9",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13269567/"
+        },
+        {
+          "name": "オニバスコーヒー",
+          "description": "線路脇の趣ある古民家のスペシャルティコーヒー",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13191293/"
+        },
+        {
+          "name": "カフェ ファソン",
+          "description": "ネルドリップにこだわる職人のカフェ",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13056736/"
+        },
+        {
+          "name": "サイドウォークスタンド",
+          "description": "川沿いの散歩に持ち歩くエスプレッソスタンド",
+          "score": "3.6",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13180768/"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "聖林館",
+          "description": "東京三大石窯ピッツァの頂点",
+          "score": "4.1",
+          "link": "https://tabelog.com/tokyo/A1317/A131701/13003188/"
+        },
+        {
+          "name": "串若丸",
+          "description": "コストパフォーマンス抜群の焼き鳥の聖地",
+          "score": "4.0",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13003193/"
+        },
+        {
+          "name": "おにやんま 中目黒",
+          "description": "モダンで端正なうどんの店",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13199054/"
+        },
+        {
+          "name": "ビーフキッチン",
+          "description": "手ごろな価格の和牛焼肉",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13054178/"
+        },
+        {
+          "name": "ととろう",
+          "description": "新鮮な海鮮が自慢の居酒屋",
+          "score": "3.7",
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131701/13212411/"
+        }
+      ]
+    }
+  }
 }

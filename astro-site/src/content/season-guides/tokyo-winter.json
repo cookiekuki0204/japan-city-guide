@@ -49,7 +49,12 @@
             "Weekday evenings are busy too, but the street is wide enough to walk comfortably"
           ],
           "venueName": "Marunouchi Nakadori",
-          "venueAccess": "Tokyo Station Marunouchi exit, 3 min walk"
+          "venueAccess": "Tokyo Station Marunouchi exit, 3 min walk",
+          "tags": [
+            "Tokyo Station",
+            "Tree-lined avenue",
+            "Champagne gold"
+          ]
         },
         "ja": {
           "name": "丸の内イルミネーション",
@@ -65,7 +70,12 @@
             "平日の夜も人は多いですが、道幅が広く歩きにくいほどではありません"
           ],
           "venueName": "丸の内仲通り",
-          "venueAccess": "東京駅丸の内出口 徒歩3分"
+          "venueAccess": "東京駅丸の内出口 徒歩3分",
+          "tags": [
+            "東京駅",
+            "並木道",
+            "シャンパンゴールド"
+          ]
         }
       },
       "image": "images/marunouchi_illumi.jpg",
@@ -118,7 +128,12 @@
             "A queue forms at the photo spot on weekend evenings; weekdays are easier"
           ],
           "venueName": "Keyakizaka-dori, Roppongi Hills",
-          "venueAccess": "Roppongi Station, 5 min walk"
+          "venueAccess": "Roppongi Station, 5 min walk",
+          "tags": [
+            "Tokyo Tower",
+            "Roppongi Hills",
+            "Photo spot"
+          ]
         },
         "ja": {
           "name": "六本木けやき坂イルミネーション",
@@ -133,7 +148,12 @@
             "週末の夜は撮影場所に列ができます。平日のほうがゆとりがあります"
           ],
           "venueName": "六本木ヒルズ けやき坂通り",
-          "venueAccess": "六本木駅 徒歩5分"
+          "venueAccess": "六本木駅 徒歩5分",
+          "tags": [
+            "東京タワー",
+            "六本木ヒルズ",
+            "撮影スポット"
+          ]
         }
       },
       "image": "images/keyakizaka_illumi.jpg",
@@ -183,7 +203,11 @@
             "It often ends on Christmas Day, so check the dates if visiting in late December"
           ],
           "venueName": "Tokyo Midtown lawn",
-          "venueAccess": "Direct from Roppongi Station"
+          "venueAccess": "Direct from Roppongi Station",
+          "tags": [
+            "Roppongi",
+            "Lawn plaza"
+          ]
         },
         "ja": {
           "name": "東京ミッドタウン イルミネーション",
@@ -197,7 +221,11 @@
             "クリスマスで終了する年が多いため、12月下旬の訪問は期間をご確認ください"
           ],
           "venueName": "東京ミッドタウン 芝生広場",
-          "venueAccess": "六本木駅直結"
+          "venueAccess": "六本木駅直結",
+          "tags": [
+            "六本木",
+            "芝生広場"
+          ]
         }
       },
       "image": "images/midtown_illumi.jpg",

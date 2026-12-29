@@ -5,5 +5,15 @@
   "region": "kanto",
   "emoji": "🏙️",
   "color": "#e11d48",
-  "description": "일본의 심장, 도심 속 꽃구경부터 성대한 마쓰리까지"
+  "description": "일본의 심장, 도심 속 꽃구경부터 성대한 마쓰리까지",
+  "i18n": {
+    "en": {
+      "name": "Tokyo",
+      "description": "Japan’s beating heart — hanami in the middle of the city, and festivals on a grand scale"
+    },
+    "ja": {
+      "name": "東京",
+      "description": "日本の心臓。都心での花見から盛大な祭りまで"
+    }
+  }
 }

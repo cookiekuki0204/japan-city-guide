@@ -43,17 +43,47 @@
         {
           "name": "노무라 미술관 (Nomura Museum)",
           "description": "철학의 길 남쪽 난젠지 인근에 위치하며, 일본의 다도 유물과 회화를 전문으로 전시합니다. 사색적인 산책길의 분위기와 가장 잘 어울리는 정적인 예술 공간입니다.",
-          "image": "images/nomura_museum.jpg"
+          "image": "images/nomura_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nomura Museum",
+              "description": "Near Nanzen-ji at the southern end of the Philosopher’s Path, devoted to tea ceremony objects and painting. A still, contemplative space that suits the mood of the walk exactly."
+            },
+            "ja": {
+              "name": "野村美術館",
+              "description": "哲学の道の南、南禅寺の近くにあり、日本の茶道具と絵画を専門に展示しています。思索的な散歩道の雰囲気に最もよく合う静かな芸術の空間です。"
+            }
+          }
         },
         {
           "name": "은각사 / 긴카쿠지 (Ginkakuji Temple)",
           "description": "철학의 길 북쪽 기점이자 유네스코 세계문화유산입니다. 15세기 무로마치 시대의 절제된 미학을 간직한 은각과 정교한 모래 정원이 역사의 깊이를 더해줍니다.",
-          "image": "images/ginkakuji.jpg"
+          "image": "images/ginkakuji.jpg",
+          "i18n": {
+            "en": {
+              "name": "Ginkaku-ji (Silver Pavilion)",
+              "description": "The northern end of the Philosopher’s Path, and a UNESCO World Heritage Site. The restrained aesthetic of the 15th-century Muromachi period survives in the pavilion, and the meticulous sand garden deepens the sense of history."
+            },
+            "ja": {
+              "name": "銀閣寺",
+              "description": "哲学の道の北の起点であり、ユネスコ世界文化遺産です。15世紀の室町時代の抑制された美意識を今に残す銀閣と、精緻な砂の庭が歴史の深みを添えます。"
+            }
+          }
         },
         {
           "name": "난젠지 수인각 (Suirokaku Water Bridge)",
           "description": "전통 사찰 경내를 가로지르는 붉은 벽돌의 로마식 아치형 수로입니다. 동양의 고찰과 서양식 근대 건축이 만난 비현실적이고 유니크한 풍경을 선사합니다.",
-          "image": "images/suirokaku.jpg"
+          "image": "images/suirokaku.jpg",
+          "i18n": {
+            "en": {
+              "name": "Suirokaku aqueduct at Nanzen-ji",
+              "description": "A red-brick Roman-style arched aqueduct running straight through the temple grounds. An old Eastern temple meeting Western modern engineering makes a scene that hardly seems real."
+            },
+            "ja": {
+              "name": "南禅寺 水路閣",
+              "description": "伝統的な寺の境内を横切る赤れんがのローマ式アーチの水路です。東洋の古刹と西洋の近代建築が出会った、現実離れした独特の風景を見せてくれます。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -61,19 +91,49 @@
           "name": "요지야 카페",
           "description": "정원을 바라보는 전통 다다미 카페",
           "score": "4.1",
-          "mapQuery": "よじやカフェ 銀閣寺店"
+          "mapQuery": "よじやカフェ 銀閣寺店",
+          "i18n": {
+            "en": {
+              "name": "Yojiya Café",
+              "description": "A traditional tatami café looking onto a garden"
+            },
+            "ja": {
+              "name": "よーじやカフェ",
+              "description": "庭を眺める伝統的な畳のカフェ"
+            }
+          }
         },
         {
           "name": "카페 테르미누스",
           "description": "철길 옆 빈티지한 감성",
           "score": "4.3",
-          "mapQuery": "Cafe Terminus"
+          "mapQuery": "Cafe Terminus",
+          "i18n": {
+            "en": {
+              "name": "Café Terminus",
+              "description": "Vintage feeling, beside the railway line"
+            },
+            "ja": {
+              "name": "カフェ テルミヌス",
+              "description": "線路のそばのヴィンテージな趣"
+            }
+          }
         },
         {
           "name": "고스펠",
           "description": "앤틱한 유럽풍 건물의 디저트 카페",
           "score": "4.2",
-          "mapQuery": "Gospel Kyoto"
+          "mapQuery": "Gospel Kyoto",
+          "i18n": {
+            "en": {
+              "name": "Gospel",
+              "description": "A dessert café in an antique European-style building"
+            },
+            "ja": {
+              "name": "ゴスペル",
+              "description": "アンティークな洋館のデザートカフェ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -81,19 +141,49 @@
           "name": "오멘",
           "description": "정갈한 우동과 텐푸라 전문점",
           "score": "4.4",
-          "mapQuery": "おめん 銀閣寺本店"
+          "mapQuery": "おめん 銀閣寺本店",
+          "i18n": {
+            "en": {
+              "name": "Omen",
+              "description": "A specialist in beautifully made udon and tempura"
+            },
+            "ja": {
+              "name": "おめん",
+              "description": "端正なうどんと天ぷらの専門店"
+            }
+          }
         },
         {
           "name": "히노데 우동",
           "description": "걸쭉한 카레우동의 성지",
           "score": "4.5",
-          "mapQuery": "日の出うどん"
+          "mapQuery": "日の出うどん",
+          "i18n": {
+            "en": {
+              "name": "Hinode Udon",
+              "description": "The temple of thick, rich curry udon"
+            },
+            "ja": {
+              "name": "日の出うどん",
+              "description": "とろみのあるカレーうどんの聖地"
+            }
+          }
         },
         {
           "name": "에이칸도 오차야",
           "description": "사찰 내에서 즐기는 정갈한 소바",
           "score": "4.0",
-          "mapQuery": "永観堂 茶店"
+          "mapQuery": "永観堂 茶店",
+          "i18n": {
+            "en": {
+              "name": "Eikando Ochaya",
+              "description": "Well-made soba within the temple grounds"
+            },
+            "ja": {
+              "name": "永観堂 お茶屋",
+              "description": "寺の境内で味わう端正なそば"
+            }
+          }
         }
       ],
       "i18n": {
@@ -152,17 +242,47 @@
         {
           "name": "교토 시립 박물관 (Kyoto City Museum of Art)",
           "description": "기요미즈데라 하단 오카자키 지역과 가깝습니다. 화려한 근대 건축물 내에서 전통 공예부터 현대 미술까지 교토의 예술적 가치를 박물관급 전시로 감상할 수 있습니다.",
-          "image": "images/kyoto_museum.jpg"
+          "image": "images/kyoto_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kyoto City Museum of Art",
+              "description": "Close to the Okazaki area below Kiyomizu-dera. Inside a handsome piece of modern architecture, displays of museum quality cover Kyoto’s artistic achievement from traditional crafts to contemporary art."
+            },
+            "ja": {
+              "name": "京都市美術館",
+              "description": "清水寺の下の岡崎地区に近い場所にあります。華やかな近代建築の中で、伝統工芸から現代美術まで京都の芸術的価値を博物館級の展示で鑑賞できます。"
+            }
+          }
         },
         {
           "name": "산넨자카 & 니넨자카 (Sannenzaka & Ninenzaka)",
           "description": "기요미즈데라로 이어지는 유서 깊은 돌담길입니다. 에도 시대의 가옥들이 완벽하게 보존되어 있어 걷는 것만으로도 수백 년 전 교토의 역사 속으로 들어온 듯한 기분을 느끼게 합니다.",
-          "image": "images/sannenzaka.jpg"
+          "image": "images/sannenzaka.jpg",
+          "i18n": {
+            "en": {
+              "name": "Sannenzaka and Ninenzaka",
+              "description": "The historic stone-walled lanes leading up to Kiyomizu-dera. The Edo-period houses are perfectly preserved, and simply walking up them feels like stepping into the Kyoto of centuries ago."
+            },
+            "ja": {
+              "name": "産寧坂・二年坂",
+              "description": "清水寺へ続く由緒ある石畳の坂道です。江戸時代の家屋が完全に保存されており、歩くだけで数百年前の京都の歴史の中に入り込んだような気持ちになります。"
+            }
+          }
         },
         {
           "name": "즈이구도 태내 체험 (Zuigu-do Tainei-meguri)",
           "description": "기요미즈데라 경내에 위치한 유니크한 체험 장소입니다. 아무것도 보이지 않는 칠흑 같은 어둠 속을 벽을 짚으며 걷는 '태내 체험'을 통해 마음을 정화하고 소원을 비는 특별한 경험을 할 수 있습니다.",
-          "image": "images/zuigudo.jpg"
+          "image": "images/zuigudo.jpg",
+          "i18n": {
+            "en": {
+              "name": "Zuigu-do Tainai-meguri",
+              "description": "An unusual experience within the Kiyomizu-dera grounds. In the tainai-meguri you walk through pitch darkness with one hand on the wall — a rite of cleansing the mind and making a wish."
+            },
+            "ja": {
+              "name": "随求堂 胎内めぐり",
+              "description": "清水寺の境内にある独特の体験の場です。何も見えない漆黒の闇の中を壁を伝って歩く「胎内めぐり」を通じて、心を清め願いをかける特別な体験ができます。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -170,19 +290,49 @@
           "name": "카스미",
           "description": "청수사 근처 말차 디저트 맛집",
           "score": "4.2",
-          "mapQuery": "Kasumi Kyoto"
+          "mapQuery": "Kasumi Kyoto",
+          "i18n": {
+            "en": {
+              "name": "Kasumi",
+              "description": "Good matcha desserts near Kiyomizu-dera"
+            },
+            "ja": {
+              "name": "かすみ",
+              "description": "清水寺の近くの抹茶デザートの名店"
+            }
+          }
         },
         {
           "name": "스타벅스 니넨자카",
           "description": "다다미가 있는 세계 유일의 매장",
           "score": "4.4",
-          "mapQuery": "スターバックス コーヒー 京都二寧坂ヤサカ茶屋店"
+          "mapQuery": "スターバックス コーヒー 京都二寧坂ヤサカ茶屋店",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Ninenzaka",
+              "description": "The only branch in the world with tatami rooms"
+            },
+            "ja": {
+              "name": "スターバックス 二寧坂店",
+              "description": "畳の座敷がある世界で唯一の店舗"
+            }
+          }
         },
         {
           "name": "후지나미",
           "description": "당고와 녹차 세트가 유명한 곳",
           "score": "4.1",
-          "mapQuery": "藤菜美"
+          "mapQuery": "藤菜美",
+          "i18n": {
+            "en": {
+              "name": "Fujinami",
+              "description": "Known for its dango and green tea sets"
+            },
+            "ja": {
+              "name": "藤菜美",
+              "description": "団子と緑茶のセットで知られる店"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -190,19 +340,49 @@
           "name": "오카베야",
           "description": "교토 전통 유바 요리 전문",
           "score": "4.3",
-          "mapQuery": "おかべ家"
+          "mapQuery": "おかべ家",
+          "i18n": {
+            "en": {
+              "name": "Okabeya",
+              "description": "A specialist in Kyoto’s traditional yuba cooking"
+            },
+            "ja": {
+              "name": "岡部家",
+              "description": "京都の伝統的な湯葉料理の専門店"
+            }
+          }
         },
         {
           "name": "가츠쿠라",
           "description": "바삭함이 일품인 교토식 돈카츠",
           "score": "4.5",
-          "mapQuery": "かつくら 名代とんかつ"
+          "mapQuery": "かつくら 名代とんかつ",
+          "i18n": {
+            "en": {
+              "name": "Katsukura",
+              "description": "Kyoto-style tonkatsu, exceptionally crisp"
+            },
+            "ja": {
+              "name": "かつくら",
+              "description": "さくさくの食感が見事な京都流のとんかつ"
+            }
+          }
         },
         {
           "name": "유도후 분쇼고",
           "description": "정갈한 교토식 두부 요리",
           "score": "4.2",
-          "mapQuery": "湯豆腐 噴水"
+          "mapQuery": "湯豆腐 噴水",
+          "i18n": {
+            "en": {
+              "name": "Yudofu Bunshogo",
+              "description": "Carefully made Kyoto-style tofu dishes"
+            },
+            "ja": {
+              "name": "湯豆腐 文荘庵",
+              "description": "端正な京都流の豆腐料理"
+            }
+          }
         }
       ],
       "i18n": {
@@ -261,17 +441,47 @@
         {
           "name": "후쿠다 미술관 (Fukuda Art Museum)",
           "description": "도게츠교 근처에 위치한 이 미술관은 세련된 현대식 건축물 내에서 교토 출신 화가들의 걸작을 감상할 수 있는 곳입니다. 특히 카페에서 바라보는 도게츠교와 오이강의 파노라마 뷰는 그 자체로 하나의 예술 작품입니다.",
-          "image": "images/fukuda_art_museum.jpg"
+          "image": "images/fukuda_art_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Fukuda Art Museum",
+              "description": "Near Togetsukyo Bridge, where masterpieces by Kyoto-born painters hang in a refined modern building. The panoramic view of the bridge and the Oi River from the café is itself a work of art."
+            },
+            "ja": {
+              "name": "福田美術館",
+              "description": "渡月橋の近くにあるこの美術館では、洗練された現代建築の中で京都出身の画家の傑作を鑑賞できます。とりわけカフェから眺める渡月橋と大堰川のパノラマは、それ自体がひとつの芸術作品です。"
+            }
+          }
         },
         {
           "name": "텐류지 (Tenryu-ji Temple)",
           "description": "도게츠교에서 도보 거리에 있는 유네스코 세계문화유산입니다. 14세기에 조성된 \"소겐치 정원\"은 창건 당시의 모습을 그대로 간직하고 있으며, 아라시야마의 풍경을 정원 안으로 끌어들인 \"차경\" 기법의 정수를 보여줍니다.",
-          "image": "images/tenryuji.jpg"
+          "image": "images/tenryuji.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tenryu-ji",
+              "description": "A UNESCO World Heritage Site within walking distance of Togetsukyo. The Sogen-chi garden, laid out in the 14th century, survives exactly as it was created and shows the art of shakkei — borrowed scenery — at its finest, drawing the Arashiyama landscape into the garden itself."
+            },
+            "ja": {
+              "name": "天龍寺",
+              "description": "渡月橋から徒歩圏内にあるユネスコ世界文化遺産です。14世紀に造られた「曹源池庭園」は創建当時の姿をそのまま保ち、嵐山の風景を庭の中に取り込む「借景」の技法の粋を見せています。"
+            }
+          }
         },
         {
           "name": "아라시야마 공원 카메야마 지구 전망대 (Kameyama Park Observatory)",
           "description": "카메야마 공원 정상에 위치한 이곳은 굽이쳐 흐르는 호즈강과 란쿄 계곡, 그리고 그 사이를 지나는 사가노 관광 열차를 한눈에 담을 수 있는 유니크한 조망 포인트입니다. 인파를 벗어나 아라시야마의 대자연을 온전히 느끼기에 최적입니다.",
-          "image": "images/kameyama_view.jpg"
+          "image": "images/kameyama_view.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kameyama Park observatory, Arashiyama Park",
+              "description": "At the top of Kameyama Park, a vantage point taking in the winding Hozu River, the Rankyo gorge and the Sagano sightseeing train passing between them. The best place to leave the crowds behind and take in Arashiyama’s landscape whole."
+            },
+            "ja": {
+              "name": "嵐山公園 亀山地区 展望台",
+              "description": "亀山公園の頂上にあり、曲がりくねって流れる保津川と嵐峡、そしてその間を通る嵯峨野観光鉄道を一望できる独特の眺望ポイントです。人混みを離れて嵐山の大自然を存分に感じるのに最適です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -279,19 +489,49 @@
           "name": "아라비카 커피(%)",
           "description": "도게츠교 뷰가 보이는 세계적 명소",
           "score": "4.4",
-          "mapQuery": "Arabica Kyoto Arashiyama"
+          "mapQuery": "Arabica Kyoto Arashiyama",
+          "i18n": {
+            "en": {
+              "name": "% Arabica Coffee",
+              "description": "A world-renowned spot with a view of Togetsukyo"
+            },
+            "ja": {
+              "name": "アラビカコーヒー（%）",
+              "description": "渡月橋を望む世界的な名店"
+            }
+          }
         },
         {
           "name": "사가노유",
           "description": "공중목욕탕을 개조한 이색적인 분위기의 카페",
           "score": "4.2",
-          "mapQuery": "사가노유"
+          "mapQuery": "사가노유",
+          "i18n": {
+            "en": {
+              "name": "Saganoyu",
+              "description": "A café in a converted public bathhouse, with a character all its own"
+            },
+            "ja": {
+              "name": "嵯峨野湯",
+              "description": "銭湯を改装した異色の雰囲気のカフェ"
+            }
+          }
         },
         {
           "name": "리락쿠마 차야",
           "description": "귀여운 캐릭터 디저트가 가득한 곳",
           "score": "4.1",
-          "mapQuery": "Rilakkuma Sabo Arashiyama"
+          "mapQuery": "Rilakkuma Sabo Arashiyama",
+          "i18n": {
+            "en": {
+              "name": "Rilakkuma Chaya",
+              "description": "Full of charming character desserts"
+            },
+            "ja": {
+              "name": "リラックマ茶房",
+              "description": "かわいいキャラクターのデザートが揃う店"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -299,19 +539,49 @@
           "name": "요시무라",
           "description": "강을 바라보며 먹는 수제 소바 정식",
           "score": "4.3",
-          "mapQuery": "아라시야마 요시무라"
+          "mapQuery": "아라시야마 요시무라",
+          "i18n": {
+            "en": {
+              "name": "Yoshimura",
+              "description": "Handmade soba set meals, looking out at the river"
+            },
+            "ja": {
+              "name": "よしむら",
+              "description": "川を眺めながら味わう手打ちそばの定食"
+            }
+          }
         },
         {
           "name": "타이차즈케 하누",
           "description": "고소한 참깨 소스 도미 오차즈케",
           "score": "4.6",
-          "mapQuery": "아라시야마 하누"
+          "mapQuery": "아라시야마 하누",
+          "i18n": {
+            "en": {
+              "name": "Taichazuke Hanana",
+              "description": "Sea bream ochazuke in a fragrant sesame sauce"
+            },
+            "ja": {
+              "name": "鯛茶漬け はんな",
+              "description": "香ばしいごまだれの鯛茶漬け"
+            }
+          }
         },
         {
           "name": "히로카와",
           "description": "교토에서 손꼽히는 장어덮밥 전문점",
           "score": "4.5",
-          "mapQuery": "우나기 히로카와"
+          "mapQuery": "우나기 히로카와",
+          "i18n": {
+            "en": {
+              "name": "Hirokawa",
+              "description": "One of Kyoto’s most highly regarded unagi restaurants"
+            },
+            "ja": {
+              "name": "広川",
+              "description": "京都でも指折りの鰻丼の専門店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -370,17 +640,47 @@
         {
           "name": "한자 박물관 (Japan Kanji Museum & Library)",
           "description": "기온 거리 입구에 위치하며, 한자의 역사와 문화를 체험형 전시로 즐겁게 배울 수 있는 곳입니다. 자신의 이름을 한자로 확인하거나 다양한 게임을 통해 일본 문화를 이해하기 좋습니다.",
-          "image": "images/kanji_museum.jpg"
+          "image": "images/kanji_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Japan Kanji Museum & Library",
+              "description": "At the entrance to Gion, teaching the history and culture of kanji through hands-on displays. A good place to find your own name in kanji and to understand Japanese culture through games."
+            },
+            "ja": {
+              "name": "漢字ミュージアム（漢字博物館・図書館）",
+              "description": "祇園の通りの入口にあり、漢字の歴史と文化を体験型の展示で楽しく学べる場所です。自分の名前を漢字で確かめたり、さまざまなゲームを通じて日本文化を理解するのに適しています。"
+            }
+          }
         },
         {
           "name": "야사카 신사 (Yasaka Shrine)",
           "description": "마루야마 공원과 바로 연결된 교토의 상징적인 신사입니다. 액운을 물리치고 복을 기원하는 곳으로, 밤마다 수백 개의 제등이 불을 밝히는 무대(부덴)의 모습이 매우 환상적입니다.",
-          "image": "images/yasaka_shrine.jpg"
+          "image": "images/yasaka_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Yasaka Shrine",
+              "description": "Kyoto’s emblematic shrine, connected directly to Maruyama Park. People come to ward off misfortune and pray for good fortune, and the sight of the stage lit by hundreds of lanterns each night is quite magical."
+            },
+            "ja": {
+              "name": "八坂神社",
+              "description": "円山公園と直接つながる京都を象徴する神社です。厄を払い福を祈る場所であり、毎晩数百の提灯に火が灯る舞殿の姿はたいへん幻想的です。"
+            }
+          }
         },
         {
           "name": "기온 시라카와 (Gion Shirakawa)",
           "description": "공원에서 조금만 걸어 내려오면 만날 수 있는 보존 지구입니다. 수양버들이 늘어진 수로를 따라 전통 찻집(차야)들이 늘어서 있으며, 운이 좋으면 이동하는 게이코나 마이코를 마주칠 수 있는 유니크한 분위기의 거리입니다.",
-          "image": "images/gion_shirakawa.jpg"
+          "image": "images/gion_shirakawa.jpg",
+          "i18n": {
+            "en": {
+              "name": "Gion Shirakawa",
+              "description": "A preservation district a short walk down from the park. Traditional chaya line a canal hung with weeping willows, and with luck you may pass a geiko or maiko on her way — a street with an atmosphere found nowhere else."
+            },
+            "ja": {
+              "name": "祇園白川",
+              "description": "公園から少し下ると出会える保存地区です。しだれ柳が垂れる水路に沿って伝統的な茶屋が並び、運がよければ移動中の芸妓や舞妓に出会える、独特の雰囲気の通りです。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -388,13 +688,33 @@
           "name": "기온 키타가와 한베",
           "description": "150년 전통의 고급 말차 디저트 카페",
           "score": "4.4",
-          "mapQuery": "Gion Kitagawa Hanbee"
+          "mapQuery": "Gion Kitagawa Hanbee",
+          "i18n": {
+            "en": {
+              "name": "Gion Kitagawa Hanbee",
+              "description": "A refined matcha dessert café with 150 years behind it"
+            },
+            "ja": {
+              "name": "祇園 北川半兵衛",
+              "description": "150年の伝統をもつ上質な抹茶デザートのカフェ"
+            }
+          }
         },
         {
           "name": "카기젠 요시후사",
           "description": "쿠즈키리(칡국수)가 유명한 전통 디저트 맛집",
           "score": "4.5",
-          "mapQuery": "鍵善良房 四条本店"
+          "mapQuery": "鍵善良房 四条本店",
+          "i18n": {
+            "en": {
+              "name": "Kagizen Yoshifusa",
+              "description": "A traditional sweet shop famous for its kuzukiri"
+            },
+            "ja": {
+              "name": "鍵善良房",
+              "description": "くずきりで知られる伝統的な甘味の名店"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -402,13 +722,33 @@
           "name": "이즈우",
           "description": "교토식 고등어 초밥의 명가",
           "score": "4.4",
-          "mapQuery": "いづう"
+          "mapQuery": "いづう",
+          "i18n": {
+            "en": {
+              "name": "Izuu",
+              "description": "The great house of Kyoto-style mackerel sushi"
+            },
+            "ja": {
+              "name": "いづう",
+              "description": "京都流の鯖寿司の名家"
+            }
+          }
         },
         {
           "name": "기온 후지토라",
           "description": "고택에서 즐기는 정갈한 솥밥 정식",
           "score": "4.1",
-          "mapQuery": "祇園 藤寅"
+          "mapQuery": "祇園 藤寅",
+          "i18n": {
+            "en": {
+              "name": "Gion Fujitora",
+              "description": "Carefully made kamameshi set meals in an old house"
+            },
+            "ja": {
+              "name": "祇園 ふじ虎",
+              "description": "古民家で味わう端正な釜めしの定食"
+            }
+          }
         }
       ],
       "i18n": {
@@ -463,17 +803,47 @@
         {
           "name": "교토 국제 만화 박물관 (Kyoto International Manga Museum)",
           "description": "니조성에서 도보 10~15분 거리에 있는 곳으로, 폐교된 초등학교 건물을 개조해 만들었습니다. 약 30만 권의 만화책 소장본과 전시를 통해 일본 만화의 역사를 한눈에 볼 수 있는 독특한 박물관입니다.",
-          "image": "images/kyoto_manga_museum.jpg"
+          "image": "images/kyoto_manga_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kyoto International Manga Museum",
+              "description": "Ten to fifteen minutes on foot from Nijo Castle, in a converted former primary school. Some 300,000 volumes and its displays make it an unusual museum where the history of Japanese manga can be taken in at a glance."
+            },
+            "ja": {
+              "name": "京都国際マンガミュージアム",
+              "description": "二条城から徒歩10〜15分の場所にあり、廃校になった小学校の校舎を改装して作られました。約30万冊の漫画の蔵書と展示を通じて、日本の漫画の歴史を一望できる独特の博物館です。"
+            }
+          }
         },
         {
           "name": "교토 어소 / 쿄토교엔 (Kyoto Imperial Palace)",
           "description": "니조성이 쇼군의 거처였다면, 이곳은 천황이 거주했던 곳입니다. 방대한 부지의 공원과 전통 궁궐 건축을 통해 일본 황실의 역사적 품격을 느낄 수 있습니다.",
-          "image": "images/kyoto_imperial_palace.jpg"
+          "image": "images/kyoto_imperial_palace.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kyoto Imperial Palace and Gyoen",
+              "description": "If Nijo Castle was the shogun’s residence, this is where the Emperor lived. The vast park and the traditional palace architecture convey the historical dignity of the Japanese imperial house."
+            },
+            "ja": {
+              "name": "京都御所・京都御苑",
+              "description": "二条城が将軍の住まいであったとすれば、ここは天皇が暮らした場所です。広大な敷地の公園と伝統的な宮殿建築から、日本の皇室の歴史的な品格を感じられます。"
+            }
+          }
         },
         {
           "name": "미카네 신사 (Mikane Shrine)",
           "description": "니조성 근처 주택가에 위치한 작은 신사지만, 황금빛 토리이로 매우 유명합니다. 금운(돈복)을 불러온다는 유니크한 테마 덕분에 현지인과 관광객 모두에게 인기 있는 '부자 되는 신사'입니다.",
-          "image": "images/mikane_shrine.jpg"
+          "image": "images/mikane_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Mikane Shrine",
+              "description": "A small shrine in a residential street near Nijo Castle, but very well known for its golden torii. Its particular promise of good fortune in money has made it the shrine for prosperity, popular with locals and visitors alike."
+            },
+            "ja": {
+              "name": "御金神社",
+              "description": "二条城の近くの住宅街にある小さな神社ですが、金色の鳥居でたいへん有名です。金運を呼ぶという独特のご利益から、地元の人にも観光客にも人気の「お金の神社」です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -481,13 +851,33 @@
           "name": "클램프 커피 사라사",
           "description": "식물에 둘러싸인 빈티지한 로스터리",
           "score": "4.4",
-          "mapQuery": "Clamp Coffee Sarasa"
+          "mapQuery": "Clamp Coffee Sarasa",
+          "i18n": {
+            "en": {
+              "name": "Clamp Coffee Sarasa",
+              "description": "A vintage roastery surrounded by plants"
+            },
+            "ja": {
+              "name": "クランプコーヒー サラサ",
+              "description": "植物に囲まれたヴィンテージな焙煎所"
+            }
+          }
         },
         {
           "name": "사보 마에다",
           "description": "고택에서 즐기는 전통 말차와 디저트",
           "score": "4.3",
-          "mapQuery": "茶房 前田"
+          "mapQuery": "茶房 前田",
+          "i18n": {
+            "en": {
+              "name": "Sabo Maeda",
+              "description": "Traditional matcha and sweets in an old house"
+            },
+            "ja": {
+              "name": "茶房 前田",
+              "description": "古民家で味わう伝統的な抹茶と甘味"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -495,13 +885,33 @@
           "name": "멘야 유코",
           "description": "조개 육수가 일품인 세련된 라멘",
           "score": "4.5",
-          "mapQuery": "Men-ya Yukou"
+          "mapQuery": "Men-ya Yukou",
+          "i18n": {
+            "en": {
+              "name": "Menya Yuko",
+              "description": "Elegant ramen with an outstanding clam broth"
+            },
+            "ja": {
+              "name": "麺屋 裕光",
+              "description": "貝の出汁が絶品の洗練されたラーメン"
+            }
+          }
         },
         {
           "name": "교토 가츠규",
           "description": "교토에서 시작된 정통 규카츠 전문점",
           "score": "4.2",
-          "mapQuery": "牛カツ京都勝牛 三条河原町店"
+          "mapQuery": "牛カツ京都勝牛 三条河原町店",
+          "i18n": {
+            "en": {
+              "name": "Kyoto Katsugyu",
+              "description": "The authentic gyukatsu specialist that began in Kyoto"
+            },
+            "ja": {
+              "name": "京都 勝牛",
+              "description": "京都で始まった正統派の牛カツ専門店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -556,17 +966,47 @@
         {
           "name": "다이고지 레이호칸 (Reihokan Museum)",
           "description": "다이고지가 소장한 10만 점 이상의 국보와 중요문화재를 전시하는 보물관입니다. 헤이안 시대의 불상, 회화, 고문서 등 일본 불교 예술의 정수를 만날 수 있습니다.",
-          "image": "images/daigoji_reihokan.jpg"
+          "image": "images/daigoji_reihokan.jpg",
+          "i18n": {
+            "en": {
+              "name": "Daigo-ji Reihokan Museum",
+              "description": "The treasure house displaying the more than 100,000 National Treasures and Important Cultural Properties in Daigo-ji’s keeping — Heian-period Buddhist sculpture, painting and documents, the finest of Japanese Buddhist art."
+            },
+            "ja": {
+              "name": "醍醐寺 霊宝館",
+              "description": "醍醐寺が所蔵する10万点を超える国宝や重要文化財を展示する宝物館です。平安時代の仏像、絵画、古文書など、日本の仏教美術の粋に出会えます。"
+            }
+          }
         },
         {
           "name": "삼보원 / 산보인 (Sanbo-in)",
           "description": "다이고지 역대 주지 스님들의 거처였던 곳으로, 도요토미 히데요시가 직접 설계에 관여한 화려한 정원이 압권입니다. 모모야마 시대의 화려한 건축 양식을 그대로 간직하고 있습니다.",
-          "image": "images/sanboin.jpg"
+          "image": "images/sanboin.jpg",
+          "i18n": {
+            "en": {
+              "name": "Sanbo-in",
+              "description": "The residence of Daigo-ji’s successive head priests, with a magnificent garden in whose design Toyotomi Hideyoshi himself had a hand. The ornate architecture of the Momoyama period survives intact."
+            },
+            "ja": {
+              "name": "三宝院",
+              "description": "醍醐寺の歴代住職の住まいであった場所で、豊臣秀吉が自ら設計に関わった華麗な庭園が圧巻です。桃山時代の華やかな建築様式をそのまま保っています。"
+            }
+          }
         },
         {
           "name": "벤텐도 (Benten-do Hall)",
           "description": "다이고지에서 가장 사진이 예쁘게 찍히는 곳입니다. 연못 중앙에 떠 있는 붉은 당우와 다리가 어우러진 풍경은 가을 단풍철이나 봄 벚꽃철에 비현실적일 만큼 유니크한 미를 보여줍니다.",
-          "image": "images/bentendo.jpg"
+          "image": "images/bentendo.jpg",
+          "i18n": {
+            "en": {
+              "name": "Benten-do Hall",
+              "description": "The most photogenic place in Daigo-ji. The vermilion hall standing in the middle of the pond with its bridge is almost unreally beautiful in the autumn colours and again in the cherry season."
+            },
+            "ja": {
+              "name": "弁天堂",
+              "description": "醍醐寺で最も美しく写真に写る場所です。池の中央に浮かぶ朱塗りの堂と橋が織りなす風景は、秋の紅葉や春の桜の時期には現実離れした独特の美しさを見せます。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -574,7 +1014,17 @@
           "name": "다이고 카페 & 바",
           "description": "다이고지 근처의 고즈넉한 분위기 맛집",
           "score": "4.7",
-          "mapQuery": "醍醐cafe＆bar"
+          "mapQuery": "醍醐cafe＆bar",
+          "i18n": {
+            "en": {
+              "name": "Daigo Café & Bar",
+              "description": "A quiet, well-regarded spot near Daigo-ji"
+            },
+            "ja": {
+              "name": "醍醐カフェ＆バー",
+              "description": "醍醐寺の近くの静かな雰囲気の名店"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -582,7 +1032,17 @@
           "name": "수 르 세리지에",
           "description": "교토에서 즐기는 양식집",
           "score": "4.2",
-          "mapQuery": "Sous Le Cerisier"
+          "mapQuery": "Sous Le Cerisier",
+          "i18n": {
+            "en": {
+              "name": "Sous le Cerisier",
+              "description": "Western cooking, Kyoto style"
+            },
+            "ja": {
+              "name": "ス・ル・スリジエ",
+              "description": "京都で楽しむ洋食の店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -637,17 +1097,47 @@
         {
           "name": "뵤도인 호쇼칸 (Byodoin Hoshokan Museum)",
           "description": "뵤도인 내부에 위치한 최첨단 박물관입니다. 국보인 봉황상 원본과 구름을 타고 춤추는 보살상(운중공양보살상)들을 가장 가까이서 감상할 수 있는 필수 코스입니다.",
-          "image": "images/byodoin_hoshokan.jpg"
+          "image": "images/byodoin_hoshokan.jpg",
+          "i18n": {
+            "en": {
+              "name": "Byodoin Hoshokan Museum",
+              "description": "A state-of-the-art museum inside Byodo-in. The essential stop for seeing the original National Treasure phoenixes and the bodhisattvas dancing on clouds at the closest possible range."
+            },
+            "ja": {
+              "name": "平等院ミュージアム鳳翔館",
+              "description": "平等院の中にある最先端の博物館です。国宝の鳳凰の原品や、雲に乗って舞う雲中供養菩薩像を最も間近に鑑賞できる必見のコースです。"
+            }
+          }
         },
         {
           "name": "우지가미 신사 (Ujigami Shrine)",
           "description": "우지강 건너편에 위치한 유네스코 세계문화유산입니다. 본전은 일본에서 가장 오래된 신사 건축물로 알려져 있으며, 화려하지는 않지만 수수한 고대의 역사를 간직하고 있습니다.",
-          "image": "images/ujigami_shrine.jpg"
+          "image": "images/ujigami_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Ujigami Shrine",
+              "description": "A UNESCO World Heritage Site across the Uji River. Its main hall is held to be the oldest surviving shrine building in Japan — plain rather than splendid, and all the more ancient for it."
+            },
+            "ja": {
+              "name": "宇治上神社",
+              "description": "宇治川の対岸にあるユネスコ世界文化遺産です。本殿は日本最古の神社建築として知られ、華やかさはないものの、素朴な古代の歴史を今に伝えています。"
+            }
+          }
         },
         {
           "name": "다이키치야마 전망대 (Daikichiyama Observatory)",
           "description": "우지강 뒤편 산길을 따라 15~20분 정도 가볍게 오르면 도착하는 전망대입니다. 우지 시내와 뵤도인, 굽이치는 우지강의 전경을 한눈에 담을 수 있는 유니크한 조망 포인트입니다.",
-          "image": "images/daikichiyama.jpg"
+          "image": "images/daikichiyama.jpg",
+          "i18n": {
+            "en": {
+              "name": "Daikichiyama Observatory",
+              "description": "Reached by an easy fifteen- to twenty-minute climb along the hill path behind the Uji River. A vantage point taking in the town of Uji, Byodo-in and the winding river all at once."
+            },
+            "ja": {
+              "name": "大吉山展望台",
+              "description": "宇治川の裏手の山道を15〜20分ほど軽く登ると着く展望台です。宇治の街並みと平等院、そして曲がりくねる宇治川の全景を一望できる独特の眺望ポイントです。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -655,13 +1145,33 @@
           "name": "나카무라 토키치",
           "description": "교토 최고 명성의 말차 카페 본점",
           "score": "4.6",
-          "mapQuery": "中村藤吉本店"
+          "mapQuery": "中村藤吉本店",
+          "i18n": {
+            "en": {
+              "name": "Nakamura Tokichi",
+              "description": "The main branch of Kyoto’s most celebrated matcha house"
+            },
+            "ja": {
+              "name": "中村藤吉本店",
+              "description": "京都で最も名高い抹茶のカフェの本店"
+            }
+          }
         },
         {
           "name": "뵤도인 오모테산도 치쿠린",
           "description": "화려한 말차 파르페의 성지",
           "score": "4.5",
-          "mapQuery": "伊藤久右衛門 本店"
+          "mapQuery": "伊藤久右衛門 本店",
+          "i18n": {
+            "en": {
+              "name": "Byodoin Omotesando Chikurin",
+              "description": "The place for a spectacular matcha parfait"
+            },
+            "ja": {
+              "name": "平等院表参道 竹林",
+              "description": "華やかな抹茶パフェの聖地"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -669,7 +1179,17 @@
           "name": "우지 가와이",
           "description": "강변 풍경과 함께 즐기는 정갈한 가이세키",
           "score": "4.3",
-          "mapQuery": "平等院表参道 竹林"
+          "mapQuery": "平等院表参道 竹林",
+          "i18n": {
+            "en": {
+              "name": "Uji Kawai",
+              "description": "Finely made kaiseki with a view of the river"
+            },
+            "ja": {
+              "name": "宇治 川合",
+              "description": "川辺の風景とともに味わう端正な懐石"
+            }
+          }
         }
       ],
       "i18n": {

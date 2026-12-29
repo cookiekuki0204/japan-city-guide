@@ -43,17 +43,47 @@
         {
           "name": "오사카 역사 박물관 (Osaka Museum of History)",
           "description": "오사카성 바로 맞은편에 위치하며, 고대 나니와 궁터부터 근대까지 오사카의 역사를 실물 크기의 복원 모형과 함께 입체적으로 관람할 수 있습니다.",
-          "image": "images/osaka_history_museum.jpg"
+          "image": "images/osaka_history_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Osaka Museum of History",
+              "description": "Directly opposite Osaka Castle, presenting the city’s history from the ancient Naniwa Palace site to the modern era through full-scale reconstructions."
+            },
+            "ja": {
+              "name": "大阪歴史博物館",
+              "description": "大阪城の真向かいにあり、古代の難波宮跡から近代までの大阪の歴史を、実物大の復元模型とともに立体的に見学できます。"
+            }
+          }
         },
         {
           "name": "호코쿠 신사 (Hokoku Shrine)",
           "description": "오사카성 공원 내부에 위치하며, 오사카성을 지은 도요토미 히데요시를 모시는 신사입니다. 출세와 성공을 기원하는 참배객들이 많이 찾는 곳입니다.",
-          "image": "images/hokoku_shrine.jpg"
+          "image": "images/hokoku_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Hokoku Shrine",
+              "description": "Within Osaka Castle Park, dedicated to Toyotomi Hideyoshi, who built the castle. Many come to pray for advancement and success."
+            },
+            "ja": {
+              "name": "豊國神社",
+              "description": "大阪城公園の中にあり、大阪城を築いた豊臣秀吉を祀る神社です。出世と成功を祈る参拝客が多く訪れます。"
+            }
+          }
         },
         {
           "name": "조-테라스 오사카 (JO-TERRACE OSAKA)",
           "description": "오사카성 공원역 근처에 조성된 현대적인 복합 상업 시설로, 성의 고즈넉한 분위기와 대비되는 세련된 카페, 맛집들이 모여 있어 휴식과 미식을 즐기기에 최적입니다.",
-          "image": "images/jo_terrace.jpg"
+          "image": "images/jo_terrace.jpg",
+          "i18n": {
+            "en": {
+              "name": "JO-TERRACE OSAKA",
+              "description": "A modern complex near Osakajokoen Station. Smart cafés and restaurants stand in deliberate contrast to the quiet of the castle — the best place to rest and eat."
+            },
+            "ja": {
+              "name": "ジョー・テラス・オオサカ",
+              "description": "大阪城公園駅の近くに整備された現代的な複合商業施設で、城の静かな雰囲気と対照的な洗練されたカフェや名店が集まり、休憩と食事に最適です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -61,31 +91,73 @@
           "name": "R Baker 오사카성",
           "description": "벚꽃 숲속에서 즐기는 베이커리",
           "score": "4.3",
-          "mapQuery": "R Baker 大阪城公園店"
+          "mapQuery": "R Baker 大阪城公園店",
+          "i18n": {
+            "en": {
+              "name": "R Baker Osaka Castle",
+              "description": "A bakery to enjoy among the cherry trees"
+            },
+            "ja": {
+              "name": "R Baker 大阪城",
+              "description": "桜の林の中で楽しむベーカリー"
+            }
+          }
         },
         {
           "name": "Motto Coffee",
           "description": "강변 뷰가 아름다운 감성 카페",
           "score": "4.1",
-          "mapQuery": "MOTO COFFEE 北浜店"
+          "mapQuery": "MOTO COFFEE 北浜店",
+          "i18n": {
+            "en": {
+              "description": "A café with real feeling and a lovely river view"
+            },
+            "ja": {
+              "description": "川の眺めが美しい感性豊かなカフェ"
+            }
+          }
         },
         {
           "name": "& Island",
           "description": "나카노시마 강변 테라스 카페",
           "score": "4.0",
-          "mapQuery": "and Island 北浜"
+          "mapQuery": "and Island 北浜",
+          "i18n": {
+            "en": {
+              "description": "A terrace café on the Nakanoshima riverside"
+            },
+            "ja": {
+              "description": "中之島の川沿いのテラスカフェ"
+            }
+          }
         },
         {
           "name": "Brooklyn Roasting",
           "description": "인더스트리얼 감성의 로스터리",
           "score": "4.2",
-          "mapQuery": "Brooklyn Roasting Company Kitahama"
+          "mapQuery": "Brooklyn Roasting Company Kitahama",
+          "i18n": {
+            "en": {
+              "description": "A roastery with an industrial feel"
+            },
+            "ja": {
+              "description": "インダストリアルな趣の焙煎所"
+            }
+          }
         },
         {
           "name": "MOUNT",
           "description": "강변 뷰와 함께 즐기는 디저트",
           "score": "4.1",
-          "mapQuery": "MOUNT 北浜"
+          "mapQuery": "MOUNT 北浜",
+          "i18n": {
+            "en": {
+              "description": "Desserts with the river in view"
+            },
+            "ja": {
+              "description": "川の眺めとともに楽しむデザート"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -93,31 +165,81 @@
           "name": "토쿠마사",
           "description": "전설의 카레우동 본점",
           "score": "4.2",
-          "mapQuery": "得正 本店農人橋店"
+          "mapQuery": "得正 本店農人橋店",
+          "i18n": {
+            "en": {
+              "name": "Tokumasa",
+              "description": "The original branch of a legendary curry udon"
+            },
+            "ja": {
+              "name": "得正",
+              "description": "伝説のカレーうどんの本店"
+            }
+          }
         },
         {
           "name": "우나기 니시하라",
           "description": "장어 계란말이 덮밥의 성지",
           "score": "4.5",
-          "mapQuery": "鰻にしはら"
+          "mapQuery": "鰻にしはら",
+          "i18n": {
+            "en": {
+              "name": "Unagi Nishihara",
+              "description": "The temple of unagi and rolled omelette over rice"
+            },
+            "ja": {
+              "name": "うなぎ 西原",
+              "description": "うなぎと玉子焼きの丼の聖地"
+            }
+          }
         },
         {
           "name": "카무쿠라 라멘",
           "description": "시원하고 담백한 배추 라멘",
           "score": "4.1",
-          "mapQuery": "どうとんぼり神座 淡路町店"
+          "mapQuery": "どうとんぼり神座 淡路町店",
+          "i18n": {
+            "en": {
+              "name": "Kamukura Ramen",
+              "description": "Clean, light ramen full of cabbage"
+            },
+            "ja": {
+              "name": "神座ラーメン",
+              "description": "あっさりとして白菜たっぷりのラーメン"
+            }
+          }
         },
         {
           "name": "폰테베키오",
           "description": "강변 조망 고급 이탈리안",
           "score": "4.4",
-          "mapQuery": "Ponte Vecchio 北浜"
+          "mapQuery": "Ponte Vecchio 北浜",
+          "i18n": {
+            "en": {
+              "name": "Ponte Vecchio",
+              "description": "Fine Italian dining overlooking the river"
+            },
+            "ja": {
+              "name": "ポンテベッキオ",
+              "description": "川を望む高級イタリアン"
+            }
+          }
         },
         {
           "name": "사루쇼쿠도",
           "description": "현지인 픽 일본식 양식 전문점",
           "score": "4.4",
-          "mapQuery": "サル食堂"
+          "mapQuery": "サル食堂",
+          "i18n": {
+            "en": {
+              "name": "Saru Shokudo",
+              "description": "A local pick for Japanese-style Western cooking"
+            },
+            "ja": {
+              "name": "さる食堂",
+              "description": "地元の人がすすめる和風洋食の専門店"
+            }
+          }
         }
       ],
       "credit": {
@@ -180,17 +302,47 @@
         {
           "name": "오사카 조폐 박물관 (Mint Museum)",
           "description": "벚꽃 통로 바로 옆에 위치하며, 일본 및 세계 각국의 화폐와 훈장 등의 제조 공정과 역사를 무료로 관람할 수 있는 박물관입니다.",
-          "image": "images/mint_museum.jpg"
+          "image": "images/mint_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Mint Museum",
+              "description": "Right beside the cherry walk, a free museum covering how Japanese and foreign coins and medals are made, and their history."
+            },
+            "ja": {
+              "name": "造幣博物館",
+              "description": "桜の通り抜けのすぐ隣にあり、日本や世界各国の貨幣や勲章の製造工程と歴史を無料で見学できる博物館です。"
+            }
+          }
         },
         {
           "name": "오사카 천만궁 (Osaka Tenmangu Shrine)",
           "description": "학문의 신을 모시는 곳으로 유명하며, 매년 일본 3대 축제 중 하나인 텐진 마츠리가 열리는 역사 깊은 신사입니다. 조폐국에서 도보로 이동 가능합니다.",
-          "image": "images/osaka_tenmangu.jpg"
+          "image": "images/osaka_tenmangu.jpg",
+          "i18n": {
+            "en": {
+              "name": "Osaka Tenmangu Shrine",
+              "description": "Famous as the shrine of the god of learning, and host each year to Tenjin Matsuri, one of Japan’s three great festivals. Walkable from the Mint."
+            },
+            "ja": {
+              "name": "大阪天満宮",
+              "description": "学問の神を祀ることで知られ、毎年、日本三大祭のひとつである天神祭が行われる歴史ある神社です。造幣局から徒歩で移動できます。"
+            }
+          }
         },
         {
           "name": "텐진바시스지 상점가 (Tenjinbashisuji Shopping Street)",
           "description": "길이 약 2.6km로 일본에서 가장 긴 상점가입니다. 서민적인 분위기 속에서 오사카의 로컬 맛집과 독특한 잡화점들을 탐방하는 재미가 있습니다.",
-          "image": "images/tenjinbashi_shopping.jpg"
+          "image": "images/tenjinbashi_shopping.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tenjinbashisuji Shopping Street",
+              "description": "At about 2.6km, the longest shopping street in Japan. Unpretentious and full of life, it is a pleasure to explore for Osaka’s local restaurants and its odd little shops."
+            },
+            "ja": {
+              "name": "天神橋筋商店街",
+              "description": "全長約2.6kmと日本で最も長い商店街です。庶民的な雰囲気の中で、大阪のローカルな名店や個性的な雑貨店を巡る楽しさがあります。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -198,31 +350,79 @@
           "name": "카페 토키오나",
           "description": "빈티지한 감성의 브런치 카페",
           "score": "4.3",
-          "mapQuery": "Cafe Tokiona"
+          "mapQuery": "Cafe Tokiona",
+          "i18n": {
+            "en": {
+              "name": "Café Tokiona",
+              "description": "A brunch café with a vintage feeling"
+            },
+            "ja": {
+              "name": "カフェ トキオナ",
+              "description": "ヴィンテージな趣のブランチカフェ"
+            }
+          }
         },
         {
           "name": "코메다 커피",
           "description": "일본 정통 스타일의 편안한 카페",
           "score": "4.0",
-          "mapQuery": "コメダ珈琲店 天満橋店"
+          "mapQuery": "コメダ珈琲店 天満橋店",
+          "i18n": {
+            "en": {
+              "name": "Komeda’s Coffee",
+              "description": "A comfortable café in the proper Japanese style"
+            },
+            "ja": {
+              "name": "コメダ珈琲店",
+              "description": "日本の正統派スタイルのくつろげる喫茶店"
+            }
+          }
         },
         {
           "name": "Patisserie C'est Bon",
           "description": "로컬들이 사랑하는 귀여운 티 카페",
           "score": "4.3",
-          "mapQuery": "パティスリーセボン"
+          "mapQuery": "パティスリーセボン",
+          "i18n": {
+            "en": {
+              "description": "A charming tea room the locals are fond of"
+            },
+            "ja": {
+              "description": "地元の人に愛されるかわいらしい紅茶のカフェ"
+            }
+          }
         },
         {
           "name": "오카와 테라스",
           "description": "강변을 마주한 탁 트인 야외석",
           "score": "4.1",
-          "mapQuery": "川の駅 はちけんや"
+          "mapQuery": "川の駅 はちけんや",
+          "i18n": {
+            "en": {
+              "name": "Okawa Terrace",
+              "description": "Open-air seating facing the river"
+            },
+            "ja": {
+              "name": "大川テラス",
+              "description": "川に面した開放的な屋外席"
+            }
+          }
         },
         {
           "name": "스타벅스 텐마",
           "description": "강변 산책로 옆 친절한 매장",
           "score": "4.0",
-          "mapQuery": "Starbucks 京阪天満橋店"
+          "mapQuery": "Starbucks 京阪天満橋店",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Tenma",
+              "description": "A welcoming branch beside the riverside walk"
+            },
+            "ja": {
+              "name": "スターバックス 天満店",
+              "description": "川沿いの遊歩道の脇の感じのよい店舗"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -230,31 +430,79 @@
           "name": "스시 치하루",
           "description": "미슐랭 가이드 선정 가성비 스시",
           "score": "4.6",
-          "mapQuery": "鮨 千陽"
+          "mapQuery": "鮨 千陽",
+          "i18n": {
+            "en": {
+              "name": "Sushi Chiharu",
+              "description": "Michelin-listed sushi at a remarkable price"
+            },
+            "ja": {
+              "name": "鮨 千春",
+              "description": "ミシュランガイド掲載のコストパフォーマンスの高い寿司"
+            }
+          }
         },
         {
           "name": "라멘 린",
           "description": "진한 국물에 땅콩향이 솔솔 나는 탄탄면 맛집",
           "score": "4.3",
-          "mapQuery": "天満橋ササラ"
+          "mapQuery": "天満橋ササラ",
+          "i18n": {
+            "en": {
+              "name": "Ramen Rin",
+              "description": "Tantanmen with a rich broth and the scent of peanut"
+            },
+            "ja": {
+              "name": "ラーメン 凛",
+              "description": "濃厚なスープにピーナッツの香りが漂う担々麺の名店"
+            }
+          }
         },
         {
           "name": "후지야",
           "description": "창의적인 가이세키 요리의 정수",
           "score": "4.5",
-          "mapQuery": "Fujiya 1935"
+          "mapQuery": "Fujiya 1935",
+          "i18n": {
+            "en": {
+              "name": "Fujiya",
+              "description": "The essence of inventive kaiseki cooking"
+            },
+            "ja": {
+              "name": "ふじ屋",
+              "description": "創意あふれる懐石料理の精髄"
+            }
+          }
         },
         {
           "name": "NAGIKATSU",
           "description": "입에서 녹는 부드러운 돈가스",
           "score": "4.8",
-          "mapQuery": "とんかつ なぎかつ"
+          "mapQuery": "とんかつ なぎかつ",
+          "i18n": {
+            "en": {
+              "description": "Tonkatsu so tender it melts"
+            },
+            "ja": {
+              "description": "口の中でとろけるやわらかいとんかつ"
+            }
+          }
         },
         {
           "name": "아누",
           "description": "주택가에 고급진 분위기의 세련된 이탈리안",
           "score": "4.7",
-          "mapQuery": "anu アニュ"
+          "mapQuery": "anu アニュ",
+          "i18n": {
+            "en": {
+              "name": "Anu",
+              "description": "Polished Italian cooking in an unexpectedly smart residential setting"
+            },
+            "ja": {
+              "name": "あぬ",
+              "description": "住宅街にある上質な雰囲気の洗練されたイタリアン"
+            }
+          }
         }
       ],
       "i18n": {
@@ -313,17 +561,47 @@
         {
           "name": "나카노시마 미술관 (Nakanoshima Museum of Art)",
           "description": "공원에서 강을 따라 조금 내려가면 만날 수 있는 나카노시마 인근 박물관으로, 일본 전역에서 수집된 귀여운 전통 장난감과 공예품들을 관람할 수 있습니다.",
-          "image": "images/nakanoshima_folk_art.jpg"
+          "image": "images/nakanoshima_folk_art.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nakanoshima Museum of Art",
+              "description": "A little way downriver from the park, a museum near Nakanoshima showing charming traditional toys and crafts collected from all over Japan."
+            },
+            "ja": {
+              "name": "大阪中之島美術館",
+              "description": "公園から川沿いに少し下ると出会える中之島近くの博物館で、日本各地から集められたかわいらしい伝統的な玩具や工芸品を鑑賞できます。"
+            }
+          }
         },
         {
           "name": "사쿠라노미야 신사 (Sakuranomiya Shrine)",
           "description": "공원 이름의 유래가 된 곳으로, 역사적으로 벚꽃 명소로 유명했던 이곳의 전통을 이어받아 매년 많은 참배객이 방문하는 유서 깊은 신사입니다.",
-          "image": "images/sakuranomiya_shrine.jpg"
+          "image": "images/sakuranomiya_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Sakuranomiya Shrine",
+              "description": "The shrine that gave the park its name. Famous for its cherry trees since ancient times, it keeps that tradition and draws many worshippers each year."
+            },
+            "ja": {
+              "name": "桜宮神社",
+              "description": "公園の名前の由来となった場所で、古くから桜の名所として知られたその伝統を受け継ぎ、毎年多くの参拝客が訪れる由緒ある神社です。"
+            }
+          }
         },
         {
           "name": "오사카 수상 버스 아쿠아라이너 (Osaka Suijyo Bus Aqua-Liner)",
           "description": "공원 내 사쿠라노미야 선착장에서 이용 가능하며, 강 위를 미끄러지듯 이동하며 오사카성, 조폐국 등 주변의 랜드마크를 색다른 각도에서 조망할 수 있는 물 위의 유람선입니다.",
-          "image": "images/aqua_liner.jpg"
+          "image": "images/aqua_liner.jpg",
+          "i18n": {
+            "en": {
+              "name": "Osaka Suijo Bus Aqua-Liner",
+              "description": "Boarding at the Sakuranomiya landing inside the park, this river cruiser glides along the water and gives you Osaka Castle, the Mint and the other landmarks from an entirely different angle."
+            },
+            "ja": {
+              "name": "大阪水上バス アクアライナー",
+              "description": "公園内の桜ノ宮の船着き場から乗ることができ、川の上を滑るように進みながら、大阪城や造幣局など周辺のランドマークを違った角度から望める水上の遊覧船です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -331,31 +609,77 @@
           "name": "제국호텔 라운지",
           "description": "호텔급 서비스와 화려한 전망",
           "score": "4.4",
-          "mapQuery": "Imperial Hotel Osaka The Park"
+          "mapQuery": "Imperial Hotel Osaka The Park",
+          "i18n": {
+            "en": {
+              "name": "Imperial Hotel Lounge",
+              "description": "Hotel service and a splendid view"
+            },
+            "ja": {
+              "name": "帝国ホテル ラウンジ",
+              "description": "ホテルならではのサービスと華やかな眺め"
+            }
+          }
         },
         {
           "name": "카페 레이",
           "description": "조용한 주택가 속 숨은 로스터리",
           "score": "4.2",
-          "mapQuery": "Cafe Rei 大阪"
+          "mapQuery": "Cafe Rei 大阪",
+          "i18n": {
+            "en": {
+              "name": "Café Rei",
+              "description": "A roastery hidden in a quiet residential street"
+            },
+            "ja": {
+              "name": "カフェ レイ",
+              "description": "静かな住宅街に隠れた焙煎所"
+            }
+          }
         },
         {
           "name": "오자와 커피",
           "description": "맛있는 커피와 아침 메뉴를 즐길 수 있는 곳",
           "score": "4.0",
-          "mapQuery": "小沢コーヒー店"
+          "mapQuery": "小沢コーヒー店",
+          "i18n": {
+            "en": {
+              "name": "Ozawa Coffee",
+              "description": "Good coffee and a good breakfast menu"
+            },
+            "ja": {
+              "name": "オザワコーヒー",
+              "description": "おいしいコーヒーと朝のメニューを楽しめる店"
+            }
+          }
         },
         {
           "name": "unecafe",
           "description": "강변 산책 중 들르기 좋은 쉼터",
           "score": "3.9",
-          "mapQuery": "unecafe"
+          "mapQuery": "unecafe",
+          "i18n": {
+            "en": {
+              "description": "A good place to break a riverside walk"
+            },
+            "ja": {
+              "description": "川沿いの散歩の途中に立ち寄りたい憩いの場"
+            }
+          }
         },
         {
           "name": "Cafebar.8",
           "description": "강변에서 즐기는 커피와 디저트",
           "score": "4.1",
-          "mapQuery": "Cafebar.8"
+          "mapQuery": "Cafebar.8",
+          "i18n": {
+            "en": {
+              "description": "Coffee and dessert by the river"
+            },
+            "ja": {
+              "description": "川沿いで楽しむコーヒーとデザート"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -363,31 +687,81 @@
           "name": "제국호텔 카망",
           "description": "최고급 철판 요리의 명가",
           "score": "4.7",
-          "mapQuery": "Kamon Imperial Hotel"
+          "mapQuery": "Kamon Imperial Hotel",
+          "i18n": {
+            "en": {
+              "name": "Imperial Hotel Kamon",
+              "description": "A great house of teppanyaki at the highest level"
+            },
+            "ja": {
+              "name": "帝国ホテル 嘉門",
+              "description": "最高級の鉄板焼の名家"
+            }
+          }
         },
         {
           "name": "미후쿠엔",
           "description": "강변에서 즐기는 야키니쿠",
           "score": "4.4",
-          "mapQuery": "焼肉冷麺 三福園"
+          "mapQuery": "焼肉冷麺 三福園",
+          "i18n": {
+            "en": {
+              "name": "Mifukuen",
+              "description": "Yakiniku beside the river"
+            },
+            "ja": {
+              "name": "美福苑",
+              "description": "川沿いで楽しむ焼肉"
+            }
+          }
         },
         {
           "name": "시게 스시",
           "description": "강변 근처 노포지만 신선한 초밥",
           "score": "4.2",
-          "mapQuery": "繁鮨"
+          "mapQuery": "繁鮨",
+          "i18n": {
+            "en": {
+              "name": "Shige Sushi",
+              "description": "A long-established place near the river, and the sushi is fresh"
+            },
+            "ja": {
+              "name": "しげ寿司",
+              "description": "川の近くの老舗ながら新鮮な寿司"
+            }
+          }
         },
         {
           "name": "덴마바시 이자카야",
           "description": "현지인들이 즐겨 찾는 꼬치구이",
           "score": "4.0",
-          "mapQuery": "天満橋 居酒屋"
+          "mapQuery": "天満橋 居酒屋",
+          "i18n": {
+            "en": {
+              "name": "Temmabashi Izakaya",
+              "description": "Grilled skewers the locals come back for"
+            },
+            "ja": {
+              "name": "天満橋の居酒屋",
+              "description": "地元の人が好んで通う串焼き"
+            }
+          }
         },
         {
           "name": "비스트로 큐",
           "description": "합리적인 가격의 양식 코스",
           "score": "4.1",
-          "mapQuery": "Bistro Q Osaka"
+          "mapQuery": "Bistro Q Osaka",
+          "i18n": {
+            "en": {
+              "name": "Bistro Q",
+              "description": "A Western-style set menu at a sensible price"
+            },
+            "ja": {
+              "name": "ビストロ キュー",
+              "description": "手ごろな価格の洋食のコース"
+            }
+          }
         }
       ],
       "i18n": {
@@ -446,17 +820,47 @@
         {
           "name": "국립민족학박물관 (National Museum of Ethnology)",
           "description": "전 세계의 다양한 민족과 문화를 방대한 유물과 자료를 통해 소개하는 세계적인 수준의 박물관입니다. 공원 내부에 위치하여 함께 둘러보기 좋습니다.",
-          "image": "images/ethnology_museum.jpg"
+          "image": "images/ethnology_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "National Museum of Ethnology",
+              "description": "A museum of international standing, introducing the peoples and cultures of the world through a vast holding of objects and records. It stands within the park, convenient to see at the same time."
+            },
+            "ja": {
+              "name": "国立民族学博物館",
+              "description": "世界のさまざまな民族と文化を、膨大な資料と収蔵品を通じて紹介する世界的な水準の博物館です。公園の中にあり、あわせて見て回るのに便利です。"
+            }
+          }
         },
         {
           "name": "태양의 탑 (Tower of the Sun)",
           "description": "만박 기념공원의 상징이자 예술가 오카모토 타로의 걸작입니다. 1970년 박람회 당시의 상징물로, 현재는 내부 관람(사전 예약제)을 통해 생명의 나무 등 역동적인 예술 세계를 체험할 수 있습니다.",
-          "image": "images/tower_of_the_sun.jpg"
+          "image": "images/tower_of_the_sun.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tower of the Sun",
+              "description": "The emblem of Expo Commemoration Park and the masterwork of the artist Taro Okamoto. Built as the symbol of the 1970 Expo, it can now be entered by advance booking to see the Tree of Life and the rest of its charged interior world."
+            },
+            "ja": {
+              "name": "太陽の塔",
+              "description": "万博記念公園の象徴であり、芸術家・岡本太郎の傑作です。1970年の万国博覧会当時の象徴であり、現在は内部の見学（事前予約制）を通じて、生命の樹など力強い芸術世界を体験できます。"
+            }
+          }
         },
         {
           "name": "니프렐 (NIFREL)",
           "description": "공원 바로 옆 엑스포시티(EXPOCITY) 내에 위치한 새로운 형태의 수족관입니다. \"감성에 닿다\"라는 컨셉으로 수족관, 동물원, 미술관이 융합된 독특하고 예술적인 전시를 선보입니다.",
-          "image": "images/nifrel.jpeg"
+          "image": "images/nifrel.jpeg",
+          "i18n": {
+            "en": {
+              "name": "NIFREL",
+              "description": "A new kind of aquarium in EXPOCITY, right beside the park. Built on the idea of touching the senses, it brings aquarium, zoo and art gallery together into one strange and beautiful display."
+            },
+            "ja": {
+              "name": "ニフレル",
+              "description": "公園のすぐ隣のEXPOCITYの中にある新しい形の水族館です。「感性にふれる」というコンセプトで、水族館と動物園と美術館が融合した独特で芸術的な展示を見せています。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -464,31 +868,79 @@
           "name": "에라라",
           "description": "공원 내 숲속의 고요한 티하우스",
           "score": "4.2",
-          "mapQuery": "Elala Osaka"
+          "mapQuery": "Elala Osaka",
+          "i18n": {
+            "en": {
+              "name": "Elala",
+              "description": "A still tea house among the trees in the park"
+            },
+            "ja": {
+              "name": "エララ",
+              "description": "公園の森の中の静かなティーハウス"
+            }
+          }
         },
         {
           "name": "노스 가든 카페",
           "description": "정원을 감상하는 통유리 카페",
           "score": "4.0",
-          "mapQuery": "North Garden Cafe"
+          "mapQuery": "North Garden Cafe",
+          "i18n": {
+            "en": {
+              "name": "North Garden Café",
+              "description": "A glass-walled café looking onto the garden"
+            },
+            "ja": {
+              "name": "ノースガーデンカフェ",
+              "description": "庭を眺める総ガラスのカフェ"
+            }
+          }
         },
         {
           "name": "스타벅스 엑스포",
           "description": "쇼핑몰 내 넓고 쾌적한 매장",
           "score": "4.1",
-          "mapQuery": "Starbucks Expo City"
+          "mapQuery": "Starbucks Expo City",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Expo",
+              "description": "A large, comfortable branch inside the mall"
+            },
+            "ja": {
+              "name": "スターバックス エキスポ店",
+              "description": "ショッピングモール内の広々と快適な店舗"
+            }
+          }
         },
         {
           "name": "Eggs 'n Things",
           "description": "하와이안 감성의 팬케이크 맛집",
           "score": "4.3",
-          "mapQuery": "Eggs 'n Things Expo City"
+          "mapQuery": "Eggs 'n Things Expo City",
+          "i18n": {
+            "en": {
+              "description": "Pancakes with a Hawaiian feeling"
+            },
+            "ja": {
+              "description": "ハワイの趣のパンケーキの名店"
+            }
+          }
         },
         {
           "name": "카페 반파쿠",
           "description": "박람회 기념품과 즐기는 커피",
           "score": "3.9",
-          "mapQuery": "Bampaku Shokudo"
+          "mapQuery": "Bampaku Shokudo",
+          "i18n": {
+            "en": {
+              "name": "Café Banpaku",
+              "description": "Coffee, with Expo memorabilia to go with it"
+            },
+            "ja": {
+              "name": "カフェ 万博",
+              "description": "万博の記念品とともに楽しむコーヒー"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -496,31 +948,81 @@
           "name": "만박 식당",
           "description": "70년대 박람회 향수를 담은 메뉴",
           "score": "4.1",
-          "mapQuery": "Bampaku Shokudo"
+          "mapQuery": "Bampaku Shokudo",
+          "i18n": {
+            "en": {
+              "name": "Banpaku Shokudo",
+              "description": "A menu steeped in nostalgia for the 1970 Expo"
+            },
+            "ja": {
+              "name": "万博食堂",
+              "description": "70年代の万博の郷愁を込めたメニュー"
+            }
+          }
         },
         {
           "name": "오사카 휠 레스토랑",
           "description": "관람차 뷰를 감상하는 이탈리안",
           "score": "4.0",
-          "mapQuery": "Osaka Wheel Restaurant"
+          "mapQuery": "Osaka Wheel Restaurant",
+          "i18n": {
+            "en": {
+              "name": "Osaka Wheel Restaurant",
+              "description": "Italian food with a view of the Ferris wheel"
+            },
+            "ja": {
+              "name": "オオサカホイール レストラン",
+              "description": "観覧車を眺めながら味わうイタリアン"
+            }
+          }
         },
         {
           "name": "쿠시카츠 다루마",
           "description": "쇼핑몰에서 즐기는 유명 튀김",
           "score": "4.2",
-          "mapQuery": "串かつだるま エキスポシティー"
+          "mapQuery": "串かつだるま エキスポシティー",
+          "i18n": {
+            "en": {
+              "name": "Kushikatsu Daruma",
+              "description": "The famous fried skewers, in the mall"
+            },
+            "ja": {
+              "name": "串カツ だるま",
+              "description": "ショッピングモールで味わう有名な揚げもの"
+            }
+          }
         },
         {
           "name": "츠지 요리학교",
           "description": "요리 명문의 정갈한 실습 식당",
           "score": "4.5",
-          "mapQuery": "Tsuji Cooking School Restaurant"
+          "mapQuery": "Tsuji Cooking School Restaurant",
+          "i18n": {
+            "en": {
+              "name": "Tsuji Culinary Institute",
+              "description": "The training restaurant of a distinguished cookery school"
+            },
+            "ja": {
+              "name": "辻調理師専門学校",
+              "description": "料理の名門の端正な実習食堂"
+            }
+          }
         },
         {
           "name": "엑스포 그릴",
           "description": "육즙 가득한 수제 스테이크",
           "score": "4.1",
-          "mapQuery": "Expo Garden Grill"
+          "mapQuery": "Expo Garden Grill",
+          "i18n": {
+            "en": {
+              "name": "Expo Grill",
+              "description": "Handmade steak, running with juice"
+            },
+            "ja": {
+              "name": "エキスポグリル",
+              "description": "肉汁たっぷりの手作りステーキ"
+            }
+          }
         }
       ],
       "i18n": {
@@ -573,17 +1075,47 @@
         {
           "name": "오사카 시립 미술관 (Osaka City Museum of Fine Arts)",
           "description": "시텐노지 근처 텐노지 공원 내에 위치하며, 일본과 중국의 고전 미술품을 포함한 8,000점 이상의 귀중한 유물을 소장하고 있는 오사카의 대표 미술관입니다.",
-          "image": "images/osaka_city_art_museum.jpg"
+          "image": "images/osaka_city_art_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Osaka City Museum of Fine Arts",
+              "description": "In Tennoji Park near Shitenno-ji, Osaka’s principal art museum, holding more than 8,000 valuable works including classical Japanese and Chinese art."
+            },
+            "ja": {
+              "name": "大阪市立美術館",
+              "description": "四天王寺の近くの天王寺公園の中にあり、日本と中国の古典美術品を含む8,000点を超える貴重な収蔵品をもつ大阪を代表する美術館です。"
+            }
+          }
         },
         {
           "name": "시텐노지 혼보 정원 (Gokuraku-jodo Garden)",
           "description": "시텐노지 경내에 있는 극락정원을 본떠 만든 정원입니다. 아미타 여래가 있는 서방 정토를 묘사한 아름다운 연못과 돌길이 고요한 분위기를 자아냅니다.",
-          "image": "images/shitennoji_garden.jpg"
+          "image": "images/shitennoji_garden.jpg",
+          "i18n": {
+            "en": {
+              "name": "Gokuraku-jodo Garden at Shitenno-ji",
+              "description": "A garden within the Shitenno-ji grounds, modelled on the Pure Land. The beautiful pond and stone paths depicting Amida’s Western Paradise give it a deep stillness."
+            },
+            "ja": {
+              "name": "四天王寺 本坊庭園（極楽浄土の庭）",
+              "description": "四天王寺の境内にある極楽浄土をかたどった庭園です。阿弥陀如来のいる西方浄土を描いた美しい池と石畳が静寂な雰囲気をつくり出します。"
+            }
+          }
         },
         {
           "name": "아베노 하루카스 (Abeno Harukas)",
           "description": "시텐노지에서 도보 거리에 있는 일본 최고의 마천루 중 하나입니다. 지상 300m의 '하루카스 300' 전망대에서 오사카 시내를 한눈에 내려다볼 수 있는 현대적인 랜드마크입니다.",
-          "image": "images/abeno_harukas.jpg"
+          "image": "images/abeno_harukas.jpg",
+          "i18n": {
+            "en": {
+              "name": "Abeno Harukas",
+              "description": "One of the tallest towers in Japan, within walking distance of Shitenno-ji. From Harukas 300, the observation deck 300m up, the whole of Osaka lies below you — a thoroughly modern landmark."
+            },
+            "ja": {
+              "name": "あべのハルカス",
+              "description": "四天王寺から徒歩圏内にある日本有数の超高層ビルです。地上300mの展望台「ハルカス300」から大阪市内を一望できる現代的なランドマークです。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -591,31 +1123,79 @@
           "name": "카페 스완",
           "description": "정통 쇼와 스타일 깃사텐",
           "score": "4.0",
-          "mapQuery": "喫茶 スワン 阿倍野"
+          "mapQuery": "喫茶 スワン 阿倍野",
+          "i18n": {
+            "en": {
+              "name": "Café Swan",
+              "description": "A proper Showa-era kissaten"
+            },
+            "ja": {
+              "name": "カフェ スワン",
+              "description": "正統派の昭和スタイルの喫茶店"
+            }
+          }
         },
         {
           "name": "YARD Coffee",
           "description": "스페셜티 커피와 수제 초콜릿",
           "score": "4.4",
-          "mapQuery": "YARD Coffee"
+          "mapQuery": "YARD Coffee",
+          "i18n": {
+            "en": {
+              "description": "Specialty coffee and handmade chocolate"
+            },
+            "ja": {
+              "description": "スペシャルティコーヒーと手作りチョコレート"
+            }
+          }
         },
         {
           "name": "시텐노지 챠야",
           "description": "고요한 분위기의 일본 전통 차를 즐길 수 있는 카페",
           "score": "4.2",
-          "mapQuery": "四天王寺茶屋"
+          "mapQuery": "四天王寺茶屋",
+          "i18n": {
+            "en": {
+              "name": "Shitennoji Chaya",
+              "description": "A café for traditional Japanese tea, in quiet surroundings"
+            },
+            "ja": {
+              "name": "四天王寺 茶屋",
+              "description": "静かな雰囲気の中で日本の伝統的なお茶を楽しめるカフェ"
+            }
+          }
         },
         {
           "name": "스타벅스 아베노",
           "description": "가장 높은 빌딩 내 통창 매장",
           "score": "4.1",
-          "mapQuery": "Starbucks Abeno"
+          "mapQuery": "Starbucks Abeno",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Abeno",
+              "description": "A glass-walled branch in the tallest building of all"
+            },
+            "ja": {
+              "name": "スターバックス あべの店",
+              "description": "最も高いビルの中の総ガラスの店舗"
+            }
+          }
         },
         {
           "name": "카페 하루카스",
           "description": "전망대에서 즐기는 구름 커피",
           "score": "4.0",
-          "mapQuery": "Abeno Harukas Cafe"
+          "mapQuery": "Abeno Harukas Cafe",
+          "i18n": {
+            "en": {
+              "name": "Café Harukas",
+              "description": "Coffee up among the clouds, on the observation floor"
+            },
+            "ja": {
+              "name": "カフェ ハルカス",
+              "description": "展望台で味わう雲の上のコーヒー"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -623,31 +1203,81 @@
           "name": "동양정",
           "description": "전통의 함박 스테이크 명가",
           "score": "4.3",
-          "mapQuery": "グ릴キャピ탈東洋亭"
+          "mapQuery": "グ릴キャピ탈東洋亭",
+          "i18n": {
+            "en": {
+              "name": "Toyotei",
+              "description": "A great house of the traditional hamburg steak"
+            },
+            "ja": {
+              "name": "東洋亭",
+              "description": "伝統のハンバーグステーキの名家"
+            }
+          }
         },
         {
           "name": "야오젠 우동",
           "description": "현지인 추천 가성비 우동집",
           "score": "4.0",
-          "mapQuery": "八百善"
+          "mapQuery": "八百善",
+          "i18n": {
+            "en": {
+              "name": "Yaozen Udon",
+              "description": "A local recommendation — udon at an excellent price"
+            },
+            "ja": {
+              "name": "やおぜんうどん",
+              "description": "地元の人がすすめるコストパフォーマンスの高いうどん店"
+            }
+          }
         },
         {
           "name": "아베노 스시",
           "description": "백화점 내 고품격 스시 다이닝",
           "score": "4.4",
-          "mapQuery": "Abeno Harukas Sushi"
+          "mapQuery": "Abeno Harukas Sushi",
+          "i18n": {
+            "en": {
+              "name": "Abeno Sushi",
+              "description": "Refined sushi dining inside the department store"
+            },
+            "ja": {
+              "name": "あべの寿司",
+              "description": "百貨店の中の上質な寿司ダイニング"
+            }
+          }
         },
         {
           "name": "덴노지 소바",
           "description": "담백한 육수의 자가제면 소바",
           "score": "4.1",
-          "mapQuery": "Tennoji Soba"
+          "mapQuery": "Tennoji Soba",
+          "i18n": {
+            "en": {
+              "name": "Tennoji Soba",
+              "description": "House-made soba in a clean, light broth"
+            },
+            "ja": {
+              "name": "天王寺そば",
+              "description": "あっさりした出汁の自家製麺のそば"
+            }
+          }
         },
         {
           "name": "시텐노지 함바그",
           "description": "육즙 가득한 수제 함바그",
           "score": "4.2",
-          "mapQuery": "Tennoji Hamburg"
+          "mapQuery": "Tennoji Hamburg",
+          "i18n": {
+            "en": {
+              "name": "Shitennoji Hamburg",
+              "description": "Handmade hamburg steak full of juice"
+            },
+            "ja": {
+              "name": "四天王寺ハンバーグ",
+              "description": "肉汁あふれる手作りハンバーグ"
+            }
+          }
         }
       ],
       "i18n": {
@@ -692,17 +1322,47 @@
         {
           "name": "오사카 시립 미술관 (Osaka City Museum of Fine Arts)",
           "description": "텐노지 공원 내에 위치하며, 일본과 중국의 수준 높은 고전 미술품을 감상할 수 있는 역사 깊은 미술관입니다.",
-          "image": "images/osaka_city_art_museum.jpg"
+          "image": "images/osaka_city_art_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Osaka City Museum of Fine Arts",
+              "description": "In Tennoji Park, a museum of long standing where fine classical Japanese and Chinese works of art can be seen."
+            },
+            "ja": {
+              "name": "大阪市立美術館",
+              "description": "天王寺公園の中にあり、日本と中国の水準の高い古典美術品を鑑賞できる歴史ある美術館です。"
+            }
+          }
         },
         {
           "name": "쓰텐카쿠 (Tsutenkaku)",
           "description": "신세카이의 상징이자 오사카의 랜드마크입니다. 에펠탑을 모델로 지어졌으며, 전망대에서는 오사카 시내를 한눈에 볼 수 있습니다.",
-          "image": "images/tsutenkaku.jpg"
+          "image": "images/tsutenkaku.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tsutenkaku",
+              "description": "The emblem of Shinsekai and a landmark of Osaka. Modelled on the Eiffel Tower, its observation deck takes in the whole city."
+            },
+            "ja": {
+              "name": "通天閣",
+              "description": "新世界の象徴であり大阪のランドマークです。エッフェル塔をモデルに建てられ、展望台からは大阪市内を一望できます。"
+            }
+          }
         },
         {
           "name": "텐시바 (Tenshiba)",
           "description": "텐노지 공원 입구에 조성된 드넓은 잔디 광장입니다. 세련된 카페와 식당이 늘어서 있어 현대적인 휴식을 즐기기에 최적인 유니크한 공간입니다.",
-          "image": "images/tenshiba.jpg"
+          "image": "images/tenshiba.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tenshiba",
+              "description": "A broad lawn laid out at the entrance to Tennoji Park. Smart cafés and restaurants line it, which makes it the best place for a thoroughly modern rest."
+            },
+            "ja": {
+              "name": "てんしば",
+              "description": "天王寺公園の入口に整備された広々とした芝生の広場です。洗練されたカフェや食堂が並び、現代的な休息を楽しむのに最適な独特の空間です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -710,31 +1370,77 @@
           "name": "카나리야",
           "description": "압도적 크기의 인생 파르페",
           "score": "4.1",
-          "mapQuery": "カナリヤ 鶴橋"
+          "mapQuery": "カナリヤ 鶴橋",
+          "i18n": {
+            "en": {
+              "name": "Kanariya",
+              "description": "A parfait of overwhelming size, and one to remember"
+            },
+            "ja": {
+              "name": "カナリヤ",
+              "description": "圧倒的な大きさの忘れられないパフェ"
+            }
+          }
         },
         {
           "name": "텐시바 가든",
           "description": "잔디밭 테라스 피크닉 카페",
           "score": "3.9",
-          "mapQuery": "てんしばガーデン"
+          "mapQuery": "てんしばガーデン",
+          "i18n": {
+            "en": {
+              "name": "Tenshiba Garden",
+              "description": "A picnic café with terrace seating on the lawn"
+            },
+            "ja": {
+              "name": "てんしばガーデン",
+              "description": "芝生のテラス席のピクニックカフェ"
+            }
+          }
         },
         {
           "name": "야드 커피 & 크래프트 초콜릿",
           "description": "모던한 인테리어의 이곳만의 유니크한 초콜릿이 있는 카페",
           "score": "4.1",
-          "mapQuery": "YARD CoffeeCraft Chocolate"
+          "mapQuery": "YARD CoffeeCraft Chocolate",
+          "i18n": {
+            "en": {
+              "name": "Yard Coffee & Craft Chocolate",
+              "description": "A modern interior and chocolate made nowhere else"
+            },
+            "ja": {
+              "name": "ヤード コーヒー＆クラフトチョコレート",
+              "description": "モダンな内装と、ここだけの独特なチョコレートのあるカフェ"
+            }
+          }
         },
         {
           "name": "MAZE CAFE SHINSEKAI",
           "description": "현지인 픽 브런치 맛집",
           "score": "5.0",
-          "mapQuery": "MAZE CAFE SHINSEKAI"
+          "mapQuery": "MAZE CAFE SHINSEKAI",
+          "i18n": {
+            "en": {
+              "description": "A brunch spot the locals choose"
+            },
+            "ja": {
+              "description": "地元の人がすすめるブランチの名店"
+            }
+          }
         },
         {
           "name": "Kissa Garo",
           "description": "현지인으로 가득한 로컬 커피숍",
           "score": "4.9",
-          "mapQuery": "喫茶我路"
+          "mapQuery": "喫茶我路",
+          "i18n": {
+            "en": {
+              "description": "A local coffee shop full of regulars"
+            },
+            "ja": {
+              "description": "地元の人でにぎわうローカルなコーヒーショップ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -742,31 +1448,81 @@
           "name": "쿠시카츠 다루마",
           "description": "오사카 쿠시카츠의 원조",
           "score": "4.1",
-          "mapQuery": "串かつだるま 新世界"
+          "mapQuery": "串かつだるま 新世界",
+          "i18n": {
+            "en": {
+              "name": "Kushikatsu Daruma",
+              "description": "Where Osaka’s kushikatsu began"
+            },
+            "ja": {
+              "name": "串カツ だるま",
+              "description": "大阪の串カツの元祖"
+            }
+          }
         },
         {
           "name": "와나카 타코야키",
           "description": "겉바속촉 정통 타코야키",
           "score": "4.3",
-          "mapQuery": "たこ焼道楽 わなか"
+          "mapQuery": "たこ焼道楽 わなか",
+          "i18n": {
+            "en": {
+              "name": "Wanaka Takoyaki",
+              "description": "Proper takoyaki, crisp outside and soft within"
+            },
+            "ja": {
+              "name": "わなか たこ焼き",
+              "description": "外はかりっと中はとろりの正統派たこ焼き"
+            }
+          }
         },
         {
           "name": "미즈노",
           "description": "미슐랭 가이드 단골 맛집",
           "score": "4.2",
-          "mapQuery": "お好み焼 美津の"
+          "mapQuery": "お好み焼 美津の",
+          "i18n": {
+            "en": {
+              "name": "Mizuno",
+              "description": "A regular in the Michelin Guide"
+            },
+            "ja": {
+              "name": "美津の",
+              "description": "ミシュランガイドの常連の名店"
+            }
+          }
         },
         {
           "name": "신세카이 야키소바",
           "description": "철판에서 구워주는 로컬 국수",
           "score": "4.0",
-          "mapQuery": "Shinsekai Yakisoba"
+          "mapQuery": "Shinsekai Yakisoba",
+          "i18n": {
+            "en": {
+              "name": "Shinsekai Yakisoba",
+              "description": "Local noodles fried on the hotplate in front of you"
+            },
+            "ja": {
+              "name": "新世界の焼きそば",
+              "description": "鉄板で焼いてくれるローカルな麺"
+            }
+          }
         },
         {
           "name": "텐노지 이자카야",
           "description": "신선한 해산물과 사케",
           "score": "4.1",
-          "mapQuery": "Shinsekai Izakaya"
+          "mapQuery": "Shinsekai Izakaya",
+          "i18n": {
+            "en": {
+              "name": "Tennoji Izakaya",
+              "description": "Fresh seafood and sake"
+            },
+            "ja": {
+              "name": "天王寺の居酒屋",
+              "description": "新鮮な海鮮と日本酒"
+            }
+          }
         }
       ],
       "i18n": {
@@ -810,16 +1566,46 @@
         {
           "name": "기시와다 단지리 회관 (Kishiwada Danjiri Kaikan)",
           "description": "300년 역사의 기시와다 단지리 축제를 테마로 한 박물관입니다. 실제 축제에 사용되는 거대한 수레와 대형 스크린 영상을 통해 축제의 열기를 생생하게 느낄 수 있습니다.",
-          "image": "images/danjiri_kaikan.jpg"
+          "image": "images/danjiri_kaikan.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kishiwada Danjiri Kaikan",
+              "description": "A museum built around the 300-year-old Kishiwada Danjiri Festival. The actual floats used in it and large-screen film bring the heat of the festival vividly across."
+            },
+            "ja": {
+              "name": "岸和田だんじり会館",
+              "description": "300年の歴史をもつ岸和田だんじり祭をテーマにした博物館です。実際の祭りで使われる巨大なだんじりと大型スクリーンの映像を通じて、祭りの熱気を生き生きと感じられます。"
+            }
+          }
         },
         {
           "name": "하치진의 정원 (Hachijin-no-Niwa Garden)",
           "description": "기시와다성 천수각 바로 앞에 위치한 국가 지정 명승입니다. 제갈공명의 '팔진도'를 모티브로 한 독특한 현대식 바위 정원으로, 성 위에서 내려다보는 풍경이 일품입니다.",
-          "image": "images/hachijin_garden.jpeg"
+          "image": "images/hachijin_garden.jpeg",
+          "i18n": {
+            "en": {
+              "name": "Hachijin-no-Niwa Garden",
+              "description": "A nationally designated Place of Scenic Beauty, directly before the keep of Kishiwada Castle. An unusual modern rock garden taking Zhuge Liang’s Eight Formations as its motif, and best seen looking down from the castle."
+            },
+            "ja": {
+              "name": "八陣の庭",
+              "description": "岸和田城の天守閣のすぐ前にある国の名勝です。諸葛孔明の「八陣図」をモチーフにした独特の現代的な石庭で、城の上から見下ろす風景が見事です。"
+            }
+          }
         },
         {
           "name": "고후소 (Gofuso)",
-          "description": "기시와다성 인근에 위치한 유서 깊은 대저택과 일본식 정원입니다. 현재는 고급 요정으로 운영되고 있어, 아름다운 정원을 감상하며 나고야와는 또 다른 오사카 남부의 미식 체험을 할 수 있는 특별한 장소입니다."
+          "description": "기시와다성 인근에 위치한 유서 깊은 대저택과 일본식 정원입니다. 현재는 고급 요정으로 운영되고 있어, 아름다운 정원을 감상하며 나고야와는 또 다른 오사카 남부의 미식 체험을 할 수 있는 특별한 장소입니다.",
+          "i18n": {
+            "en": {
+              "name": "Gofuso",
+              "description": "A historic mansion and Japanese garden near Kishiwada Castle, now run as a fine ryotei — a chance to admire the garden and eat exceptionally well in southern Osaka."
+            },
+            "ja": {
+              "name": "五風荘",
+              "description": "岸和田城の近くにある由緒ある大邸宅と日本庭園です。現在は高級料亭として営まれており、美しい庭を眺めながら大阪南部ならではの食の体験ができる特別な場所です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -827,31 +1613,81 @@
           "name": "성 정원 카페",
           "description": "성곽을 바라보며 마시는 차",
           "score": "4.2",
-          "mapQuery": "岸和田城 庭園"
+          "mapQuery": "岸和田城 庭園",
+          "i18n": {
+            "en": {
+              "name": "Castle Garden Café",
+              "description": "Tea taken looking up at the castle walls"
+            },
+            "ja": {
+              "name": "城の庭のカフェ",
+              "description": "城郭を眺めながら味わうお茶"
+            }
+          }
         },
         {
           "name": "카페 드 샹송",
           "description": "우아한 유럽풍 인테리어 카페",
           "score": "4.0",
-          "mapQuery": "Cafe de Chanson"
+          "mapQuery": "Cafe de Chanson",
+          "i18n": {
+            "en": {
+              "name": "Café de Chanson",
+              "description": "An elegant café in the European style"
+            },
+            "ja": {
+              "name": "カフェ ド シャンソン",
+              "description": "優雅なヨーロッパ風の内装のカフェ"
+            }
+          }
         },
         {
           "name": "타마야 디저트",
           "description": "현지 유명 수제 푸딩 샵",
           "score": "4.3",
-          "mapQuery": "Tamaya Kishiwada"
+          "mapQuery": "Tamaya Kishiwada",
+          "i18n": {
+            "en": {
+              "name": "Tamaya Dessert",
+              "description": "A locally famous shop for handmade pudding"
+            },
+            "ja": {
+              "name": "タマヤ デザート",
+              "description": "地元で有名な手作りプリンの店"
+            }
+          }
         },
         {
           "name": "스타벅스 기시와다",
           "description": "드라이브 스루가 가능한 대형 매장",
           "score": "4.1",
-          "mapQuery": "Starbucks Kishiwada"
+          "mapQuery": "Starbucks Kishiwada",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Kishiwada",
+              "description": "A large branch with a drive-through"
+            },
+            "ja": {
+              "name": "スターバックス 岸和田店",
+              "description": "ドライブスルーのある大型店舗"
+            }
+          }
         },
         {
           "name": "레트로 카페 유",
           "description": "정겨운 동네 아담한 카페",
           "score": "3.9",
-          "mapQuery": "Cafe Yu Kishiwada"
+          "mapQuery": "Cafe Yu Kishiwada",
+          "i18n": {
+            "en": {
+              "name": "Retro Café Yu",
+              "description": "A snug little café with real neighbourhood warmth"
+            },
+            "ja": {
+              "name": "レトロカフェ 悠",
+              "description": "親しみのある町のこぢんまりとしたカフェ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -859,31 +1695,81 @@
           "name": "기시와다 카니",
           "description": "신선한 대게 요리 전문점",
           "score": "4.4",
-          "mapQuery": "Kani Doraku Kishiwada"
+          "mapQuery": "Kani Doraku Kishiwada",
+          "i18n": {
+            "en": {
+              "name": "Kishiwada Kani",
+              "description": "A specialist in fresh snow crab"
+            },
+            "ja": {
+              "name": "岸和田かに",
+              "description": "新鮮なずわい蟹料理の専門店"
+            }
+          }
         },
         {
           "name": "성곽 앞 소바",
           "description": "메밀 향 가득한 정통 소바",
           "score": "4.1",
-          "mapQuery": "Kishiwada Soba"
+          "mapQuery": "Kishiwada Soba",
+          "i18n": {
+            "en": {
+              "name": "Soba by the castle walls",
+              "description": "Proper soba, full of the scent of buckwheat"
+            },
+            "ja": {
+              "name": "城郭前のそば",
+              "description": "そばの香り豊かな正統派のそば"
+            }
+          }
         },
         {
           "name": "항구 횟집",
           "description": "매일 아침 공수하는 신선한 회",
           "score": "4.5",
-          "mapQuery": "Kishiwada Fish Market"
+          "mapQuery": "Kishiwada Fish Market",
+          "i18n": {
+            "en": {
+              "name": "Harbour sashimi house",
+              "description": "Fresh sashimi brought in every morning"
+            },
+            "ja": {
+              "name": "港の刺身の店",
+              "description": "毎朝仕入れる新鮮な刺身"
+            }
+          }
         },
         {
           "name": "텟판 오코노미",
           "description": "기시와다식 두툼한 철판구이",
           "score": "4.2",
-          "mapQuery": "Kishiwada Okonomiyaki"
+          "mapQuery": "Kishiwada Okonomiyaki",
+          "i18n": {
+            "en": {
+              "name": "Teppan Okonomi",
+              "description": "Kishiwada-style teppanyaki, cut thick"
+            },
+            "ja": {
+              "name": "鉄板お好み",
+              "description": "岸和田流の分厚い鉄板焼"
+            }
+          }
         },
         {
           "name": "정식당 이즈미",
           "description": "가정식 백반의 따뜻한 맛",
           "score": "4.0",
-          "mapQuery": "Izumi Kishiwada"
+          "mapQuery": "Izumi Kishiwada",
+          "i18n": {
+            "en": {
+              "name": "Teishokudo Izumi",
+              "description": "The warmth of Japanese home cooking"
+            },
+            "ja": {
+              "name": "定食堂 いずみ",
+              "description": "家庭料理の温かい味わい"
+            }
+          }
         }
       ],
       "i18n": {
@@ -935,17 +1821,47 @@
         {
           "name": "오사카 시립 자연사 박물관 (Osaka Museum of Natural History)",
           "description": "공원 내 식물원 옆에 위치하며, 공룡 골격 표본부터 오사카의 생태계 변화까지 지구와 생명의 역사를 생생하게 전시하는 교육적인 박물관입니다.",
-          "image": "images/osaka_natural_history_museum.jpg"
+          "image": "images/osaka_natural_history_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Osaka Museum of Natural History",
+              "description": "Beside the botanical garden in the park, an instructive museum presenting the history of the earth and of life, from dinosaur skeletons to the changing ecology of Osaka itself."
+            },
+            "ja": {
+              "name": "大阪市立自然史博物館",
+              "description": "公園内の植物園の隣にあり、恐竜の骨格標本から大阪の生態系の変化まで、地球と生命の歴史を生き生きと展示する教育的な博物館です。"
+            }
+          }
         },
         {
           "name": "호라쿠지 (Horakuji Temple)",
           "description": "나가이 공원에서 멀지 않은 곳에 위치한 유서 깊은 사찰입니다. 조용하고 고즈넉한 경내 분위기 속에서 일본의 전통 건축미와 종교 문화를 느낄 수 있는 숨은 명소입니다.",
-          "image": "images/horakuji_temple.jpg"
+          "image": "images/horakuji_temple.jpg",
+          "i18n": {
+            "en": {
+              "name": "Horaku-ji Temple",
+              "description": "A temple of long standing not far from Nagai Park. In the quiet of its grounds you can feel both the beauty of traditional Japanese architecture and the religious culture behind it — a hidden find."
+            },
+            "ja": {
+              "name": "法楽寺",
+              "description": "長居公園から遠くない場所にある由緒ある寺院です。静かで落ち着いた境内の雰囲気の中で、日本の伝統建築の美しさと宗教文化を感じられる隠れた名所です。"
+            }
+          }
         },
         {
           "name": "팀랩 보타니컬 가든 오사카 (teamLab Botanical Garden)",
           "description": "밤이 되면 나가이 식물원이 빛의 예술 공간으로 변신합니다. 자연과 디지털 기술이 융합되어 관람객의 움직임에 반응하는 환상적인 야간 전시를 체험할 수 있는 유니크한 공간입니다.",
-          "image": "images/teamlab_nagai.jpg"
+          "image": "images/teamlab_nagai.jpg",
+          "i18n": {
+            "en": {
+              "name": "teamLab Botanical Garden Osaka",
+              "description": "After dark the Nagai Botanical Garden becomes a space of light. Nature and digital technology combine in a nocturnal exhibition that responds to the movement of visitors."
+            },
+            "ja": {
+              "name": "チームラボ ボタニカルガーデン 大阪",
+              "description": "夜になると長居植物園が光の芸術空間に変わります。自然とデジタル技術が融合し、来場者の動きに反応する幻想的な夜間展示を体験できる独特の空間です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -953,31 +1869,81 @@
           "name": "보타니컬 카페",
           "description": "꽃들에 둘러싸인 야외 테이블",
           "score": "4.1",
-          "mapQuery": "Nagai Botanical Garden"
+          "mapQuery": "Nagai Botanical Garden",
+          "i18n": {
+            "en": {
+              "name": "Botanical Café",
+              "description": "Outdoor tables surrounded by flowers"
+            },
+            "ja": {
+              "name": "ボタニカルカフェ",
+              "description": "花々に囲まれた屋外のテーブル"
+            }
+          }
         },
         {
           "name": "카페 원",
           "description": "직접 구운 스콘이 맛있는 곳",
           "score": "4.3",
-          "mapQuery": "Cafe One Nagai"
+          "mapQuery": "Cafe One Nagai",
+          "i18n": {
+            "en": {
+              "name": "Café One",
+              "description": "Where the house-baked scones are very good"
+            },
+            "ja": {
+              "name": "カフェ ワン",
+              "description": "自家製のスコーンがおいしい店"
+            }
+          }
         },
         {
           "name": "나가이 베이커리",
           "description": "현지인 줄 서는 빵 맛집",
           "score": "4.4",
-          "mapQuery": "Nagai Bakery"
+          "mapQuery": "Nagai Bakery",
+          "i18n": {
+            "en": {
+              "name": "Nagai Bakery",
+              "description": "The bakery the locals queue for"
+            },
+            "ja": {
+              "name": "長居ベーカリー",
+              "description": "地元の人が行列するパンの名店"
+            }
+          }
         },
         {
           "name": "로스터리 쉼",
           "description": "깊은 풍미의 스페셜티 커피",
           "score": "4.2",
-          "mapQuery": "Nagai Coffee"
+          "mapQuery": "Nagai Coffee",
+          "i18n": {
+            "en": {
+              "name": "Roastery Shim",
+              "description": "Specialty coffee with real depth of flavour"
+            },
+            "ja": {
+              "name": "焙煎所 シム",
+              "description": "深い風味のスペシャルティコーヒー"
+            }
+          }
         },
         {
           "name": "그린 티 하우스",
           "description": "말차와 전통 다과 세트",
           "score": "4.0",
-          "mapQuery": "Nagai Tea"
+          "mapQuery": "Nagai Tea",
+          "i18n": {
+            "en": {
+              "name": "Green Tea House",
+              "description": "Matcha with a set of traditional sweets"
+            },
+            "ja": {
+              "name": "グリーンティーハウス",
+              "description": "抹茶と伝統的な和菓子のセット"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -985,31 +1951,81 @@
           "name": "나가이 이탈리안",
           "description": "화덕에서 구운 나폴리 피자",
           "score": "4.3",
-          "mapQuery": "Nagai Pizza"
+          "mapQuery": "Nagai Pizza",
+          "i18n": {
+            "en": {
+              "name": "Nagai Italian",
+              "description": "Neapolitan pizza from the wood-fired oven"
+            },
+            "ja": {
+              "name": "長居イタリアン",
+              "description": "石窯で焼くナポリピッツァ"
+            }
+          }
         },
         {
           "name": "공원 앞 수제버거",
           "description": "육즙 가득한 프리미엄 버거",
           "score": "4.5",
-          "mapQuery": "Nagai Burger"
+          "mapQuery": "Nagai Burger",
+          "i18n": {
+            "en": {
+              "name": "Handmade burgers by the park",
+              "description": "A premium burger full of juice"
+            },
+            "ja": {
+              "name": "公園前の手作りバーガー",
+              "description": "肉汁あふれるプレミアムバーガー"
+            }
+          }
         },
         {
           "name": "라멘 거리 맛집",
           "description": "나가이 역 근처의 진한 라멘",
           "score": "4.2",
-          "mapQuery": "Nagai Ramen"
+          "mapQuery": "Nagai Ramen",
+          "i18n": {
+            "en": {
+              "name": "The ramen street favourite",
+              "description": "Rich ramen near Nagai Station"
+            },
+            "ja": {
+              "name": "ラーメン通りの名店",
+              "description": "長居駅近くの濃厚なラーメン"
+            }
+          }
         },
         {
           "name": "정갈한 일식당",
           "description": "매일 바뀌는 오마카세 정식",
           "score": "4.1",
-          "mapQuery": "Nagai Japanese food"
+          "mapQuery": "Nagai Japanese food",
+          "i18n": {
+            "en": {
+              "name": "A carefully run Japanese restaurant",
+              "description": "An omakase set that changes daily"
+            },
+            "ja": {
+              "name": "端正な和食の店",
+              "description": "毎日変わるおまかせの定食"
+            }
+          }
         },
         {
           "name": "로컬 돈카츠",
           "description": "두툼한 제주 흑돼지 스타일",
           "score": "4.4",
-          "mapQuery": "Nagai Tonkatsu"
+          "mapQuery": "Nagai Tonkatsu",
+          "i18n": {
+            "en": {
+              "name": "Local tonkatsu",
+              "description": "Thick-cut, in the style of Jeju black pork"
+            },
+            "ja": {
+              "name": "ローカルなとんかつ",
+              "description": "済州島の黒豚のような分厚い一枚"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1054,17 +2070,47 @@
         {
           "name": "나라 국립 박물관 (Nara National Museum)",
           "description": "불교 미술 전문 박물관으로, 일본의 국보급 불상과 회화, 공예품들을 다수 소장하고 있습니다. 특히 가을에 열리는 쇼소인 전시는 전 세계적으로 유명합니다.",
-          "image": "images/nara_national_museum.jpg"
+          "image": "images/nara_national_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nara National Museum",
+              "description": "A museum devoted to Buddhist art, holding many National Treasure sculptures, paintings and craft works. The Shosoin exhibition each autumn is famous worldwide."
+            },
+            "ja": {
+              "name": "奈良国立博物館",
+              "description": "仏教美術を専門とする博物館で、日本の国宝級の仏像や絵画、工芸品を数多く所蔵しています。とりわけ秋に開かれる正倉院展は世界的に有名です。"
+            }
+          }
         },
         {
           "name": "동대사 / 토다이지 (Todai-ji Temple)",
           "description": "세계 최대 규모의 청동 불상인 '나라 대불'이 안치된 곳입니다. 거대한 정문인 남대문과 세계 최대 목조 건축물인 대불전은 압도적인 규모를 자랑합니다.",
-          "image": "images/todaiji_temple.jpeg"
+          "image": "images/todaiji_temple.jpeg",
+          "i18n": {
+            "en": {
+              "name": "Todai-ji Temple",
+              "description": "Home of the Great Buddha of Nara, the largest bronze Buddha in the world. The vast Nandaimon gate and the Daibutsuden, the largest wooden building on earth, are overwhelming in scale."
+            },
+            "ja": {
+              "name": "東大寺",
+              "description": "世界最大規模の青銅仏である「奈良の大仏」が安置された場所です。巨大な正門である南大門と、世界最大の木造建築である大仏殿は圧倒的な規模を誇ります。"
+            }
+          }
         },
         {
           "name": "카스가 타이샤 (Kasuga Taisha Shrine)",
           "description": "공원 깊숙한 숲길을 따라 수천 개의 석등과 청동 등이 늘어서 있는 신비로운 분위기의 신사입니다. 이곳의 사슴들은 신의 전령으로 여겨져 공원 전체를 자유롭게 돌아다닙니다.",
-          "image": "images/kasuga_taisha.jpg"
+          "image": "images/kasuga_taisha.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kasuga Taisha Shrine",
+              "description": "Deep in the park, a shrine of strange atmosphere, approached through woods lined with thousands of stone and bronze lanterns. Its deer are regarded as messengers of the gods and wander the whole park freely."
+            },
+            "ja": {
+              "name": "春日大社",
+              "description": "公園の奥の森の道に沿って、数千の石灯籠と釣灯籠が並ぶ神秘的な雰囲気の神社です。ここの鹿は神の使いとされ、公園全体を自由に歩き回っています。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1072,31 +2118,77 @@
           "name": "야마노 카페",
           "description": "숲속에서 즐기는 말차 한 잔",
           "score": "4.4",
-          "mapQuery": "Nara Park 山のカフェ"
+          "mapQuery": "Nara Park 山のカフェ",
+          "i18n": {
+            "en": {
+              "name": "Yamano Café",
+              "description": "A cup of matcha among the trees"
+            },
+            "ja": {
+              "name": "山のカフェ",
+              "description": "森の中で味わう一杯の抹茶"
+            }
+          }
         },
         {
           "name": "Park Kitchen Shikaya",
           "description": "귀여운 사슴 모양 디저트",
           "score": "4.2",
-          "mapQuery": "Park Kitchen Shikaya"
+          "mapQuery": "Park Kitchen Shikaya",
+          "i18n": {
+            "en": {
+              "description": "Charming deer-shaped sweets"
+            },
+            "ja": {
+              "description": "かわいい鹿の形のデザート"
+            }
+          }
         },
         {
           "name": "오니와 shaveice miracolo",
           "description": "나라 특산 수제 빙수의 정수",
           "score": "4.5",
-          "mapQuery": "お庭shaveice miracolo"
+          "mapQuery": "お庭shaveice miracolo",
+          "i18n": {
+            "en": {
+              "name": "Oniwa shaveice miracolo",
+              "description": "The finest of Nara’s handmade shaved ice"
+            },
+            "ja": {
+              "name": "おにわ shaveice miracolo",
+              "description": "奈良の手作りかき氷の精髄"
+            }
+          }
         },
         {
           "name": "스타벅스 나라",
           "description": "호수를 보면서 커피를 즐길 수 있는 나라 공원 랜드마크",
           "score": "4.1",
-          "mapQuery": "スターバックス コーヒー 奈良猿沢池店"
+          "mapQuery": "スターバックス コーヒー 奈良猿沢池店",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Nara",
+              "description": "A Nara Park landmark, with coffee and a view over the pond"
+            },
+            "ja": {
+              "name": "スターバックス 奈良店",
+              "description": "池を眺めながらコーヒーを楽しめる奈良公園のランドマーク"
+            }
+          }
         },
         {
           "name": "Cafe CONCE",
           "description": "나라 시내가 내려다보이는 뷰",
           "score": "4.8",
-          "mapQuery": "カフェコンセ"
+          "mapQuery": "カフェコンセ",
+          "i18n": {
+            "en": {
+              "description": "A view out over the town of Nara"
+            },
+            "ja": {
+              "description": "奈良市内を見下ろす眺め"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1104,31 +2196,75 @@
           "name": "가마메시 솥밥",
           "description": "나라 대표 줄 서는 전통 솥밥",
           "score": "4.2",
-          "mapQuery": "志津香 公園店"
+          "mapQuery": "志津香 公園店",
+          "i18n": {
+            "en": {
+              "name": "Kamameshi",
+              "description": "Nara’s best-known traditional kamameshi, worth the queue"
+            },
+            "ja": {
+              "name": "釜めし",
+              "description": "奈良を代表する、行列してでも食べたい伝統の釜めし"
+            }
+          }
         },
         {
           "name": "Soba-dokoro Kitahara",
           "description": "슴슴하고 깊은 맛의 온소바",
           "score": "4.1",
-          "mapQuery": "そば処 喜多原"
+          "mapQuery": "そば処 喜多原",
+          "i18n": {
+            "en": {
+              "description": "Hot soba, plain and deeply flavoured"
+            },
+            "ja": {
+              "description": "素朴で滋味深い温かいそば"
+            }
+          }
         },
         {
           "name": "Naraya Todaiji",
           "description": "정갈한 일본식 정식 식당",
           "score": "4.0",
-          "mapQuery": "ならや 東大寺店"
+          "mapQuery": "ならや 東大寺店",
+          "i18n": {
+            "en": {
+              "description": "A carefully run Japanese set-meal restaurant"
+            },
+            "ja": {
+              "description": "端正な和の定食の食堂"
+            }
+          }
         },
         {
           "name": "NAGOMI",
           "description": "입에서 녹는 나라 소고기",
           "score": "4.7",
-          "mapQuery": "東大寺門前 和"
+          "mapQuery": "東大寺門前 和",
+          "i18n": {
+            "en": {
+              "description": "Nara beef that melts on the tongue"
+            },
+            "ja": {
+              "description": "口の中でとろける大和牛"
+            }
+          }
         },
         {
           "name": "오카루",
           "description": "나라식 깔끔한 철판 요리",
           "score": "4.4",
-          "mapQuery": "お好み焼き・明石焼 おかる"
+          "mapQuery": "お好み焼き・明石焼 おかる",
+          "i18n": {
+            "en": {
+              "name": "Okaru",
+              "description": "Clean, precise teppanyaki in the Nara style"
+            },
+            "ja": {
+              "name": "おかる",
+              "description": "奈良流のすっきりとした鉄板料理"
+            }
+          }
         }
       ],
       "credit": {
@@ -1177,17 +2313,47 @@
         {
           "name": "오타니 기념 미술관 (Otani Memorial Art Museum)",
           "description": "슈쿠가와 인근에 위치하며, 아름다운 일본식 정원과 함께 일본 및 프랑스 현대 미술품을 감상할 수 있는 시립 미술관입니다.",
-          "image": "images/otani_art_museum.jpg"
+          "image": "images/otani_art_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Otani Memorial Art Museum",
+              "description": "Near the Shukugawa, a municipal museum where Japanese and French modern art can be seen alongside a beautiful Japanese garden."
+            },
+            "ja": {
+              "name": "西宮市大谷記念美術館",
+              "description": "夙川の近くにあり、美しい日本庭園とともに日本やフランスの近代美術品を鑑賞できる市立美術館です。"
+            }
+          }
         },
         {
           "name": "니시노미야 신사 (Nishinomiya Shrine)",
           "description": "일본 전역의 에비스 신사(상업의 신)의 총본산입니다. 매년 1월 열리는 '운수 대통 달리기' 의식으로 유명하며, 고즈넉한 숲으로 둘러싸여 역사적인 정취를 풍깁니다.",
-          "image": "images/nishinomiya_shrine.jpg"
+          "image": "images/nishinomiya_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nishinomiya Shrine",
+              "description": "The head shrine of all the Ebisu shrines of Japan, dedicated to the god of commerce. Famous for the lucky running ritual each January, and set in quiet woodland with a real sense of history."
+            },
+            "ja": {
+              "name": "西宮神社",
+              "description": "日本全国のえびす神社（商売の神）の総本社です。毎年1月に行われる「福男選び」の神事で知られ、静かな森に囲まれて歴史的な趣を漂わせています。"
+            }
+          }
         },
         {
           "name": "고베 시립 가조엔 (Kobe Municipal Kajoen / Rakuen)",
           "description": "슈쿠가와 상류 방향에 위치한 조용하고 아름다운 정원으로, 잘 가꾸어진 조경 속에서 계절의 변화를 느끼며 차 한 잔의 여유를 즐길 수 있는 숨은 공간입니다.",
-          "image": "images/kajoen_garden.jpg"
+          "image": "images/kajoen_garden.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kobe Municipal Sorakuen Garden",
+              "description": "A quiet and beautiful garden upstream of the Shukugawa, a hidden place where you can feel the turn of the seasons in the well-kept planting over a cup of tea."
+            },
+            "ja": {
+              "name": "神戸市立 相楽園",
+              "description": "夙川の上流の方向にある静かで美しい庭園で、手入れの行き届いた景色の中で季節の移ろいを感じながらお茶の一杯を楽しめる隠れた空間です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1195,31 +2361,81 @@
           "name": "요카시야",
           "description": "조용한 주택가 수제 디저트",
           "score": "4.5",
-          "mapQuery": "菓子工房 夙川"
+          "mapQuery": "菓子工房 夙川",
+          "i18n": {
+            "en": {
+              "name": "Yokashiya",
+              "description": "Handmade desserts in a quiet residential street"
+            },
+            "ja": {
+              "name": "洋菓子屋",
+              "description": "静かな住宅街の手作りデザート"
+            }
+          }
         },
         {
           "name": "카페 라 아부리",
           "description": "평화로운 분위기의 정원 카페",
           "score": "4.0",
-          "mapQuery": "La Avril 夙川"
+          "mapQuery": "La Avril 夙川",
+          "i18n": {
+            "en": {
+              "name": "Café La Aburi",
+              "description": "A garden café with a peaceful air"
+            },
+            "ja": {
+              "name": "カフェ ラ アブリ",
+              "description": "穏やかな雰囲気の庭のカフェ"
+            }
+          }
         },
         {
           "name": "슈쿠가와 로컬",
           "description": "아담하고 정겨운 동네 카페",
           "score": "4.2",
-          "mapQuery": "Shukugawa Cafe"
+          "mapQuery": "Shukugawa Cafe",
+          "i18n": {
+            "en": {
+              "name": "Shukugawa Local",
+              "description": "A small, warm neighbourhood café"
+            },
+            "ja": {
+              "name": "夙川ローカル",
+              "description": "こぢんまりとした親しみのある町のカフェ"
+            }
+          }
         },
         {
           "name": "미카게 커피",
           "description": "커피 애호가들의 성지",
           "score": "4.3",
-          "mapQuery": "Mikage Coffee"
+          "mapQuery": "Mikage Coffee",
+          "i18n": {
+            "en": {
+              "name": "Mikage Coffee",
+              "description": "A place of pilgrimage for coffee lovers"
+            },
+            "ja": {
+              "name": "御影コーヒー",
+              "description": "コーヒー愛好家の聖地"
+            }
+          }
         },
         {
           "name": "티룸 앨리스",
           "description": "영국식 애프터눈 티 세트",
           "score": "4.1",
-          "mapQuery": "Shukugawa Tea"
+          "mapQuery": "Shukugawa Tea",
+          "i18n": {
+            "en": {
+              "name": "Tea Room Alice",
+              "description": "An English afternoon tea set"
+            },
+            "ja": {
+              "name": "ティールーム アリス",
+              "description": "英国式のアフタヌーンティーセット"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1227,31 +2443,81 @@
           "name": "미츠보시 소바",
           "description": "정취와 어울리는 수제 소바",
           "score": "4.2",
-          "mapQuery": "蕎麦 三ツ矢 夙川"
+          "mapQuery": "蕎麦 三ツ矢 夙川",
+          "i18n": {
+            "en": {
+              "name": "Mitsuboshi Soba",
+              "description": "Handmade soba that suits the setting exactly"
+            },
+            "ja": {
+              "name": "三ツ星そば",
+              "description": "趣に似合う手打ちそば"
+            }
+          }
         },
         {
           "name": "타카미 야키니쿠",
           "description": "입에서 녹는 고베규 전문",
           "score": "4.3",
-          "mapQuery": "神戶 貴み"
+          "mapQuery": "神戶 貴み",
+          "i18n": {
+            "en": {
+              "name": "Takami Yakiniku",
+              "description": "A Kobe beef specialist, and it melts on the tongue"
+            },
+            "ja": {
+              "name": "高見 焼肉",
+              "description": "口の中でとろける神戸牛の専門店"
+            }
+          }
         },
         {
           "name": "슈쿠가와 파스타",
           "description": "신선한 재료의 이탈리안",
           "score": "4.1",
-          "mapQuery": "Shukugawa Pasta"
+          "mapQuery": "Shukugawa Pasta",
+          "i18n": {
+            "en": {
+              "name": "Shukugawa Pasta",
+              "description": "Italian cooking from fresh ingredients"
+            },
+            "ja": {
+              "name": "夙川パスタ",
+              "description": "新鮮な素材のイタリアン"
+            }
+          }
         },
         {
           "name": "추천 스시야",
           "description": "현지인이 아끼는 작은 스시집",
           "score": "4.4",
-          "mapQuery": "Shukugawa Sushi"
+          "mapQuery": "Shukugawa Sushi",
+          "i18n": {
+            "en": {
+              "name": "A recommended sushi house",
+              "description": "A small sushi restaurant the locals treasure"
+            },
+            "ja": {
+              "name": "おすすめの寿司屋",
+              "description": "地元の人が大切にする小さな寿司店"
+            }
+          }
         },
         {
           "name": "스테이크 하우스",
           "description": "철판에서 굽는 고베 스테이크",
           "score": "4.5",
-          "mapQuery": "Kobe Steak House"
+          "mapQuery": "Kobe Steak House",
+          "i18n": {
+            "en": {
+              "name": "Steak House",
+              "description": "Kobe steak grilled on the teppan"
+            },
+            "ja": {
+              "name": "ステーキハウス",
+              "description": "鉄板で焼く神戸ステーキ"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1296,17 +2562,47 @@
         {
           "name": "기타노 이진칸 거리 (Kitano Ijinkan-gai)",
           "description": "허브원 로프웨이 승강장 인근에 위치한 지역으로, 과거 외국인 거주지였던 서양식 건물을 개조한 박물관들이 모여 있어 이국적인 분위기를 자아냅니다.",
-          "image": "images/kitano_ijinkan.jpg"
+          "image": "images/kitano_ijinkan.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kitano Ijinkan-gai",
+              "description": "The district near the Herb Garden ropeway station, where the Western houses of the old foreign settlement have been turned into museums — a thoroughly un-Japanese atmosphere."
+            },
+            "ja": {
+              "name": "北野異人館街",
+              "description": "ハーブ園ロープウェイの乗り場の近くにある地域で、かつて外国人居留地だった西洋建築を改装した博物館が集まり、異国情緒を漂わせています。"
+            }
+          }
         },
         {
           "name": "누노비키 폭포 (Nunobiki Falls)",
           "description": "일본 3대 신성한 폭포 중 하나로 꼽히며, 헤이안 시대 문학 작품에도 등장하는 유서 깊은 곳입니다. 허브원에서 산 내리막길을 따라 내려오며 감상할 수 있습니다.",
-          "image": "images/nunobiki_falls.jpg"
+          "image": "images/nunobiki_falls.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nunobiki Falls",
+              "description": "Counted among Japan’s three sacred waterfalls, and a place of real antiquity, appearing in the literature of the Heian period. You can see it on the way down the mountain from the Herb Garden."
+            },
+            "ja": {
+              "name": "布引の滝",
+              "description": "日本三大神滝のひとつに数えられ、平安時代の文学作品にも登場する由緒ある場所です。ハーブ園から山の下り道を歩きながら眺められます。"
+            }
+          }
         },
         {
           "name": "고베 로프웨이 (Kobe Nunobiki Ropeway)",
           "description": "허브원으로 향하는 유일한 이동 수단이자 그 자체로 특별한 체험입니다. 발아래로 펼쳐지는 누노비키 폭포와 고베 시내, 멀리 오사카만까지 이어지는 파노라마 뷰가 압권입니다.",
-          "image": "images/kobe_ropeway.jpeg"
+          "image": "images/kobe_ropeway.jpeg",
+          "i18n": {
+            "en": {
+              "name": "Kobe Nunobiki Ropeway",
+              "description": "The only way up to the Herb Garden, and an experience in itself. The panorama below — Nunobiki Falls, the city of Kobe and Osaka Bay in the distance — is magnificent."
+            },
+            "ja": {
+              "name": "神戸布引ロープウェイ",
+              "description": "ハーブ園へ向かう唯一の移動手段であり、それ自体が特別な体験です。足もとに広がる布引の滝と神戸市内、遠く大阪湾まで続くパノラマが圧巻です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1314,31 +2610,81 @@
           "name": "프로인들립",
           "description": "옛 교회를 개조한 웅장한 공간",
           "score": "4.3",
-          "mapQuery": "フロインドリーブ"
+          "mapQuery": "フロインドリーブ",
+          "i18n": {
+            "en": {
+              "name": "Freundlieb",
+              "description": "A magnificent room in a converted former church"
+            },
+            "ja": {
+              "name": "フロインドリーブ",
+              "description": "旧教会を改装した壮麗な空間"
+            }
+          }
         },
         {
           "name": "스타벅스 기타노",
           "description": "유서 깊은 서양식 건물 매장",
           "score": "4.2",
-          "mapQuery": "Starbucks Kitano"
+          "mapQuery": "Starbucks Kitano",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Kitano",
+              "description": "A branch in a historic Western-style house"
+            },
+            "ja": {
+              "name": "スターバックス 北野店",
+              "description": "由緒ある西洋建築の店舗"
+            }
+          }
         },
         {
           "name": "허브원 베란다",
           "description": "산 정상에서 즐기는 허브티",
           "score": "4.1",
-          "mapQuery": "ザ・ヴェランダ"
+          "mapQuery": "ザ・ヴェランダ",
+          "i18n": {
+            "en": {
+              "name": "Herb Garden Veranda",
+              "description": "Herbal tea at the top of the mountain"
+            },
+            "ja": {
+              "name": "ハーブ園 ベランダ",
+              "description": "山頂で味わうハーブティー"
+            }
+          }
         },
         {
           "name": "기타노 감성 카페",
           "description": "아기자기한 소품 가득한 곳",
           "score": "4.4",
-          "mapQuery": "Kitano Cafe"
+          "mapQuery": "Kitano Cafe",
+          "i18n": {
+            "en": {
+              "name": "A Kitano café with real character",
+              "description": "A place full of charming small objects"
+            },
+            "ja": {
+              "name": "北野の感性豊かなカフェ",
+              "description": "かわいらしい小物であふれた店"
+            }
+          }
         },
         {
           "name": "고베 로스터리",
           "description": "직접 볶은 원두의 진한 맛",
           "score": "4.2",
-          "mapQuery": "Kobe Roast"
+          "mapQuery": "Kobe Roast",
+          "i18n": {
+            "en": {
+              "name": "Kobe Roastery",
+              "description": "The deep flavour of beans roasted on the premises"
+            },
+            "ja": {
+              "name": "神戸ロースタリー",
+              "description": "自家焙煎の豆の深い味わい"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1346,31 +2692,81 @@
           "name": "스테이크랜드",
           "description": "가장 유명한 고베규 맛집",
           "score": "4.1",
-          "mapQuery": "ステーキランド"
+          "mapQuery": "ステーキランド",
+          "i18n": {
+            "en": {
+              "name": "Steak Land",
+              "description": "The best-known Kobe beef restaurant of all"
+            },
+            "ja": {
+              "name": "ステーキランド",
+              "description": "最も有名な神戸牛の名店"
+            }
+          }
         },
         {
           "name": "기타노 규 하우스",
           "description": "프라이빗한 철판 스테이크",
           "score": "4.3",
-          "mapQuery": "Kitano Beef House"
+          "mapQuery": "Kitano Beef House",
+          "i18n": {
+            "en": {
+              "name": "Kitano Gyu House",
+              "description": "Teppan steak in private surroundings"
+            },
+            "ja": {
+              "name": "北野牛ハウス",
+              "description": "プライベートな鉄板ステーキ"
+            }
+          }
         },
         {
           "name": "고베 로컬 야키",
           "description": "로컬들이 찾는 야키니쿠 명소",
           "score": "4.2",
-          "mapQuery": "Kobe Roast Meat"
+          "mapQuery": "Kobe Roast Meat",
+          "i18n": {
+            "en": {
+              "name": "Kobe Local Yaki",
+              "description": "The yakiniku place the locals go to"
+            },
+            "ja": {
+              "name": "神戸ローカル焼き",
+              "description": "地元の人が通う焼肉の名所"
+            }
+          }
         },
         {
           "name": "기타노 양식당",
           "description": "일본식 경양식의 정수",
           "score": "4.0",
-          "mapQuery": "Kitano Western food"
+          "mapQuery": "Kitano Western food",
+          "i18n": {
+            "en": {
+              "name": "Kitano Yoshokuya",
+              "description": "The essence of Japanese-style Western cooking"
+            },
+            "ja": {
+              "name": "北野洋食屋",
+              "description": "日本流の洋食の精髄"
+            }
+          }
         },
         {
           "name": "항구 뷰 식당",
           "description": "고베 야경을 담은 다이닝",
           "score": "4.4",
-          "mapQuery": "Kobe Port View"
+          "mapQuery": "Kobe Port View",
+          "i18n": {
+            "en": {
+              "name": "Harbour view restaurant",
+              "description": "Dining with the night view of Kobe"
+            },
+            "ja": {
+              "name": "港の眺めの食堂",
+              "description": "神戸の夜景を収めたダイニング"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1415,17 +2811,47 @@
         {
           "name": "효고 현립 역사박물관 (Hyogo Prefectural Museum of History)",
           "description": "히메지성 북동쪽에 위치하며, 히메지성을 포함한 일본 성곽의 역사와 효고현의 민속 문화를 풍부한 자료와 모형을 통해 전시하고 있습니다.",
-          "image": "images/hyogo_history_museum.jpeg"
+          "image": "images/hyogo_history_museum.jpeg",
+          "i18n": {
+            "en": {
+              "name": "Hyogo Prefectural Museum of History",
+              "description": "Northeast of Himeji Castle, presenting the history of Japanese castles — Himeji among them — and the folk culture of Hyogo Prefecture through a rich array of records and models."
+            },
+            "ja": {
+              "name": "兵庫県立歴史博物館",
+              "description": "姫路城の北東にあり、姫路城を含む日本の城郭の歴史と、兵庫県の民俗文化を豊富な資料と模型を通じて展示しています。"
+            }
+          }
         },
         {
           "name": "고코엔 (Koko-en Garden)",
           "description": "히메지성 바로 옆에 위치한 9개의 서로 다른 테마를 가진 일본 정원입니다. 에도 시대의 저택터를 활용해 조성되었으며, 성을 배경으로 한 풍경이 압권입니다.",
-          "image": "images/kokoen_garden.jpg"
+          "image": "images/kokoen_garden.jpg",
+          "i18n": {
+            "en": {
+              "name": "Koko-en Garden",
+              "description": "Nine Japanese gardens, each on a different theme, immediately beside Himeji Castle. Laid out on the site of an Edo-period residence, with the castle behind them to magnificent effect."
+            },
+            "ja": {
+              "name": "好古園",
+              "description": "姫路城のすぐ隣にある、9つの異なるテーマをもつ日本庭園です。江戸時代の屋敷跡を活かして造られ、城を背景にした風景が圧巻です。"
+            }
+          }
         },
         {
           "name": "히메지 시립 동물원 (Himeji City Zoo)",
           "description": "히메지성 내부 해자 안에 위치한 독특한 입지의 동물원입니다. 성벽과 천수각을 바라보며 동물을 관람할 수 있는 세계적으로도 보기 드문 뷰를 제공합니다.",
-          "image": "images/himeji_zoo.jpeg"
+          "image": "images/himeji_zoo.jpeg",
+          "i18n": {
+            "en": {
+              "name": "Himeji City Zoo",
+              "description": "A zoo in an unusual position — inside Himeji Castle’s inner moat. Looking at the animals with the castle walls and keep behind them is a view with few equals anywhere."
+            },
+            "ja": {
+              "name": "姫路市立動物園",
+              "description": "姫路城の内堀の中にある独特の立地の動物園です。城壁と天守閣を眺めながら動物を見られる、世界的にも珍しい眺めを提供しています。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1433,31 +2859,81 @@
           "name": "히메지 조망 카페",
           "description": "성 전체를 조망하는 테라스",
           "score": "4.2",
-          "mapQuery": "Himeji Castle View"
+          "mapQuery": "Himeji Castle View",
+          "i18n": {
+            "en": {
+              "name": "Himeji view café",
+              "description": "A terrace looking out over the whole castle"
+            },
+            "ja": {
+              "name": "姫路の眺めのカフェ",
+              "description": "城全体を望むテラス"
+            }
+          }
         },
         {
           "name": "카페 드 무슈",
           "description": "히메지 명물 아몬드 토스트",
           "score": "4.3",
-          "mapQuery": "Cafe de Muche"
+          "mapQuery": "Cafe de Muche",
+          "i18n": {
+            "en": {
+              "name": "Café de Monsieur",
+              "description": "Himeji’s famous almond toast"
+            },
+            "ja": {
+              "name": "カフェ ド ムッシュ",
+              "description": "姫路名物のアーモンドトースト"
+            }
+          }
         },
         {
           "name": "로컬 전통 찻집",
           "description": "일본 전통의 맛과 멋",
           "score": "4.1",
-          "mapQuery": "Himeji Tea House"
+          "mapQuery": "Himeji Tea House",
+          "i18n": {
+            "en": {
+              "name": "A traditional local tea house",
+              "description": "The taste and the manner of old Japan"
+            },
+            "ja": {
+              "name": "地元の伝統的な茶屋",
+              "description": "日本の伝統の味と趣"
+            }
+          }
         },
         {
           "name": "성곽 인근 빵집",
           "description": "갓 구운 벚꽃 앙금빵",
           "score": "4.4",
-          "mapQuery": "Himeji Bakery"
+          "mapQuery": "Himeji Bakery",
+          "i18n": {
+            "en": {
+              "name": "A bakery by the castle walls",
+              "description": "Cherry-blossom anpan, fresh from the oven"
+            },
+            "ja": {
+              "name": "城郭近くのパン屋",
+              "description": "焼きたての桜あんぱん"
+            }
+          }
         },
         {
           "name": "스타벅스 히메지",
           "description": "히메지 역 앞 편리한 매장",
           "score": "4.0",
-          "mapQuery": "Starbucks Himeji"
+          "mapQuery": "Starbucks Himeji",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Himeji",
+              "description": "A convenient branch in front of Himeji Station"
+            },
+            "ja": {
+              "name": "スターバックス 姫路店",
+              "description": "姫路駅前の便利な店舗"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1465,31 +2941,81 @@
           "name": "야마요시",
           "description": "히메지 성 관람 후 필수 장어",
           "score": "4.4",
-          "mapQuery": "やま義 姫路"
+          "mapQuery": "やま義 姫路",
+          "i18n": {
+            "en": {
+              "name": "Yamayoshi",
+              "description": "The unagi to have after seeing Himeji Castle"
+            },
+            "ja": {
+              "name": "山吉",
+              "description": "姫路城を見たあとに欠かせない鰻"
+            }
+          }
         },
         {
           "name": "장어 덮밥 전문",
           "description": "부드럽고 고소한 아나고",
           "score": "4.2",
-          "mapQuery": "Himeji Anago"
+          "mapQuery": "Himeji Anago",
+          "i18n": {
+            "en": {
+              "name": "Unagi bowl specialist",
+              "description": "Anago, tender and full of flavour"
+            },
+            "ja": {
+              "name": "うなぎ丼の専門店",
+              "description": "やわらかく香ばしい穴子"
+            }
+          }
         },
         {
           "name": "히메지 오뎅",
           "description": "생강 간장에 찍어 먹는 별미",
           "score": "4.1",
-          "mapQuery": "Himeji Oden"
+          "mapQuery": "Himeji Oden",
+          "i18n": {
+            "en": {
+              "name": "Himeji Oden",
+              "description": "The local way — dipped in ginger soy sauce"
+            },
+            "ja": {
+              "name": "姫路おでん",
+              "description": "生姜醤油につけて食べる土地の味"
+            }
+          }
         },
         {
           "name": "수제 우동집",
           "description": "쫄깃한 면발의 로컬 우동",
           "score": "4.0",
-          "mapQuery": "Himeji Udon"
+          "mapQuery": "Himeji Udon",
+          "i18n": {
+            "en": {
+              "name": "Handmade udon house",
+              "description": "Local udon with a good chew to it"
+            },
+            "ja": {
+              "name": "手打ちうどんの店",
+              "description": "こしのある麺のローカルなうどん"
+            }
+          }
         },
         {
           "name": "히메지 규 스테이크",
           "description": "로컬 소고기의 진한 풍미",
           "score": "4.5",
-          "mapQuery": "Himeji Beef"
+          "mapQuery": "Himeji Beef",
+          "i18n": {
+            "en": {
+              "name": "Himeji Beef Steak",
+              "description": "The deep flavour of local beef"
+            },
+            "ja": {
+              "name": "姫路牛ステーキ",
+              "description": "地元の牛肉の濃厚な風味"
+            }
+          }
         }
       ],
       "credit": {

@@ -49,7 +49,12 @@
             "View it from across the river to take in the whole front of the hall"
           ],
           "venueName": "Nakanoshima, around Osaka Central Public Hall",
-          "venueAccess": "Walk from Yodoyabashi or Kitahama Station"
+          "venueAccess": "Walk from Yodoyabashi or Kitahama Station",
+          "tags": [
+            "Projection mapping",
+            "Nakanoshima",
+            "Central Public Hall"
+          ]
         },
         "ja": {
           "name": "大阪・光の饗宴 光のルネサンス",
@@ -65,7 +70,12 @@
             "川の向こう岸から見ると公会堂の正面が一望できます"
           ],
           "venueName": "中之島一帯（大阪市中央公会堂周辺）",
-          "venueAccess": "淀屋橋駅・北浜駅から徒歩"
+          "venueAccess": "淀屋橋駅・北浜駅から徒歩",
+          "tags": [
+            "プロジェクションマッピング",
+            "中之島",
+            "中央公会堂"
+          ]
         }
       },
       "image": "images/hikari_renaissance.jpg",
@@ -116,7 +126,12 @@
             "Walking the full length takes over an hour. The Shinsaibashi–Namba section alone is enough"
           ],
           "venueName": "Midosuji (Umeda – Namba)",
-          "venueAccess": "Umeda, Shinsaibashi or Namba Station"
+          "venueAccess": "Umeda, Shinsaibashi or Namba Station",
+          "tags": [
+            "Midosuji",
+            "Tree-lined avenue",
+            "4km"
+          ]
         },
         "ja": {
           "name": "御堂筋イルミネーション",
@@ -130,7 +145,12 @@
             "全区間を歩くと1時間を超えます。心斎橋〜難波の区間だけでも十分です"
           ],
           "venueName": "御堂筋（梅田〜難波）",
-          "venueAccess": "梅田駅・心斎橋駅・難波駅"
+          "venueAccess": "梅田駅・心斎橋駅・難波駅",
+          "tags": [
+            "御堂筋",
+            "並木",
+            "4km"
+          ]
         }
       },
       "image": "images/midosuji_illumi.jpg",
@@ -185,7 +205,12 @@
           ],
           "crowd": "Over the first three days of the year, reaching the hall of worship can take more than an hour.",
           "venueName": "Sumiyoshi Taisha",
-          "venueAccess": "Sumiyoshitaisha Station, 3 min walk"
+          "venueAccess": "Sumiyoshitaisha Station, 3 min walk",
+          "tags": [
+            "Hatsumode",
+            "Sumiyoshi Taisha",
+            "New Year"
+          ]
         },
         "ja": {
           "name": "住吉大社 初詣",
@@ -201,7 +226,12 @@
           ],
           "crowd": "正月三が日は参拝まで1時間以上かかることがあります。",
           "venueName": "住吉大社",
-          "venueAccess": "住吉大社駅 徒歩3分"
+          "venueAccess": "住吉大社駅 徒歩3分",
+          "tags": [
+            "初詣",
+            "住吉大社",
+            "正月"
+          ]
         }
       },
       "image": "images/sumiyoshi_hatsumode.jpg",

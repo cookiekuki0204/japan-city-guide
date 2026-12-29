@@ -262,6 +262,41 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   }
 }
 
+/* ── 5b. 영어·일본어 화면에 남은 한국어 ───────────────────── */
+{
+  /* 번역은 두 군데가 맞아야 화면에 뜬다 — 콘텐츠에 번역이 있어야 하고,
+     컴포넌트가 그걸 읽어야 한다. 한쪽만 되어 있으면 빌드도 타입 검사도
+     통과하는데 영어 화면에만 한국어가 남는다. 그래서 지어 놓은 결과물을 본다. */
+  const dist = path.join(ROOT, 'dist');
+  if (!fs.existsSync(dist)) {
+    add('info', '번역', 'dist 가 없어 번역 누수를 보지 못했습니다', ['npm run build 뒤에 다시 돌려 주세요.']);
+  } else {
+    const leaks = [];
+    const walk = (dir) => {
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, e.name);
+        if (e.isDirectory()) walk(full);
+        else if (e.name === 'index.html') {
+          const html = fs
+            .readFileSync(full, 'utf8')
+            .replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/g, ' ')
+            .replace(/<[^>]+>/g, ' ');
+          /* 언어 메뉴의 '한국어'는 일부러 한국어로 둔다 */
+          const found = (html.match(/[가-힣]+/g) ?? []).filter((w) => w !== '한국어');
+          if (found.length) leaks.push(`${path.relative(dist, full).replace(/\/index\.html$/, '')} — ${found.length}건`);
+        }
+      }
+    };
+    for (const lang of ['en', 'ja']) {
+      const d = path.join(dist, lang);
+      if (fs.existsSync(d)) walk(d);
+    }
+    if (leaks.length) {
+      add('error', '번역', `영어·일본어 화면에 한국어가 남은 페이지 ${leaks.length}곳`, leaks.slice(0, 10));
+    }
+  }
+}
+
 /* ── 6. 춘분·추분 표가 몇 년 남았는지 ────────────────────── */
 {
   const src = fs.readFileSync(path.join(ROOT, 'src/lib/holidays.ts'), 'utf8');

@@ -43,17 +43,47 @@
         {
           "name": "고로칸 유적 전시관 (Korokan Ruins Museum)",
           "description": "일본에서 유일하게 발견된 고대 외교 사절의 영빈관 유적입니다. 실제 발굴 현장을 그대로 보존한 내부 전시가 압권입니다.",
-          "image": "images/korokan_museum.jpg"
+          "image": "images/korokan_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Korokan Ruins Museum",
+              "description": "The only site of an ancient guest house for foreign envoys ever found in Japan. The interior display, which preserves the excavation itself exactly as it was dug, is remarkable."
+            },
+            "ja": {
+              "name": "鴻臚館跡展示館",
+              "description": "日本で唯一発見された古代の外交使節の迎賓館の遺跡です。実際の発掘現場をそのまま保存した館内の展示は圧巻です。"
+            }
+          }
         },
         {
           "name": "후쿠오카 성터 천수대 (Fukuoka Castle Tenshudai)",
           "description": "성채의 가장 높은 곳으로, 현재는 전망대 역할을 합니다. 오호리 공원과 후쿠오카 시내를 한눈에 조망할 수 있는 최고의 뷰 포인트입니다.",
-          "image": "images/castle_ruins.jpg"
+          "image": "images/castle_ruins.jpg",
+          "i18n": {
+            "en": {
+              "name": "Fukuoka Castle Tenshudai",
+              "description": "The highest point of the castle, now serving as a viewing platform. The best vantage point in the park, taking in Ohori Park and central Fukuoka at a glance."
+            },
+            "ja": {
+              "name": "福岡城 天守台",
+              "description": "城の最も高い場所で、現在は展望台の役割を果たしています。大濠公園と福岡市内を一望できる最高のビューポイントです。"
+            }
+          }
         },
         {
           "name": "타몬 야구라 (Tamon-yagura Turret)",
           "description": "축성 당시의 모습이 그대로 남아 있는 국가 중요문화재입니다. 흰 벽의 길쭉한 망루 형태는 후쿠오카 성만의 독특한 조형미를 보여줍니다.",
-          "image": "images/tamon_yagura.jpg"
+          "image": "images/tamon_yagura.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tamon-yagura Turret",
+              "description": "An Important Cultural Property that survives exactly as it was built. The long white-walled turret has a shape found nowhere else — the distinctive beauty of Fukuoka Castle."
+            },
+            "ja": {
+              "name": "多聞櫓",
+              "description": "築城当時の姿がそのまま残る国の重要文化財です。白壁の細長い櫓の形は、福岡城ならではの独特の造形美を見せています。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -61,13 +91,33 @@
           "name": "앤로컬즈",
           "description": "오호리 공원 안 일본 정취가 가득한 카페",
           "score": "4.3",
-          "mapQuery": "&LOCALS Ohori Koen"
+          "mapQuery": "&LOCALS Ohori Koen",
+          "i18n": {
+            "en": {
+              "name": "&locals",
+              "description": "A café inside Ohori Park, full of Japanese atmosphere"
+            },
+            "ja": {
+              "name": "&LOCALS",
+              "description": "大濠公園の中にある、和の趣にあふれたカフェ"
+            }
+          }
         },
         {
           "name": "커피 카운티",
           "description": "감각적인 인테리어의 스페셜티 커피",
           "score": "4.5",
-          "mapQuery": "COFFEE COUNTY Fukuoka"
+          "mapQuery": "COFFEE COUNTY Fukuoka",
+          "i18n": {
+            "en": {
+              "name": "Coffee County",
+              "description": "Specialty coffee in a stylish interior"
+            },
+            "ja": {
+              "name": "コーヒーカウンティ",
+              "description": "感度の高いインテリアのスペシャルティコーヒー"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -75,13 +125,33 @@
           "name": "야마나카",
           "description": "후쿠오카 3대 미즈타키(닭한마리) 명가",
           "score": "4.4",
-          "mapQuery": "博多もつ鍋 やま中 赤坂店 福岡"
+          "mapQuery": "博多もつ鍋 やま中 赤坂店 福岡",
+          "i18n": {
+            "en": {
+              "name": "Yamanaka",
+              "description": "One of Fukuoka’s three great mizutaki houses"
+            },
+            "ja": {
+              "name": "山中",
+              "description": "福岡三大水炊きの名店のひとつ"
+            }
+          }
         },
         {
           "name": "신신 라멘",
           "description": "현지인들이 줄 서서 먹는 돈코츠 라멘 본점",
           "score": "4.3",
-          "mapQuery": "Shin-Shin Tenjin"
+          "mapQuery": "Shin-Shin Tenjin",
+          "i18n": {
+            "en": {
+              "name": "Shin-Shin Ramen",
+              "description": "The original branch of the tonkotsu ramen locals queue for"
+            },
+            "ja": {
+              "name": "ShinShin（シンシン）",
+              "description": "地元の人が行列する豚骨ラーメンの本店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -140,17 +210,47 @@
         {
           "name": "후쿠오카시 미술관 (Fukuoka Art Museum)",
           "description": "니시 공원에서 도보로 이동 가능한 오호리 공원 내에 위치합니다. 쿠사마 야요이의 작품을 비롯해 고대 불교 미술부터 현대 미술까지 폭넓은 컬렉션을 갖춘 후쿠오카의 대표 미술관입니다.",
-          "image": "images/fukuoka_art_museum.jpg"
+          "image": "images/fukuoka_art_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Fukuoka Art Museum",
+              "description": "Set in Ohori Park, within walking distance of Nishi Park. Fukuoka’s flagship museum, with a broad collection running from ancient Buddhist art to contemporary work, including pieces by Yayoi Kusama."
+            },
+            "ja": {
+              "name": "福岡市美術館",
+              "description": "西公園から徒歩で行ける大濠公園の中にあります。草間彌生の作品をはじめ、古代仏教美術から現代美術まで幅広いコレクションを持つ福岡を代表する美術館です。"
+            }
+          }
         },
         {
           "name": "테루모 신사 (Terumo Jinja Shrine)",
           "description": "니시 공원 내부에 위치한 신사로, 후쿠오카 번의 시조인 구로다 간베에와 구로다 나가마사를 모시고 있습니다. 구로다 가문의 역사를 느낄 수 있는 고즈넉한 장소입니다.",
-          "image": "images/terumo_shrine.jpg"
+          "image": "images/terumo_shrine.jpg",
+          "i18n": {
+            "en": {
+              "name": "Terumo Shrine",
+              "description": "A shrine within Nishi Park, dedicated to Kuroda Kanbei and Kuroda Nagamasa, founders of the Fukuoka domain. A quiet place where the history of the Kuroda family is close at hand."
+            },
+            "ja": {
+              "name": "光雲神社",
+              "description": "西公園の中にある神社で、福岡藩の祖である黒田官兵衛と黒田長政を祀っています。黒田家の歴史を感じられる静かな場所です。"
+            }
+          }
         },
         {
           "name": "니시 공원 전망 광장 (Nishi Park Observatory)",
           "description": "공원 정상부에 위치한 이곳은 하카타만과 시카노섬, 그리고 후쿠오카 페이페이 돔까지 한눈에 담을 수 있는 유니크한 조망 포인트입니다. 탁 트인 바다 풍경이 압권입니다.",
-          "image": "images/nishi_park_view.jpg"
+          "image": "images/nishi_park_view.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nishi Park observation plaza",
+              "description": "At the top of the park, a vantage point unlike any other, taking in Hakata Bay, Shikanoshima and even Fukuoka PayPay Dome. The open view over the sea is the great thing here."
+            },
+            "ja": {
+              "name": "西公園 展望広場",
+              "description": "公園の頂上にあり、博多湾や志賀島、さらに福岡PayPayドームまで一望できる独特の眺望ポイントです。開けた海の風景が圧巻です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -158,7 +258,17 @@
           "name": "it! (잇)",
           "description": "니시 공원 입구의 감각적인 에스프레소 바",
           "score": "4.2",
-          "mapQuery": "西公園it!"
+          "mapQuery": "西公園it!",
+          "i18n": {
+            "en": {
+              "name": "it!",
+              "description": "A stylish espresso bar at the entrance to Nishi Park"
+            },
+            "ja": {
+              "name": "it!（イット）",
+              "description": "西公園の入口にある感度の高いエスプレッソバー"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -166,7 +276,17 @@
           "name": "이마야 햄버거 니시 공원점",
           "description": "일본 전국 3위 랭킹의 전설적인 핫도그 스타일 버거",
           "score": "4.6",
-          "mapQuery": "今屋のハンバーガー 西公園本店"
+          "mapQuery": "今屋のハンバーガー 西公園本店",
+          "i18n": {
+            "en": {
+              "name": "Imaya Hamburger, Nishi Park",
+              "description": "The legendary hot-dog-style burger ranked third in all Japan"
+            },
+            "ja": {
+              "name": "イマヤハンバーガー 西公園店",
+              "description": "全国3位にランクインした伝説のホットドッグスタイルのバーガー"
+            }
+          }
         }
       ],
       "i18n": {
@@ -224,17 +344,47 @@
         {
           "name": "마린 월드 우미노나카미치 (Marine World Uminonakamichi)",
           "description": "큐슈의 바다를 테마로 한 수족관입니다. 7m 깊이의 대형 파노라마 수조와 일본 최초의 메가마우스 상어 표본 전시 등 교육적 가치가 높은 박물관급 시설을 갖추고 있습니다.",
-          "image": "images/marine_world.jpg"
+          "image": "images/marine_world.jpg",
+          "i18n": {
+            "en": {
+              "name": "Marine World Uminonakamichi",
+              "description": "An aquarium built around the seas of Kyushu. A 7m-deep panoramic tank and Japan’s first megamouth shark specimen make this a facility of real museum quality."
+            },
+            "ja": {
+              "name": "マリンワールド海の中道",
+              "description": "九州の海をテーマにした水族館です。水深7mの大型パノラマ水槽や、日本初のメガマウスザメの標本展示など、博物館級の教育的価値の高い施設を備えています。"
+            }
+          }
         },
         {
           "name": "동물 숲 (Animal Forest / Dobutsu-no-mori)",
           "description": "우미노나카미치 국영공원의 오랜 역사와 함께해 온 자연 친화적 동물원입니다. 울타리를 최소화하여 카피바라, 캥거루 등 50종 500여 마리의 동물들과 가까이서 교감할 수 있는 역사 깊은 생태 공간입니다.",
-          "image": "images/animal_forest.jpg"
+          "image": "images/animal_forest.jpg",
+          "i18n": {
+            "en": {
+              "name": "Animal Forest",
+              "description": "A nature-led zoo that has been part of Uminonakamichi Seaside Park from the beginning. Fences are kept to a minimum, so you can get close to some 500 animals of 50 species — capybara, kangaroos and more — in a long-established ecological space."
+            },
+            "ja": {
+              "name": "動物の森",
+              "description": "海の中道海浜公園の長い歴史とともに歩んできた自然に近い動物園です。柵を最小限にして、カピバラやカンガルーなど50種500頭あまりの動物と間近にふれあえる、歴史ある生態空間です。"
+            }
+          }
         },
         {
           "name": "시카노섬 & 시카우미 신사 (Shikanoshima Island & Shikaumi Shrine)",
           "description": "공원 끝자락과 연결된 섬입니다. 일본 국보인 '금인(金印)'이 발견된 역사적 장소이자, 바다의 신을 모시는 시카우미 신사가 있어 육로로 연결된 섬 특유의 유니크한 정취를 느낄 수 있습니다.",
-          "image": "images/shikanoshima.png"
+          "image": "images/shikanoshima.png",
+          "i18n": {
+            "en": {
+              "name": "Shikanoshima Island and Shikaumi Shrine",
+              "description": "An island joined to the far end of the park. It is where Japan’s National Treasure gold seal was found, and home to Shikaumi Shrine, dedicated to the god of the sea — an island reached by road, with an atmosphere all of its own."
+            },
+            "ja": {
+              "name": "志賀島と志賀海神社",
+              "description": "公園の端とつながっている島です。日本の国宝「金印」が発見された歴史的な場所であり、海の神を祀る志賀海神社があることから、陸路でつながった島ならではの独特の趣を感じられます。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -242,7 +392,17 @@
           "name": "더 루이지안즈 카페",
           "description": "리조트 분위기에서 즐기는 여유",
           "score": "4.1",
-          "mapQuery": "The Luigans Cafe"
+          "mapQuery": "The Luigans Cafe",
+          "i18n": {
+            "en": {
+              "name": "The Luigans Café",
+              "description": "Time to spare, in a resort setting"
+            },
+            "ja": {
+              "name": "ザ・ルイガンズ カフェ",
+              "description": "リゾートの雰囲気の中で過ごすゆとりの時間"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -250,7 +410,17 @@
           "name": "마린월드 레스토랑 레일리",
           "description": "수족관 돌고래를 바라보며 식사할 수 있는 이색 맛집",
           "score": "3.9",
-          "mapQuery": "マリンワールドレストラン レストラン・レイリー"
+          "mapQuery": "マリンワールドレストラン レストラン・レイリー",
+          "i18n": {
+            "en": {
+              "name": "Marine World Restaurant Reilly",
+              "description": "An unusual place to eat, looking out at the aquarium’s dolphins"
+            },
+            "ja": {
+              "name": "マリンワールド レストラン レイリー",
+              "description": "水族館のイルカを眺めながら食事ができる異色の店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -302,17 +472,47 @@
         {
           "name": "규슈 국립 박물관 (Kyushu National Museum)",
           "description": "일본의 4대 국립 박물관 중 하나로, 거대한 곡선형 유리 외관이 압권입니다. \"아시아의 시각에서 본 일본 문화의 형성\"을 테마로 한 방대한 전시를 관람할 수 있습니다.",
-          "image": "images/kyushu_national_museum.jpg"
+          "image": "images/kyushu_national_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kyushu National Museum",
+              "description": "One of Japan’s four national museums, with a vast curved glass exterior that is a sight in itself. The extensive displays take as their theme the formation of Japanese culture seen from an Asian perspective."
+            },
+            "ja": {
+              "name": "九州国立博物館",
+              "description": "日本の四大国立博物館のひとつで、巨大な曲線のガラスの外観が圧巻です。「アジアの視点から見た日本文化の形成」をテーマにした膨大な展示を鑑賞できます。"
+            }
+          }
         },
         {
           "name": "다자이후 정청 유적 (Dazaifu Government Office Ruins)",
           "description": "7세기부터 12세기까지 큐슈의 정치와 외교를 담당했던 \"먼 곳의 조정\"이라 불린 관청 터입니다. 현재는 거대한 주춧돌만 남았지만, 그 규모를 통해 과거의 위용을 짐작할 수 있습니다.",
-          "image": "images/dazaifu_ruins.jpg"
+          "image": "images/dazaifu_ruins.jpg",
+          "i18n": {
+            "en": {
+              "name": "Dazaifu Government Office Ruins",
+              "description": "The site of the office known as the distant court, which handled the government and diplomacy of Kyushu from the 7th to the 12th century. Only the great foundation stones remain, but their scale suggests what it once was."
+            },
+            "ja": {
+              "name": "大宰府政庁跡",
+              "description": "7世紀から12世紀まで九州の政治と外交を担い「遠の朝廷」と呼ばれた役所の跡です。現在は巨大な礎石だけが残りますが、その規模から往時の威容がしのばれます。"
+            }
+          }
         },
         {
           "name": "스타벅스 다자이후 텐만구 오모테산도점 (Starbucks Dazaifu)",
           "description": "세계적인 건축가 쿠마 켄고가 설계한 매장입니다. 약 2,000개의 나무 막대를 못 없이 엮어 만든 독특한 인테리어로, 전통과 현대 건축의 조화를 보여주는 유니크한 랜드마크입니다.",
-          "image": "images/starbucks_dazaifu.jpg"
+          "image": "images/starbucks_dazaifu.jpg",
+          "i18n": {
+            "en": {
+              "name": "Starbucks Dazaifu Tenmangu Omotesando",
+              "description": "Designed by the architect Kengo Kuma. Some 2,000 wooden battens are woven together without a single nail — a landmark where tradition and contemporary architecture meet."
+            },
+            "ja": {
+              "name": "スターバックス 太宰府天満宮表参道店",
+              "description": "世界的な建築家、隈研吾が設計した店舗です。約2,000本の木の棒を釘を使わずに組み上げた独特の内装で、伝統と現代建築の調和を見せる独特のランドマークです。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -320,7 +520,17 @@
           "name": "카사노야",
           "description": "다자이후 뒷골목 조용한 정원 카페",
           "score": "4.4",
-          "mapQuery": "Dazaifu かさの家"
+          "mapQuery": "Dazaifu かさの家",
+          "i18n": {
+            "en": {
+              "name": "Kasanoya",
+              "description": "A quiet garden café in a Dazaifu back street"
+            },
+            "ja": {
+              "name": "かさの家",
+              "description": "太宰府の裏通りにある静かな庭のカフェ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -328,7 +538,17 @@
           "name": "단보 라멘",
           "description": "후쿠오카 정통 돈코츠 라멘의 깊은 맛",
           "score": "4.2",
-          "mapQuery": "Danbo Ramen Dazaifu"
+          "mapQuery": "Danbo Ramen Dazaifu",
+          "i18n": {
+            "en": {
+              "name": "Danbo Ramen",
+              "description": "The deep flavour of authentic Fukuoka tonkotsu ramen"
+            },
+            "ja": {
+              "name": "暖暮ラーメン",
+              "description": "福岡の正統派豚骨ラーメンの深い味わい"
+            }
+          }
         }
       ],
       "i18n": {
@@ -380,17 +600,47 @@
         {
           "name": "유후인 코미코 미술관 (COMICO ART MUSEUM YUFUIN)",
           "description": "무라카미타카시의 작품을 전시하는 미술관, 유후인의 예술적 감성을 대변하는 곳",
-          "image": "images/yufuin_art_museum.jpg"
+          "image": "images/yufuin_art_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "COMICO ART MUSEUM YUFUIN",
+              "description": "A museum showing work by Takashi Murakami — the clearest expression of Yufuin’s artistic side"
+            },
+            "ja": {
+              "name": "コミコアートミュージアム湯布院",
+              "description": "村上隆の作品を展示する美術館。湯布院の芸術的な感性を代表する場所"
+            }
+          }
         },
         {
           "name": "큐슈 자동차 역사관 (Kyushu Yufuin Automobile Museum)",
           "description": "1900년대 초반부터 70년대까지의 희귀한 클래식카와 레트로한 소품들을 전시한 곳입니다. 유후인의 근현대적인 거리 풍경과 어우러져 향수를 불러일으키는 역사적 전시 공간입니다.",
-          "image": "images/retro_car_museum.jpg"
+          "image": "images/retro_car_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kyushu Yufuin Automobile Museum",
+              "description": "Rare classic cars and retro objects from the early 1900s through the 1970s. Together with Yufuin’s own period streetscape, it makes for a nostalgic walk through recent history."
+            },
+            "ja": {
+              "name": "九州湯布院 自動車歴史館",
+              "description": "1900年代初頭から70年代までの希少なクラシックカーやレトロな小物を展示しています。湯布院の近現代的な街並みと相まって、郷愁を誘う歴史的な展示空間です。"
+            }
+          }
         },
         {
           "name": "킨린 호수 (Kinrin Lake)",
           "description": "온천수와 냉수가 동시에 솟아올라 물안개가 피어오르는 신비로운 풍경이 일품이며, 호수 속 토리이가 서 있는 유니크한 경관을 자랑합니다.",
-          "image": "images/kinrin_lake.jpg"
+          "image": "images/kinrin_lake.jpg",
+          "i18n": {
+            "en": {
+              "name": "Lake Kinrin",
+              "description": "Hot spring water and cold water rise here together, so mist drifts off the surface — a strange and lovely sight, with a torii gate standing in the lake itself."
+            },
+            "ja": {
+              "name": "金鱗湖",
+              "description": "温泉水と冷水が同時に湧き出て水霧が立ちのぼる神秘的な風景が見事で、湖の中に鳥居が立つ独特の景観を誇ります。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -398,7 +648,17 @@
           "name": "스누피 차야",
           "description": "귀여운 스누피 디저트와 말차의 만남",
           "score": "4.1",
-          "mapQuery": "SNOOPY Chaya Yufuin"
+          "mapQuery": "SNOOPY Chaya Yufuin",
+          "i18n": {
+            "en": {
+              "name": "Snoopy Chaya",
+              "description": "Where charming Snoopy desserts meet matcha"
+            },
+            "ja": {
+              "name": "スヌーピー茶屋",
+              "description": "かわいいスヌーピーのデザートと抹茶の出会い"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -406,7 +666,17 @@
           "name": "유후마부시 신",
           "description": "줄 서서 먹는 유후인 대표 소고기 덮밥",
           "score": "4.4",
-          "mapQuery": "Yufumabushi Shin"
+          "mapQuery": "Yufumabushi Shin",
+          "i18n": {
+            "en": {
+              "name": "Yufumabushi Shin",
+              "description": "Yufuin’s best-known beef rice bowl, worth the queue"
+            },
+            "ja": {
+              "name": "ゆふまぶし 心",
+              "description": "行列してでも食べたい湯布院を代表する牛肉の丼"
+            }
+          }
         }
       ],
       "i18n": {
@@ -458,17 +728,47 @@
         {
           "name": "마쓰모토 세이초 기념관 (Matsumoto Seicho Memorial Museum)",
           "description": "일본 사회파 추리소설의 거장, 마쓰모토 세이초의 생애와 작품 세계를 다룹니다. 고쿠라성 바로 옆에 위치하며 그의 서재를 그대로 재현한 전시가 매우 인상적입니다.",
-          "image": "images/seicho_museum.jpg"
+          "image": "images/seicho_museum.jpg",
+          "i18n": {
+            "en": {
+              "name": "Matsumoto Seicho Memorial Museum",
+              "description": "Devoted to the life and work of Matsumoto Seicho, the master of Japanese social crime fiction. It stands right beside Kokura Castle, and the exact reconstruction of his study is striking."
+            },
+            "ja": {
+              "name": "松本清張記念館",
+              "description": "日本の社会派推理小説の巨匠、松本清張の生涯と作品世界を扱っています。小倉城のすぐ隣にあり、彼の書斎をそのまま再現した展示がとても印象的です。"
+            }
+          }
         },
         {
           "name": "고쿠라성 정원 (Kokura Castle Garden)",
           "description": "에도 시대 다이묘의 저택을 재현한 일본식 정원입니다. 성을 배경으로 한 아름다운 연못과 함께 정통 일본 다도를 유니크하게 체험할 수 있는 역사적 공간입니다.",
-          "image": "images/kokura_garden.jpg"
+          "image": "images/kokura_garden.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kokura Castle Garden",
+              "description": "A Japanese garden recreating a daimyo residence of the Edo period. A beautiful pond with the castle behind it, and a place to experience a proper tea ceremony."
+            },
+            "ja": {
+              "name": "小倉城庭園",
+              "description": "江戸時代の大名の屋敷を再現した日本庭園です。城を背にした美しい池とともに、本格的な日本の茶道を体験できる歴史的な空間です。"
+            }
+          }
         },
         {
           "name": "탄가 시장 (Tanga Market)",
           "description": "기타큐슈의 부엌이라 불리는 100년 역사의 재래시장입니다. 원하는 반찬을 골라 담아 먹는 '대학 덮밥(다이가쿠돈)' 체험은 이곳에서만 즐길 수 있는 유니크한 미식 코스입니다.",
-          "image": "images/tanga_market.jpg"
+          "image": "images/tanga_market.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tanga Market",
+              "description": "A hundred-year-old market known as Kitakyushu’s kitchen. The daigaku-don, where you choose your own toppings to pile on rice, is something you can only do here."
+            },
+            "ja": {
+              "name": "旦過市場",
+              "description": "北九州の台所と呼ばれる100年の歴史をもつ市場です。好きなおかずを選んでのせる「大学丼」の体験は、ここでしか楽しめない食の名物です。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -476,7 +776,17 @@
           "name": "코마야카나모노토 킷사 muna",
           "description": "아기자기한 소품과 정갈한 차를 즐기는 모지항 뒷골목의 보석 같은 카페",
           "score": "4.5",
-          "mapQuery": "細やかなものと喫茶 muna"
+          "mapQuery": "細やかなものと喫茶 muna",
+          "i18n": {
+            "en": {
+              "name": "komayaka na mono to kissa muna",
+              "description": "A jewel of a café in a Mojiko back street, with charming objects and carefully made tea"
+            },
+            "ja": {
+              "name": "こまやかなものと喫茶 muna",
+              "description": "愛らしい小物と丁寧に淹れたお茶が楽しめる、門司港の裏通りの宝石のようなカフェ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -484,7 +794,17 @@
           "name": "베어 프루츠",
           "description": "상성 좋은 야키카레 전문점",
           "score": "4.3",
-          "mapQuery": "Bear Fruits Mojiko"
+          "mapQuery": "Bear Fruits Mojiko",
+          "i18n": {
+            "en": {
+              "name": "Bear Fruits",
+              "description": "A celebrated specialist in yaki curry"
+            },
+            "ja": {
+              "name": "ベアフルーツ",
+              "description": "名高い焼きカレーの専門店"
+            }
+          }
         }
       ],
       "i18n": {

@@ -5,5 +5,15 @@
   "region": "hokkaido",
   "emoji": "❄️",
   "color": "#4338ca",
-  "description": "홋카이도의 중심, 4계절 내내 즐기는 축제의 도시"
+  "description": "홋카이도의 중심, 4계절 내내 즐기는 축제의 도시",
+  "i18n": {
+    "en": {
+      "name": "Sapporo",
+      "description": "The heart of Hokkaido — a festival city in every season"
+    },
+    "ja": {
+      "name": "札幌",
+      "description": "北海道の中心。四季を通じて祭りが絶えない街"
+    }
+  }
 }

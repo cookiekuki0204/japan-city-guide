@@ -12,6 +12,8 @@ const cities = defineCollection({
     emoji: z.string(),
     color: z.string(),
     description: z.string(),
+    /** 영어·일본어 번역을 얹는 자리 — 없으면 한국어 원문으로 떨어진다 */
+    i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   }),
 });
 
@@ -221,6 +223,8 @@ const neighborhoods = defineCollection({
      * 사진과 달리 잘라내면 글이 잘리므로 원래 비율 그대로 가로 스크롤로 보여준다.
      */
     cards: z.array(z.string()).default([]),
+    /** 영어·일본어 번역을 얹는 자리 — 없으면 한국어 원문으로 떨어진다 */
+    i18n: z.record(z.string(), z.record(z.string(), z.any())).optional(),
   }),
 });
 

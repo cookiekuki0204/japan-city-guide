@@ -42,17 +42,47 @@
         {
           "name": "도쿄 국립 박물관",
           "description": "일본의 역사와 예술을 집대성한 곳",
-          "image": "images/kokuritsu_1.jpg"
+          "image": "images/kokuritsu_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tokyo National Museum",
+              "description": "Japanese history and art, gathered in one place"
+            },
+            "ja": {
+              "name": "東京国立博物館",
+              "description": "日本の歴史と芸術を集大成した場所"
+            }
+          }
         },
         {
           "name": "우에노 토쇼구",
           "description": "황금빛 장식의 화려한 신사",
-          "image": "images/ueno_to_1.jpg"
+          "image": "images/ueno_to_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Ueno Toshogu",
+              "description": "A sumptuous shrine in gold leaf"
+            },
+            "ja": {
+              "name": "上野東照宮",
+              "description": "金色の装飾が華やかな神社"
+            }
+          }
         },
         {
           "name": "아메요코 시장",
           "description": "활기 넘치는 도심 재래시장",
-          "image": "images/ameyoko_1.jpg"
+          "image": "images/ameyoko_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Ameyoko Market",
+              "description": "A bustling old market in the middle of the city"
+            },
+            "ja": {
+              "name": "アメヤ横丁（アメ横）",
+              "description": "活気あふれる都心の商店街"
+            }
+          }
         }
       ],
       "cafes": [
@@ -60,31 +90,71 @@
           "name": "Starbucks Ueno Park",
           "description": "자연과 어우러진 랜드마크 매장",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13139919/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13139919/",
+          "i18n": {
+            "en": {
+              "description": "A landmark branch set among greenery"
+            },
+            "ja": {
+              "description": "自然と調和したランドマーク店舗"
+            }
+          }
         },
         {
           "name": "Kayaba Coffee",
           "description": "클래식한 감성의 고택 카페",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131104/13019585/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131104/13019585/",
+          "i18n": {
+            "en": {
+              "description": "A café in an old house, with a classical feeling"
+            },
+            "ja": {
+              "description": "クラシックな趣の古民家カフェ"
+            }
+          }
         },
         {
           "name": "EVERYONEs CAFE",
           "description": "숲을 바라보는 통유리 카페",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13273794/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13273794/",
+          "i18n": {
+            "en": {
+              "description": "A glass-walled café looking into the trees"
+            },
+            "ja": {
+              "description": "森を眺める総ガラスのカフェ"
+            }
+          }
         },
         {
           "name": "Mihashi Ueno",
           "description": "일본 전통 디저트 안미츠 노포",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003581/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003581/",
+          "i18n": {
+            "en": {
+              "description": "A long-established house for anmitsu, the traditional Japanese dessert"
+            },
+            "ja": {
+              "description": "日本の伝統的なデザート、あんみつの老舗"
+            }
+          }
         },
         {
           "name": "Cafe Hibiki",
           "description": "음악당 내 조용한 쉼터",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/iwate/A0301/A030101/3008340/"
+          "link": "https://tabelog.com/kr/iwate/A0301/A030101/3008340/",
+          "i18n": {
+            "en": {
+              "description": "A quiet refuge inside the concert hall"
+            },
+            "ja": {
+              "description": "音楽堂の中の静かな憩いの場"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -92,31 +162,71 @@
           "name": "Inshoutei",
           "description": "140년 전통의 고택 가이세키",
           "score": "4.2",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003560/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003560/",
+          "i18n": {
+            "en": {
+              "description": "Kaiseki in an old house, 140 years in the making"
+            },
+            "ja": {
+              "description": "140年の伝統をもつ古民家の懐石"
+            }
+          }
         },
         {
           "name": "Izuei Honten",
           "description": "에도 시대 전설의 장어 덮밥",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003586/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003586/",
+          "i18n": {
+            "en": {
+              "description": "The legendary unagi bowl of the Edo period"
+            },
+            "ja": {
+              "description": "江戸時代から続く伝説の鰻丼"
+            }
+          }
         },
         {
           "name": "Yamabe Okachimachi",
           "description": "가성비 최강의 두툼한 돈카츠",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13138428/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13138428/",
+          "i18n": {
+            "en": {
+              "description": "Thick-cut tonkatsu at an unbeatable price"
+            },
+            "ja": {
+              "description": "コストパフォーマンス抜群の分厚いとんかつ"
+            }
+          }
         },
         {
           "name": "Seiyoken",
           "description": "최초의 정통 서양식 레스토랑",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003552/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003552/",
+          "i18n": {
+            "en": {
+              "description": "Japan’s first proper Western restaurant"
+            },
+            "ja": {
+              "description": "日本初の本格的な西洋料理店"
+            }
+          }
         },
         {
           "name": "Negishi Ueno",
           "description": "쫄깃한 우설 구이 로컬 맛집",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13019185/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13019185/",
+          "i18n": {
+            "en": {
+              "description": "A local favourite for grilled beef tongue"
+            },
+            "ja": {
+              "description": "こりこりの牛タン焼きの地元の名店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -172,17 +282,47 @@
         {
           "name": "국립근대미술관",
           "description": "일본 근현대 미술의 정수",
-          "image": "images/kokuritsu_art_1.jpg"
+          "image": "images/kokuritsu_art_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "The National Museum of Modern Art, Tokyo",
+              "description": "The best of modern and contemporary Japanese art"
+            },
+            "ja": {
+              "name": "東京国立近代美術館",
+              "description": "日本の近現代美術の精髄"
+            }
+          }
         },
         {
           "name": "황궁 해자길",
           "description": "에도 성 역사의 산책로",
-          "image": "images/koukyo_2.jpg"
+          "image": "images/koukyo_2.jpg",
+          "i18n": {
+            "en": {
+              "name": "The Imperial Palace moat path",
+              "description": "A walk through the history of Edo Castle"
+            },
+            "ja": {
+              "name": "皇居のお濠端の道",
+              "description": "江戸城の歴史をたどる散歩道"
+            }
+          }
         },
         {
           "name": "보트 하우스",
           "description": "물 위에서 즐기는 최고의 체험",
-          "image": "images/boat_img01.jpg"
+          "image": "images/boat_img01.jpg",
+          "i18n": {
+            "en": {
+              "name": "The Boat House",
+              "description": "The finest way to see it — from the water"
+            },
+            "ja": {
+              "name": "ボートハウス",
+              "description": "水の上から楽しむ最高の体験"
+            }
+          }
         }
       ],
       "cafes": [
@@ -190,31 +330,71 @@
           "name": "No.4",
           "description": "힙한 분위기의 브런치 베이커리",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1309/A130904/13189835/"
+          "link": "https://tabelog.com/kr/tokyo/A1309/A130904/13189835/",
+          "i18n": {
+            "en": {
+              "description": "A brunch bakery with a certain style"
+            },
+            "ja": {
+              "description": "おしゃれな雰囲気のブランチベーカリー"
+            }
+          }
         },
         {
           "name": "Bundy Beans",
           "description": "정성스런 로스터리 커피 전문점",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1309/A130904/13173550/"
+          "link": "https://tabelog.com/kr/tokyo/A1309/A130904/13173550/",
+          "i18n": {
+            "en": {
+              "description": "A roastery that takes real care over its coffee"
+            },
+            "ja": {
+              "description": "心を込めて焙煎するコーヒー専門店"
+            }
+          }
         },
         {
           "name": "Factory",
           "description": "빵 맛이 훌륭한 쿠단시타 명소",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1309/A130904/13093265/"
+          "link": "https://tabelog.com/kr/tokyo/A1309/A130904/13093265/",
+          "i18n": {
+            "en": {
+              "description": "A Kudanshita institution, and the bread is excellent"
+            },
+            "ja": {
+              "description": "パンのおいしさで知られる九段下の名所"
+            }
+          }
         },
         {
           "name": "DIXANS Kudanshita",
           "description": "조용한 스페셜티 커피 공간",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1309/A130906/13259006/"
+          "link": "https://tabelog.com/kr/tokyo/A1309/A130906/13259006/",
+          "i18n": {
+            "en": {
+              "description": "A quiet specialty coffee room"
+            },
+            "ja": {
+              "description": "静かなスペシャルティコーヒーの空間"
+            }
+          }
         },
         {
           "name": "Coffee Kan",
           "description": "클래식한 깃사텐 분위기",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/tokyo/A1310/A131003/13087126/"
+          "link": "https://tabelog.com/kr/tokyo/A1310/A131003/13087126/",
+          "i18n": {
+            "en": {
+              "description": "The feel of a classic kissaten"
+            },
+            "ja": {
+              "description": "クラシックな喫茶店の雰囲気"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -222,31 +402,71 @@
           "name": "Yakiniku Takumi En",
           "description": "저렴하지만 품질이 끝내주는 야키니쿠",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/tokyo/A1309/A130906/13271727/"
+          "link": "https://tabelog.com/kr/tokyo/A1309/A130906/13271727/",
+          "i18n": {
+            "en": {
+              "description": "Yakiniku that is cheap and extraordinarily good"
+            },
+            "ja": {
+              "description": "安いのに品質が見事な焼肉"
+            }
+          }
         },
         {
           "name": "Ippin Fan",
           "description": "현지인이 찾는 중식집",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1308/A130803/13165477/"
+          "link": "https://tabelog.com/kr/tokyo/A1308/A130803/13165477/",
+          "i18n": {
+            "en": {
+              "description": "A Chinese restaurant the locals go to"
+            },
+            "ja": {
+              "description": "地元の人が通う中華料理店"
+            }
+          }
         },
         {
           "name": "Kudanshita Nakaji",
           "description": "3종류의 미소라멘과 마제소바 맛집",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1309/A130906/13270872/"
+          "link": "https://tabelog.com/kr/tokyo/A1309/A130906/13270872/",
+          "i18n": {
+            "en": {
+              "description": "Three kinds of miso ramen, and a fine mazesoba"
+            },
+            "ja": {
+              "description": "3種類の味噌ラーメンとまぜそばの名店"
+            }
+          }
         },
         {
           "name": "Tsunahachi",
           "description": "정통 에도마에 덴푸라 전문",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13000859/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13000859/",
+          "i18n": {
+            "en": {
+              "description": "A specialist in authentic Edomae tempura"
+            },
+            "ja": {
+              "description": "正統派の江戸前天ぷらの専門店"
+            }
+          }
         },
         {
           "name": "Sushi Kanesaka",
           "description": "황궁 근처 최고급 퀄리티의 정통 스시",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1301/A130103/13005003/"
+          "link": "https://tabelog.com/kr/tokyo/A1301/A130103/13005003/",
+          "i18n": {
+            "en": {
+              "description": "Sushi of the highest order, near the Imperial Palace"
+            },
+            "ja": {
+              "description": "皇居の近くの最高級の本格的な寿司"
+            }
+          }
         }
       ],
       "i18n": {
@@ -302,17 +522,47 @@
         {
           "name": "산토리 미술관",
           "description": "디자인과 생활 미술 전시",
-          "image": "images/santori_1.jpg"
+          "image": "images/santori_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Suntory Museum of Art",
+              "description": "Exhibitions of design and the art of everyday life"
+            },
+            "ja": {
+              "name": "サントリー美術館",
+              "description": "デザインと生活の美術の展示"
+            }
+          }
         },
         {
           "name": "노기 신사",
           "description": "도심 속 고요한 역사적 쉼터",
-          "image": "images/nogi_1.jpg"
+          "image": "images/nogi_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Nogi Shrine",
+              "description": "A still, historic refuge in the middle of the city"
+            },
+            "ja": {
+              "name": "乃木神社",
+              "description": "都心の中の静かな歴史の憩いの場"
+            }
+          }
         },
         {
           "name": "모리정원",
           "description": "도시 조명과 어우러진 야경",
-          "image": "images/sakura_hills_1.jpg"
+          "image": "images/sakura_hills_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Mohri Garden",
+              "description": "A night view in which the city lights play their part"
+            },
+            "ja": {
+              "name": "毛利庭園",
+              "description": "街の灯りと調和した夜景"
+            }
+          }
         }
       ],
       "cafes": [
@@ -320,31 +570,71 @@
           "name": "Toshi Yoroizuka",
           "description": "스타 파티시에의 디저트 바",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037382/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037382/",
+          "i18n": {
+            "en": {
+              "description": "A dessert bar by a celebrated pâtissier"
+            },
+            "ja": {
+              "description": "スターパティシエのデザートバー"
+            }
+          }
         },
         {
           "name": "Toraya Midtown",
           "description": "전통 화과자의 현대적인 세련미",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13207426/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13207426/",
+          "i18n": {
+            "en": {
+              "description": "Traditional wagashi, refined for the present day"
+            },
+            "ja": {
+              "description": "伝統的な和菓子の現代的な洗練"
+            }
+          }
         },
         {
           "name": "Blue Bottle",
           "description": "도심 속 숲같은 고요한 매장",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13200314/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13200314/",
+          "i18n": {
+            "en": {
+              "description": "A hushed branch like a wood in the middle of the city"
+            },
+            "ja": {
+              "description": "都心の中の森のように静かな店舗"
+            }
+          }
         },
         {
           "name": "Antico Caffe",
           "description": "이탈리안 정통 에스프레소",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13124102/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13124102/",
+          "i18n": {
+            "en": {
+              "description": "Proper Italian espresso"
+            },
+            "ja": {
+              "description": "イタリアの正統派エスプレッソ"
+            }
+          }
         },
         {
           "name": "Dean & DeLuca",
           "description": "벚꽃 한정 피크닉 도시락",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037364/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037364/",
+          "i18n": {
+            "en": {
+              "description": "Picnic bento made only for the cherry season"
+            },
+            "ja": {
+              "description": "桜の季節限定のピクニック弁当"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -352,31 +642,71 @@
           "name": "Sushi Sora",
           "description": "고층의 럭셔리 정통 스시",
           "score": "4.2",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13261779/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13261779/",
+          "i18n": {
+            "en": {
+              "description": "Luxurious, authentic sushi high above the city"
+            },
+            "ja": {
+              "description": "高層階で味わう贅沢な本格寿司"
+            }
+          }
         },
         {
           "name": "Union Square",
           "description": "뉴욕 감성의 프리미엄 그릴",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037339/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037339/",
+          "i18n": {
+            "en": {
+              "description": "A premium grill with a New York feeling"
+            },
+            "ja": {
+              "description": "ニューヨークの趣のプレミアムグリル"
+            }
+          }
         },
         {
           "name": "Hal Yamashita",
           "description": "창의적인 퓨전 일식 테라스",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037337/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037337/",
+          "i18n": {
+            "en": {
+              "description": "An inventive Japanese-fusion terrace"
+            },
+            "ja": {
+              "description": "創意あふれる和のフュージョンのテラス"
+            }
+          }
         },
         {
           "name": "Napule",
           "description": "벚꽃 정원 뷰 화덕 피자",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037338/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13037338/",
+          "i18n": {
+            "en": {
+              "description": "Wood-fired pizza with a view of the cherry garden"
+            },
+            "ja": {
+              "description": "桜の庭を望む石窯ピッツァ"
+            }
+          }
         },
         {
           "name": "Artisan Truffe",
           "description": "트러플 요리 전문 미식 성지",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13210588/"
+          "link": "https://tabelog.com/kr/tokyo/A1307/A130701/13210588/",
+          "i18n": {
+            "en": {
+              "description": "A place of pilgrimage for truffle cooking"
+            },
+            "ja": {
+              "description": "トリュフ料理専門の美食の聖地"
+            }
+          }
         }
       ],
       "i18n": {
@@ -432,17 +762,47 @@
         {
           "name": "교엔 대온실",
           "description": "전 세계 희귀 식물 수집 공간",
-          "image": "images/gyoendaionsitsu.jpg"
+          "image": "images/gyoendaionsitsu.jpg",
+          "i18n": {
+            "en": {
+              "name": "The Gyoen Greenhouse",
+              "description": "A collection of rare plants from around the world"
+            },
+            "ja": {
+              "name": "新宿御苑 大温室",
+              "description": "世界の希少な植物を集めた空間"
+            }
+          }
         },
         {
           "name": "구 양관 휴게소",
           "description": "황실 가족의 역사적 서양 건물",
-          "image": "images/kyukesyo_1.jpg"
+          "image": "images/kyukesyo_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "The Former Western-style Rest House",
+              "description": "A historic Western building of the imperial family"
+            },
+            "ja": {
+              "name": "旧洋館御休所",
+              "description": "皇室の歴史的な西洋建築"
+            }
+          }
         },
         {
           "name": "언어의 정원 벤치",
           "description": "애니메이션 속 실제 장소",
-          "image": "images/c.jpg"
+          "image": "images/c.jpg",
+          "i18n": {
+            "en": {
+              "name": "The bench from The Garden of Words",
+              "description": "The real place behind the animated film"
+            },
+            "ja": {
+              "name": "「言の葉の庭」のベンチ",
+              "description": "アニメーションの中の実在の場所"
+            }
+          }
         }
       ],
       "cafes": [
@@ -450,31 +810,71 @@
           "name": "Starbucks Shinjuku Gyoen",
           "description": "정원 뷰를 바라보는 명당 매장",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13245454/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13245454/",
+          "i18n": {
+            "en": {
+              "description": "The best seat in the house for the garden view"
+            },
+            "ja": {
+              "description": "庭の眺めを望む絶好の店舗"
+            }
+          }
         },
         {
           "name": "Cafe La Boheme",
           "description": "영화/애니 촬영지로 유명한 곳",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13004291/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13004291/",
+          "i18n": {
+            "en": {
+              "description": "Well known as a film and anime location"
+            },
+            "ja": {
+              "description": "映画やアニメの撮影地として有名な場所"
+            }
+          }
         },
         {
           "name": "All Seasons Coffee",
           "description": "인생 푸딩과 훌륭한 스페셜티",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13187981/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13187981/",
+          "i18n": {
+            "en": {
+              "description": "A pudding to remember, and excellent specialty coffee"
+            },
+            "ja": {
+              "description": "忘れがたいプリンと見事なスペシャルティコーヒー"
+            }
+          }
         },
         {
           "name": "Eight Coffee",
           "description": "조용한 로컬 로스터리 카페",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13228851/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13228851/",
+          "i18n": {
+            "en": {
+              "description": "A quiet local roastery café"
+            },
+            "ja": {
+              "description": "静かな地元の焙煎所カフェ"
+            }
+          }
         },
         {
           "name": "Verve Coffee",
           "description": "세련된 감각의 캘리포니아 스타일",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130403/13193550/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130403/13193550/",
+          "i18n": {
+            "en": {
+              "description": "Californian style, done with real polish"
+            },
+            "ja": {
+              "description": "洗練された感覚のカリフォルニアスタイル"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -482,31 +882,71 @@
           "name": "Sobahouse Hototogisu",
           "description": "미슐랭 1스타 조개 육수 라멘",
           "score": "4.3",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13222172/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13222172/",
+          "i18n": {
+            "en": {
+              "description": "One-Michelin-star ramen in a clam broth"
+            },
+            "ja": {
+              "description": "ミシュラン一つ星の貝出汁ラーメン"
+            }
+          }
         },
         {
           "name": "Kunugi Ya Shinjuku Gyoen Ten",
           "description": "말이 필요없는 우동 신주쿠 맛집",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13268999/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13268999/",
+          "i18n": {
+            "en": {
+              "description": "The Shinjuku udon that needs no introduction"
+            },
+            "ja": {
+              "description": "説明の要らない新宿のうどんの名店"
+            }
+          }
         },
         {
           "name": "Hamburg Will",
           "description": "이베리코 돼지 함바그 성지",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13041176/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130402/13041176/",
+          "i18n": {
+            "en": {
+              "description": "The temple of Iberico pork hamburg steak"
+            },
+            "ja": {
+              "description": "イベリコ豚のハンバーグの聖地"
+            }
+          }
         },
         {
           "name": "Manna",
           "description": "정통 인도풍 카레 전문점",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13174647/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13174647/",
+          "i18n": {
+            "en": {
+              "description": "A specialist in authentic Indian-style curry"
+            },
+            "ja": {
+              "description": "本格的なインド風カレーの専門店"
+            }
+          }
         },
         {
           "name": "Udon Shin",
           "description": "줄 서서 먹는 수제 우동 명소",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13125862/"
+          "link": "https://tabelog.com/kr/tokyo/A1304/A130401/13125862/",
+          "i18n": {
+            "en": {
+              "description": "Handmade udon worth the queue"
+            },
+            "ja": {
+              "description": "行列してでも食べたい手打ちうどんの名所"
+            }
+          }
         }
       ],
       "i18n": {
@@ -562,17 +1002,47 @@
         {
           "name": "호쿠사이 미술관",
           "description": "우키요에 거장 호쿠사이의 작품",
-          "image": "images/hukusai_1.jpg"
+          "image": "images/hukusai_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "The Sumida Hokusai Museum",
+              "description": "Work by Hokusai, the great master of ukiyo-e"
+            },
+            "ja": {
+              "name": "すみだ北斎美術館",
+              "description": "浮世絵の巨匠、北斎の作品"
+            }
+          }
         },
         {
           "name": "우시지마 신사",
           "description": "검은 도리이가 인상적인 신사",
-          "image": "images/ushijima_1.jpg"
+          "image": "images/ushijima_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Ushijima Shrine",
+              "description": "A shrine with a striking black torii"
+            },
+            "ja": {
+              "name": "牛嶋神社",
+              "description": "黒い鳥居が印象的な神社"
+            }
+          }
         },
         {
           "name": "스미다 리버 테라스",
           "description": "스카이트리 뷰 산책로",
-          "image": "images/river_1.jpg"
+          "image": "images/river_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Sumida River Terrace",
+              "description": "A riverside walk with the Skytree in view"
+            },
+            "ja": {
+              "name": "隅田川テラス",
+              "description": "スカイツリーを望む遊歩道"
+            }
+          }
         }
       ],
       "cafes": [
@@ -580,31 +1050,71 @@
           "name": "Jiman Kusamochi",
           "description": "전통 화과자와 말차 전문점",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1312/A131203/13002934/"
+          "link": "https://tabelog.com/kr/tokyo/A1312/A131203/13002934/",
+          "i18n": {
+            "en": {
+              "description": "A specialist in traditional wagashi and matcha"
+            },
+            "ja": {
+              "description": "伝統的な和菓子と抹茶の専門店"
+            }
+          }
         },
         {
           "name": "Fruit Parlour Goto",
           "description": "레트로한 분위기에서 즐기는 과일 파르페",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13095672/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13095672/",
+          "i18n": {
+            "en": {
+              "description": "Fruit parfaits in retro surroundings"
+            },
+            "ja": {
+              "description": "レトロな雰囲気で味わうフルーツパフェ"
+            }
+          }
         },
         {
           "name": "Suke6 Diner",
           "description": "든든한 브런치를 즐기기 좋은 곳",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13180333/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13180333/",
+          "i18n": {
+            "en": {
+              "description": "A good place for a substantial brunch"
+            },
+            "ja": {
+              "description": "しっかりしたブランチを楽しめる店"
+            }
+          }
         },
         {
           "name": "Starbucks River Summit",
           "description": "강변 뷰를 감상하는 스타벅스",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13032596/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13032596/",
+          "i18n": {
+            "en": {
+              "description": "A Starbucks with a view over the river"
+            },
+            "ja": {
+              "description": "川の眺めを楽しむスターバックス"
+            }
+          }
         },
         {
           "name": "COFFEE COUNTER NISHIYA",
           "description": "정겨운 아사쿠사 커피 카운터",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13267302/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13267302/",
+          "i18n": {
+            "en": {
+              "description": "A warm little coffee counter in Asakusa"
+            },
+            "ja": {
+              "description": "親しみのある浅草のコーヒーカウンター"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -612,31 +1122,71 @@
           "name": "Asakusa Imahan",
           "description": "100년 전통의 스키야키 명가",
           "score": "4.2",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13003649/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13003649/",
+          "i18n": {
+            "en": {
+              "description": "A great sukiyaki house with a century behind it"
+            },
+            "ja": {
+              "description": "100年の伝統をもつすき焼きの名家"
+            }
+          }
         },
         {
           "name": "Kameya Soba",
           "description": "가성비 훌륭한 공원 옆 소바",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003585/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131101/13003585/",
+          "i18n": {
+            "en": {
+              "description": "Soba beside the park, and remarkable value"
+            },
+            "ja": {
+              "description": "コストパフォーマンスの高い公園脇のそば"
+            }
+          }
         },
         {
           "name": "Unatetsu",
           "description": "장어 덮밥과 히츠마부시 전문",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13159770/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13159770/",
+          "i18n": {
+            "en": {
+              "description": "A specialist in unagi bowls and hitsumabushi"
+            },
+            "ja": {
+              "description": "鰻丼とひつまぶしの専門店"
+            }
+          }
         },
         {
           "name": "Daikokuya",
           "description": "아사쿠사식 진한 양념 텐동",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13003696/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13003696/",
+          "i18n": {
+            "en": {
+              "description": "Asakusa-style tendon in a dark, rich sauce"
+            },
+            "ja": {
+              "description": "浅草流の濃いたれの天丼"
+            }
+          }
         },
         {
           "name": "Yadoroku",
           "description": "가장 오래된 주먹밥 미슐랭 맛집",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13024859/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131102/13024859/",
+          "i18n": {
+            "en": {
+              "description": "The oldest onigiri house in Tokyo, and Michelin-listed"
+            },
+            "ja": {
+              "description": "最も古いおにぎりのミシュラン掲載店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -692,17 +1242,47 @@
         {
           "name": "지브리 미술관",
           "description": "판타지가 현실이 되는 곳.",
-          "image": "images/ghibli_1.jpg"
+          "image": "images/ghibli_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Ghibli Museum, Mitaka",
+              "description": "Where fantasy becomes real."
+            },
+            "ja": {
+              "name": "三鷹の森ジブリ美術館",
+              "description": "ファンタジーが現実になる場所。"
+            }
+          }
         },
         {
           "name": "벤자이텐 사찰",
           "description": "연못 중앙의 신비로운 붉은 사찰.",
-          "image": "images/benzaiten_1.jpg"
+          "image": "images/benzaiten_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Benzaiten Temple",
+              "description": "A mysterious vermilion hall in the middle of the pond."
+            },
+            "ja": {
+              "name": "井の頭弁財天",
+              "description": "池の中央に建つ神秘的な朱塗りの堂。"
+            }
+          }
         },
         {
           "name": "이노카시라 동물원",
           "description": "동물들과 즐기는 꽃구경.",
-          "image": "images/bunkaen_1.jpg"
+          "image": "images/bunkaen_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Inokashira Park Zoo",
+              "description": "Blossom viewing in the company of animals."
+            },
+            "ja": {
+              "name": "井の頭自然文化園",
+              "description": "動物たちと楽しむ花見。"
+            }
+          }
         }
       ],
       "cafes": [
@@ -710,31 +1290,71 @@
           "name": "Chai Break",
           "description": "진한 밀크티와 프렌치 토스트",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13098849/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13098849/",
+          "i18n": {
+            "en": {
+              "description": "Rich milk tea and French toast"
+            },
+            "ja": {
+              "description": "濃厚なミルクティーとフレンチトースト"
+            }
+          }
         },
         {
           "name": "01COFFEE",
           "description": "미니멀한 공간의 스페셜티",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13302402/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13302402/",
+          "i18n": {
+            "en": {
+              "description": "Specialty coffee in a minimal space"
+            },
+            "ja": {
+              "description": "ミニマルな空間のスペシャルティコーヒー"
+            }
+          }
         },
         {
           "name": "Cafe du Lievre",
           "description": "숲속 오두막 분위기 크레페",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13028699/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13028699/",
+          "i18n": {
+            "en": {
+              "description": "Crêpes in the atmosphere of a forest cabin"
+            },
+            "ja": {
+              "description": "森の小屋のような雰囲気のクレープ"
+            }
+          }
         },
         {
           "name": "Hattifnatt",
           "description": "동화 속 세상 일러스트 카페",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13090486/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13090486/",
+          "i18n": {
+            "en": {
+              "description": "An illustrated café out of a storybook"
+            },
+            "ja": {
+              "description": "童話の世界のようなイラストのカフェ"
+            }
+          }
         },
         {
           "name": "Light Up Coffee",
           "description": "맛에 집중하는 로스터리",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13171388/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13171388/",
+          "i18n": {
+            "en": {
+              "description": "A roastery that cares about one thing: the taste"
+            },
+            "ja": {
+              "description": "味に集中する焙煎所"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -742,31 +1362,71 @@
           "name": "Iseya Yakitori",
           "description": "공원 명물 연기 자욱한 맛집",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13005894/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13005894/",
+          "i18n": {
+            "en": {
+              "description": "The park’s famous smoky grill house"
+            },
+            "ja": {
+              "description": "公園名物の煙たちこめる名店"
+            }
+          }
         },
         {
           "name": "Sato Menchi",
           "description": "줄 서서 먹는 대표 간식 멘치카츠",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13005807/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13005807/",
+          "i18n": {
+            "en": {
+              "description": "Menchi-katsu, the local snack people queue for"
+            },
+            "ja": {
+              "description": "行列してでも食べたい名物のメンチカツ"
+            }
+          }
         },
         {
           "name": "Sajilo Cafe",
           "description": "세련된 맛의 인도 카레",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13049661/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13049661/",
+          "i18n": {
+            "en": {
+              "description": "Indian curry with real refinement"
+            },
+            "ja": {
+              "description": "洗練された味わいのインドカレー"
+            }
+          }
         },
         {
           "name": "Pizzeria GG",
           "description": "나폴리 정통 화덕 피자",
           "score": "4.2",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13047308/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13047308/",
+          "i18n": {
+            "en": {
+              "description": "Proper Neapolitan wood-fired pizza"
+            },
+            "ja": {
+              "description": "ナポリの正統派石窯ピッツァ"
+            }
+          }
         },
         {
           "name": "ISENTEI",
           "description": "연못 뷰 세계대회 은메달리스트 본격 나폴리 피자 맛집",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13260154/"
+          "link": "https://tabelog.com/kr/tokyo/A1320/A132001/13260154/",
+          "i18n": {
+            "en": {
+              "description": "Serious Neapolitan pizza by a world championship silver medallist, with a view of the pond"
+            },
+            "ja": {
+              "description": "池を望む、世界大会銀メダリストによる本格ナポリピッツァの名店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -822,17 +1482,47 @@
         {
           "name": "동양문고 박물관",
           "description": "거대 서가가 인상적인 박물관",
-          "image": "images/toyobunko_1.jpg"
+          "image": "images/toyobunko_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Toyo Bunko Museum",
+              "description": "A museum whose vast wall of books is the sight itself"
+            },
+            "ja": {
+              "name": "東洋文庫ミュージアム",
+              "description": "巨大な書架が印象的な博物館"
+            }
+          }
         },
         {
           "name": "나이테이 몬",
           "description": "역사적인 위용의 정원 입구",
-          "image": "images/naitei_1.jpg"
+          "image": "images/naitei_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Naitei Daimon Gate",
+              "description": "A garden entrance of real historical presence"
+            },
+            "ja": {
+              "name": "内庭大門",
+              "description": "歴史的な威容を伝える庭園の入口"
+            }
+          }
         },
         {
           "name": "후키아게 차야",
           "description": "연못을 바라보는 말차 체험",
-          "image": "images/hukiage_1.jpg"
+          "image": "images/hukiage_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Fukiage Chaya",
+              "description": "Matcha served looking out over the pond"
+            },
+            "ja": {
+              "name": "吹上茶屋",
+              "description": "池を眺めながらの抹茶の体験"
+            }
+          }
         }
       ],
       "cafes": [
@@ -840,31 +1530,71 @@
           "name": "Fukiage Chaya",
           "description": "정원 안 최고의 벚꽃 뷰 찻집",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13026210/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13026210/",
+          "i18n": {
+            "en": {
+              "description": "The best cherry blossom view in the garden, from a tea house"
+            },
+            "ja": {
+              "description": "庭園の中で最高の桜の眺めの茶屋"
+            }
+          }
         },
         {
           "name": "NIKI BAKERY Komagome Ten",
           "description": "무엇을 골라도 맛있는 베이커리",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13099508/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13099508/",
+          "i18n": {
+            "en": {
+              "description": "A bakery where everything is good"
+            },
+            "ja": {
+              "description": "何を選んでもおいしいベーカリー"
+            }
+          }
         },
         {
           "name": "FRUITS SUGI",
           "description": "과일 파르페 맛집",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132302/13208305/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132302/13208305/",
+          "i18n": {
+            "en": {
+              "description": "Fine fruit parfaits"
+            },
+            "ja": {
+              "description": "フルーツパフェの名店"
+            }
+          }
         },
         {
           "name": "Komagome Cafe",
           "description": "현재와 과거를 잇는 레트로 카페",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1311/A131106/13243882/"
+          "link": "https://tabelog.com/kr/tokyo/A1311/A131106/13243882/",
+          "i18n": {
+            "en": {
+              "description": "A retro café joining the present to the past"
+            },
+            "ja": {
+              "description": "現在と過去をつなぐレトロなカフェ"
+            }
+          }
         },
         {
           "name": "Saint Marc",
           "description": "초코 크로와상과 편안한 휴식",
           "score": "3.4",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13098419/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13098419/",
+          "i18n": {
+            "en": {
+              "description": "A chocolate croissant and a proper rest"
+            },
+            "ja": {
+              "description": "チョコクロワッサンとくつろぎのひととき"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -872,31 +1602,71 @@
           "name": "Ikewanagi no Mise Tsugumi An",
           "description": "정갈한 맛의 현지인 추천 장어",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13080463/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13080463/",
+          "i18n": {
+            "en": {
+              "description": "Finely made unagi, on local recommendation"
+            },
+            "ja": {
+              "description": "端正な味わいの、地元の人がすすめる鰻"
+            }
+          }
         },
         {
           "name": "Soba Tsuta",
           "description": "직접 만드는 자가제면 소바",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132302/13133360/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132302/13133360/",
+          "i18n": {
+            "en": {
+              "description": "Soba with noodles made in-house"
+            },
+            "ja": {
+              "description": "自家製麺のそば"
+            }
+          }
         },
         {
           "name": "Komagome Ramen",
           "description": "진한 국물 맛의 골목 맛집",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13178536/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13178536/",
+          "i18n": {
+            "en": {
+              "description": "A back-street favourite with a deep, rich broth"
+            },
+            "ja": {
+              "description": "濃厚なスープの路地裏の名店"
+            }
+          }
         },
         {
           "name": "Tonki",
           "description": "역사 깊은 돈카츠 명가",
           "score": "4.2",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13008866/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13008866/",
+          "i18n": {
+            "en": {
+              "description": "A tonkatsu house with a long history"
+            },
+            "ja": {
+              "description": "歴史のあるとんかつの名家"
+            }
+          }
         },
         {
           "name": "Ikinari Steak",
           "description": "가성비 훌륭한 스테이크",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13189172/"
+          "link": "https://tabelog.com/kr/tokyo/A1323/A132301/13189172/",
+          "i18n": {
+            "en": {
+              "description": "Steak at an excellent price"
+            },
+            "ja": {
+              "description": "コストパフォーマンスの高いステーキ"
+            }
+          }
         }
       ],
       "i18n": {
@@ -952,17 +1722,47 @@
         {
           "name": "쿠보타 이치쿠 미술관",
           "description": "기모노 예술의 극치를 보여주는 건축물",
-          "image": "images/kubota_1.jpg"
+          "image": "images/kubota_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Itchiku Kubota Art Museum",
+              "description": "A building that shows kimono art at its very height"
+            },
+            "ja": {
+              "name": "久保田一竹美術館",
+              "description": "着物芸術の極致を見せる建築"
+            }
+          }
         },
         {
           "name": "후지산 센겐 신사",
           "description": "후지산 신앙의 중심지이자 유네스코 유적",
-          "image": "images/hanami_fuji-sengen-jinja-sakura_1.jpg"
+          "image": "images/hanami_fuji-sengen-jinja-sakura_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kitaguchi Hongu Fuji Sengen Shrine",
+              "description": "The centre of Mt. Fuji worship, and a UNESCO site"
+            },
+            "ja": {
+              "name": "北口本宮冨士浅間神社",
+              "description": "富士山信仰の中心地であり、ユネスコの遺産"
+            }
+          }
         },
         {
           "name": "가와구치코 로프웨이",
           "description": "하늘 위에서 내려다보는 호수와 벚꽃",
-          "image": "images/kawaguchiko_loop_1.jpg"
+          "image": "images/kawaguchiko_loop_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kawaguchiko Ropeway",
+              "description": "The lake and the blossom, seen from the air"
+            },
+            "ja": {
+              "name": "河口湖ロープウェイ",
+              "description": "空の上から見下ろす湖と桜"
+            }
+          }
         }
       ],
       "cafes": [
@@ -970,31 +1770,71 @@
           "name": "HanaCafe Kikyou",
           "description": "꽃과 함께 즐기는 정갈한 전통 디저트",
           "score": "3.8",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19010119/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19010119/",
+          "i18n": {
+            "en": {
+              "description": "Carefully made traditional sweets, among the flowers"
+            },
+            "ja": {
+              "description": "花とともに味わう端正な伝統の甘味"
+            }
+          }
         },
         {
           "name": "Cafe Mimi",
           "description": "호수 뷰를 보며 즐기는 유기농 커피",
           "score": "3.7",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19005371/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19005371/",
+          "i18n": {
+            "en": {
+              "description": "Organic coffee with the lake in view"
+            },
+            "ja": {
+              "description": "湖を眺めながら味わうオーガニックコーヒー"
+            }
+          }
         },
         {
           "name": "Trozemane",
           "description": "빈티지한 감성의 호숫가 베이커리",
           "score": "3.6",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19007497/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19007497/",
+          "i18n": {
+            "en": {
+              "description": "A lakeside bakery with a vintage feeling"
+            },
+            "ja": {
+              "description": "ヴィンテージな趣の湖畔のベーカリー"
+            }
+          }
         },
         {
           "name": "Paper Moon",
           "description": "치즈케이크로 유명한 숲속의 비밀 공간",
           "score": "3.9",
-          "link": "https://tabelog.com/yamanashi/A1903/A190302/19000035/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190302/19000035/",
+          "i18n": {
+            "en": {
+              "description": "A secret place in the woods, famous for cheesecake"
+            },
+            "ja": {
+              "description": "チーズケーキで知られる森の中の隠れた空間"
+            }
+          }
         },
         {
           "name": "Lake Bakestay",
           "description": "탁 트인 후지산 조망권을 가진 카페",
           "score": "3.5",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19004468/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19004468/",
+          "i18n": {
+            "en": {
+              "description": "A café with an open view of Mt. Fuji"
+            },
+            "ja": {
+              "description": "富士山を遮るもののない眺めのカフェ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1002,31 +1842,71 @@
           "name": "Houtou Fudou",
           "description": "야마나시 명물 호토 국수의 끝판왕",
           "score": "4.1",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19000116/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19000116/",
+          "i18n": {
+            "en": {
+              "description": "The last word in hoto, Yamanashi’s famous noodles"
+            },
+            "ja": {
+              "description": "山梨名物ほうとうの決定版"
+            }
+          }
         },
         {
           "name": "Kosaku",
           "description": "깊은 육수 맛을 자랑하는 30년 전통 맛집",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/yamanashi/A1903/A190303/19000046/"
+          "link": "https://tabelog.com/kr/yamanashi/A1903/A190303/19000046/",
+          "i18n": {
+            "en": {
+              "description": "Thirty years of a broth with real depth"
+            },
+            "ja": {
+              "description": "深い出汁の味を誇る30年の伝統の名店"
+            }
+          }
         },
         {
           "name": "Sanrokuen",
           "description": "화로에서 구워 먹는 정통 이로리 요리",
           "score": "3.9",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19000257/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19000257/",
+          "i18n": {
+            "en": {
+              "description": "Proper irori cooking, grilled over the hearth"
+            },
+            "ja": {
+              "description": "囲炉裏で焼いて食べる本格的な郷土料理"
+            }
+          }
         },
         {
           "name": "Fuji Tempura",
           "description": "현지 식재료를 바삭하게 튀겨낸 덴푸라",
           "score": "3.8",
-          "link": "https://tabelog.com/yamanashi/A1903/A190303/19008342/"
+          "link": "https://tabelog.com/yamanashi/A1903/A190303/19008342/",
+          "i18n": {
+            "en": {
+              "description": "Tempura fried crisp from local ingredients"
+            },
+            "ja": {
+              "description": "地元の食材をさくさくに揚げた天ぷら"
+            }
+          }
         },
         {
           "name": "Lake Side Grill",
           "description": "호수를 바라보며 즐기는 스테이크 하우스",
           "score": "3.7",
-          "link": "https://tabelog.com/kanagawa/A1410/A141001/14068497/"
+          "link": "https://tabelog.com/kanagawa/A1410/A141001/14068497/",
+          "i18n": {
+            "en": {
+              "description": "A steak house looking out over the lake"
+            },
+            "ja": {
+              "description": "湖を眺めながら味わうステーキハウス"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1082,16 +1962,46 @@
         {
           "name": "가마쿠라 국립 미술관",
           "description": "가마쿠라 시대의 불교 예술품 전시",
-          "image": "images/kamakura_mus_1.jpg"
+          "image": "images/kamakura_mus_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kamakura Museum of National Treasures",
+              "description": "Buddhist art of the Kamakura period"
+            },
+            "ja": {
+              "name": "鎌倉国宝館",
+              "description": "鎌倉時代の仏教美術の展示"
+            }
+          }
         },
         {
           "name": "고토쿠인 대불",
-          "description": "야외에 모셔진 거대한 청동 불상"
+          "description": "야외에 모셔진 거대한 청동 불상",
+          "i18n": {
+            "en": {
+              "name": "The Great Buddha of Kotoku-in",
+              "description": "A colossal bronze Buddha seated in the open air"
+            },
+            "ja": {
+              "name": "高徳院 鎌倉大仏",
+              "description": "屋外に安置された巨大な青銅の大仏"
+            }
+          }
         },
         {
           "name": "에노시마 전철(에노덴)",
           "description": "집 사이를 지나가는 복고풍 전차 체험",
-          "image": "images/enoden_1.jpg"
+          "image": "images/enoden_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "The Enoshima Electric Railway (Enoden)",
+              "description": "A retro tram that runs between the houses"
+            },
+            "ja": {
+              "name": "江ノ島電鉄（江ノ電）",
+              "description": "家々の間を抜けていくレトロな電車の体験"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1099,31 +2009,71 @@
           "name": "Iwata Coffee",
           "description": "존 레논이 다녀간 두툼한 팬케이크 맛집",
           "score": "3.9",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14002091/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14002091/",
+          "i18n": {
+            "en": {
+              "description": "Thick pancakes at a place John Lennon came to"
+            },
+            "ja": {
+              "description": "ジョン・レノンが訪れた分厚いパンケーキの名店"
+            }
+          }
         },
         {
           "name": "Vivement Dimanche",
           "description": "장인이 로스팅하는 가마쿠라 커피의 자부심",
           "score": "3.8",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14002141/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14002141/",
+          "i18n": {
+            "en": {
+              "description": "The pride of Kamakura coffee, roasted by hand"
+            },
+            "ja": {
+              "description": "職人が焙煎する鎌倉コーヒーの誇り"
+            }
+          }
         },
         {
           "name": "The Good Goodies",
           "description": "아침 일찍 문을 여는 세련된 커피 스탠드",
           "score": "3.7",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14053467/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14053467/",
+          "i18n": {
+            "en": {
+              "description": "A polished coffee stand that opens early"
+            },
+            "ja": {
+              "description": "朝早くから開く洗練されたコーヒースタンド"
+            }
+          }
         },
         {
           "name": "Kannon Coffee",
           "description": "하세데라 근처 감각적인 크레페 전문점",
           "score": "3.7",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14069001/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14069001/",
+          "i18n": {
+            "en": {
+              "description": "A stylish crêperie near Hase-dera"
+            },
+            "ja": {
+              "description": "長谷寺の近くの感度の高いクレープ専門店"
+            }
+          }
         },
         {
           "name": "Verve Kamakura",
           "description": "캘리포니아 감성이 섞인 모던 커피 바",
           "score": "3.6",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14069718/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14069718/",
+          "i18n": {
+            "en": {
+              "description": "A modern coffee bar with a Californian streak"
+            },
+            "ja": {
+              "description": "カリフォルニアの趣が混じるモダンなコーヒーバー"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1131,31 +2081,71 @@
           "name": "Matsubara-an",
           "description": "고택을 개조한 고품격 메밀 소바 전문점",
           "score": "4.2",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14008453/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14008453/",
+          "i18n": {
+            "en": {
+              "description": "Refined buckwheat soba in a converted old house"
+            },
+            "ja": {
+              "description": "古民家を改装した上質なそば専門店"
+            }
+          }
         },
         {
           "name": "Akimoto",
           "description": "가마쿠라의 신선한 채소 요리 텐동",
           "score": "4.1",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14004634/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14004634/",
+          "i18n": {
+            "en": {
+              "description": "Tendon made with Kamakura’s fresh vegetables"
+            },
+            "ja": {
+              "description": "鎌倉の新鮮な野菜の天丼"
+            }
+          }
         },
         {
           "name": "Shirasuya",
           "description": "가마쿠라 바다의 명물 잔멸치 덮밥",
           "score": "4.0",
-          "link": "https://tabelog.com/kanagawa/A1404/A140403/14002304/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140403/14002304/",
+          "i18n": {
+            "en": {
+              "description": "Shirasu-don, the speciality of the Kamakura coast"
+            },
+            "ja": {
+              "description": "鎌倉の海の名物、しらす丼"
+            }
+          }
         },
         {
           "name": "Caraway",
           "description": "줄 서서 먹는 푸짐한 양의 비프 카레",
           "score": "3.9",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14000589/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14000589/",
+          "i18n": {
+            "en": {
+              "description": "A generous beef curry worth the queue"
+            },
+            "ja": {
+              "description": "行列してでも食べたい、量もたっぷりのビーフカレー"
+            }
+          }
         },
         {
           "name": "Latteria Bebe Kamakura",
           "description": "가마쿠라에 줄서서 먹는 피자 맛집",
           "score": "3.8",
-          "link": "https://tabelog.com/kanagawa/A1404/A140402/14058636/"
+          "link": "https://tabelog.com/kanagawa/A1404/A140402/14058636/",
+          "i18n": {
+            "en": {
+              "description": "The pizza people queue for in Kamakura"
+            },
+            "ja": {
+              "description": "鎌倉で行列ができるピッツァの名店"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1211,17 +2201,47 @@
         {
           "name": "가와고에 시립 박물관",
           "description": "작은 에도라 불리는 가와고에의 역사",
-          "image": "images/kawagoe_city_art_1.jpg"
+          "image": "images/kawagoe_city_art_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kawagoe City Museum",
+              "description": "The history of Kawagoe, known as Little Edo"
+            },
+            "ja": {
+              "name": "川越市立博物館",
+              "description": "小江戸と呼ばれる川越の歴史"
+            }
+          }
         },
         {
           "name": "키타인 사찰",
           "description": "에도 성의 유일한 잔존 건축물이 있는 곳",
-          "image": "images/kitainn_1.jpg"
+          "image": "images/kitainn_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Kita-in Temple",
+              "description": "Home to the only surviving buildings of Edo Castle"
+            },
+            "ja": {
+              "name": "喜多院",
+              "description": "江戸城の唯一の現存建築が残る場所"
+            }
+          }
         },
         {
           "name": "과자 골목",
           "description": "옛날 불량식품과 사탕을 파는 골목",
-          "image": "images/kawagoe_okashi_1.jpg"
+          "image": "images/kawagoe_okashi_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Candy Alley",
+              "description": "An alley of old-fashioned penny sweets"
+            },
+            "ja": {
+              "name": "菓子屋横丁",
+              "description": "昔ながらの駄菓子と飴を売る横丁"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1229,31 +2249,71 @@
           "name": "Aburi Coffee",
           "description": "시계탑 바로 뒤에 위치한 오리지널 블랜드 카페",
           "score": "3.7",
-          "link": "https://tabelog.com/en/saitama/A1103/A110303/11018432/"
+          "link": "https://tabelog.com/en/saitama/A1103/A110303/11018432/",
+          "i18n": {
+            "en": {
+              "description": "An original-blend café just behind the bell tower"
+            },
+            "ja": {
+              "description": "時の鐘のすぐ裏にあるオリジナルブレンドのカフェ"
+            }
+          }
         },
         {
           "name": "Kanmidokoro Kawagoe Akariya",
           "description": "일본 전통 디저트를 맛볼 수 있는 곳",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11017607/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11017607/",
+          "i18n": {
+            "en": {
+              "description": "A place to try traditional Japanese sweets"
+            },
+            "ja": {
+              "description": "日本の伝統的な甘味を味わえる店"
+            }
+          }
         },
         {
           "name": "Starbucks Coffee Kawagoe Kane Tsuki Tori Ten",
           "description": "전통 가옥 형태의 랜드마크 매장",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11046765/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11046765/",
+          "i18n": {
+            "en": {
+              "description": "A landmark branch in a traditional house"
+            },
+            "ja": {
+              "description": "伝統家屋の形のランドマーク店舗"
+            }
+          }
         },
         {
           "name": "Cafe Matilda",
           "description": "미국 빈티지 감성의 팬케이크 전문점",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11033941/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11033941/",
+          "i18n": {
+            "en": {
+              "description": "A pancake specialist with American vintage styling"
+            },
+            "ja": {
+              "description": "アメリカのヴィンテージな趣のパンケーキ専門店"
+            }
+          }
         },
         {
           "name": "KAWAGOE ART CAFE ELEVATO",
           "description": "역사가 있는 건물에서 즐기는 디저트",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11016350/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11016350/",
+          "i18n": {
+            "en": {
+              "description": "Desserts in a building with a history"
+            },
+            "ja": {
+              "description": "歴史のある建物で味わうデザート"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1261,31 +2321,71 @@
           "name": "Ichinoya",
           "description": "100년 넘는 전통의 장어 덮밥 노포",
           "score": "4.2",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000139/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000139/",
+          "i18n": {
+            "en": {
+              "description": "An unagi house with more than a century behind it"
+            },
+            "ja": {
+              "description": "100年を超える伝統の鰻丼の老舗"
+            }
+          }
         },
         {
           "name": "Ogakiku",
           "description": "가와고에에서 가장 유명한 장어 구이 전문",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000040/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000040/",
+          "i18n": {
+            "en": {
+              "description": "Kawagoe’s most famous grilled unagi specialist"
+            },
+            "ja": {
+              "description": "川越で最も有名な鰻の蒲焼の専門店"
+            }
+          }
         },
         {
           "name": "Kotobukian",
           "description": "제분기로 직접 뽑는 메밀 소바 맛집",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11004265/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11004265/",
+          "i18n": {
+            "en": {
+              "description": "Soba milled and cut on the premises"
+            },
+            "ja": {
+              "description": "製粉機で自ら挽くそばの名店"
+            }
+          }
         },
         {
           "name": "Kuroneko Kissa",
           "description": "엄선한 일품과 본격적인 점을 즐길 수 있는 식당",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11059906/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11059906/",
+          "i18n": {
+            "en": {
+              "description": "Well-chosen small dishes and serious cooking"
+            },
+            "ja": {
+              "description": "厳選された一品と本格的な料理を楽しめる食堂"
+            }
+          }
         },
         {
           "name": "Ganja Hon Ten",
           "description": "방송에도 나와 유명한 츠케멘",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000150/"
+          "link": "https://tabelog.com/kr/saitama/A1103/A110303/11000150/",
+          "i18n": {
+            "en": {
+              "description": "Tsukemen made famous on television"
+            },
+            "ja": {
+              "description": "テレビにも出て有名になったつけ麺"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1341,17 +2441,47 @@
         {
           "name": "컵누들 박물관",
           "description": "직접 라면을 만드는 체험형 박물관",
-          "image": "images/Cupnoodles-Museum-Yokohama.jpg"
+          "image": "images/Cupnoodles-Museum-Yokohama.jpg",
+          "i18n": {
+            "en": {
+              "name": "CUPNOODLES MUSEUM",
+              "description": "A hands-on museum where you make your own noodles"
+            },
+            "ja": {
+              "name": "カップヌードルミュージアム",
+              "description": "自分でラーメンを作る体験型の博物館"
+            }
+          }
         },
         {
           "name": "아카렌가 창고",
           "description": "근대 항구의 역사가 담긴 붉은 벽돌 몰",
-          "image": "images/yokohama-akarenga_1.jpg"
+          "image": "images/yokohama-akarenga_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Red Brick Warehouse",
+              "description": "A red-brick mall holding the history of a modern port"
+            },
+            "ja": {
+              "name": "横浜赤レンガ倉庫",
+              "description": "近代の港の歴史を宿す赤れんがのモール"
+            }
+          }
         },
         {
           "name": "에어 캐빈",
           "description": "하늘을 가로지르는 도심 로프웨이",
-          "image": "images/air_cabin_1.jpg"
+          "image": "images/air_cabin_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "YOKOHAMA AIR CABIN",
+              "description": "An urban ropeway crossing the sky"
+            },
+            "ja": {
+              "name": "ヨコハマ エアキャビン",
+              "description": "空を横切る都心のロープウェイ"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1359,31 +2489,71 @@
           "name": "Bills Yokohama",
           "description": "유명한 호주식 올데이 다이닝",
           "score": "3.8",
-          "link": "https://tabelog.com/kanagawa/A1401/A140104/14035310/"
+          "link": "https://tabelog.com/kanagawa/A1401/A140104/14035310/",
+          "i18n": {
+            "en": {
+              "description": "A well-known Australian all-day dining room"
+            },
+            "ja": {
+              "description": "有名なオーストラリア式のオールデイダイニング"
+            }
+          }
         },
         {
           "name": "Blue Bottle",
           "description": "미니멀한 디자인의 미나토미라이 매장",
           "score": "3.7",
-          "link": "https://tabelog.com/kanagawa/A1401/A140103/14080559/"
+          "link": "https://tabelog.com/kanagawa/A1401/A140103/14080559/",
+          "i18n": {
+            "en": {
+              "description": "A minimal-design branch in Minato Mirai"
+            },
+            "ja": {
+              "description": "ミニマルなデザインのみなとみらいの店舗"
+            }
+          }
         },
         {
           "name": "Anniversaire Cafe",
           "description": "운하 뷰가 환상적인 테라스 카페",
           "score": "3.6",
-          "link": "https://tabelog.com/kanagawa/A1401/A140102/14090328/"
+          "link": "https://tabelog.com/kanagawa/A1401/A140102/14090328/",
+          "i18n": {
+            "en": {
+              "description": "A terrace café with a wonderful canal view"
+            },
+            "ja": {
+              "description": "運河の眺めが素晴らしいテラスカフェ"
+            }
+          }
         },
         {
           "name": "The Wharf House",
           "description": "항구 분위기를 즐기는 공원 카페",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14089311/"
+          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14089311/",
+          "i18n": {
+            "en": {
+              "description": "A park café in which to enjoy the harbour"
+            },
+            "ja": {
+              "description": "港の雰囲気を楽しむ公園のカフェ"
+            }
+          }
         },
         {
           "name": "Cafe de la Presse",
           "description": "고전적인 분위기의 역사적 카페",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14002143/"
+          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14002143/",
+          "i18n": {
+            "en": {
+              "description": "A historic café with a classical atmosphere"
+            },
+            "ja": {
+              "description": "古典的な雰囲気の歴史あるカフェ"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1391,31 +2561,71 @@
           "name": "Yoshimuraya",
           "description": "이에케이 라멘의 전설적인 본점",
           "score": "4.2",
-          "link": "https://tabelog.com/kanagawa/A1401/A140102/14090328/"
+          "link": "https://tabelog.com/kanagawa/A1401/A140102/14090328/",
+          "i18n": {
+            "en": {
+              "description": "The legendary original branch of iekei ramen"
+            },
+            "ja": {
+              "description": "家系ラーメンの伝説的な本店"
+            }
+          }
         },
         {
           "name": "Mangenchirou",
           "description": "차이나타운의 유명 딤섬 맛집",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14000144/"
+          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14000144/",
+          "i18n": {
+            "en": {
+              "description": "A celebrated dim sum house in Chinatown"
+            },
+            "ja": {
+              "description": "中華街の有名な点心の名店"
+            }
+          }
         },
         {
           "name": "Seryna",
           "description": "와규 스테이크와 철판 요리 전문",
           "score": "4.1",
-          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14002734/"
+          "link": "https://tabelog.com/kr/kanagawa/A1401/A140104/14002734/",
+          "i18n": {
+            "en": {
+              "description": "A specialist in wagyu steak and teppanyaki"
+            },
+            "ja": {
+              "description": "和牛ステーキと鉄板焼の専門店"
+            }
+          }
         },
         {
           "name": "Katsuretsu-an",
           "description": "요코하마를 대표하는 돈카츠 노포",
           "score": "4.0",
-          "link": "https://tabelog.com/kr/kanagawa/A1401/A140101/14003473/"
+          "link": "https://tabelog.com/kr/kanagawa/A1401/A140101/14003473/",
+          "i18n": {
+            "en": {
+              "description": "The long-established tonkatsu house that represents Yokohama"
+            },
+            "ja": {
+              "description": "横浜を代表するとんかつの老舗"
+            }
+          }
         },
         {
           "name": "Sky Lounge Sirius",
           "description": "70층에서 즐기는 럭셔리 다이닝",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/kanagawa/A1401/A140103/14000037/"
+          "link": "https://tabelog.com/kr/kanagawa/A1401/A140103/14000037/",
+          "i18n": {
+            "en": {
+              "description": "Luxury dining on the seventieth floor"
+            },
+            "ja": {
+              "description": "70階で味わう贅沢なダイニング"
+            }
+          }
         }
       ],
       "i18n": {
@@ -1471,17 +2681,47 @@
         {
           "name": "고토 미술관",
           "description": "고전 예술품을 전시하는 고요한 공간",
-          "image": "images/goto_art_1.jpg"
+          "image": "images/goto_art_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Gotoh Museum",
+              "description": "A still space for classical works of art"
+            },
+            "ja": {
+              "name": "五島美術館",
+              "description": "古典的な美術品を展示する静かな空間"
+            }
+          }
         },
         {
           "name": "효고지마 공원",
           "description": "강 사이에 형성된 역사 깊은 공원",
-          "image": "images/hyogojima_1.jpg"
+          "image": "images/hyogojima_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Hyogojima Park",
+              "description": "A park with a long history, formed between two rivers"
+            },
+            "ja": {
+              "name": "兵庫島公園",
+              "description": "川の間にできた歴史ある公園"
+            }
+          }
         },
         {
           "name": "츠타야 가전",
           "description": "가장 세련된 라이프스타일 샵",
-          "image": "images/tsutaya_1.jpg"
+          "image": "images/tsutaya_1.jpg",
+          "i18n": {
+            "en": {
+              "name": "Tsutaya Electrics",
+              "description": "The most elegantly judged lifestyle store of all"
+            },
+            "ja": {
+              "name": "蔦屋家電",
+              "description": "最も洗練されたライフスタイルショップ"
+            }
+          }
         }
       ],
       "cafes": [
@@ -1489,31 +2729,71 @@
           "name": "Starbucks Terrace",
           "description": "강변 뷰를 즐기는 랜드마크 매장",
           "score": "3.9",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13210344/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13210344/",
+          "i18n": {
+            "en": {
+              "description": "A landmark branch with a view over the river"
+            },
+            "ja": {
+              "description": "川の眺めを楽しむランドマーク店舗"
+            }
+          }
         },
         {
           "name": "Bills Futako",
           "description": "여유로운 분위기의 브런치 명소",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13185361/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13185361/",
+          "i18n": {
+            "en": {
+              "description": "A well-known brunch spot with room to breathe"
+            },
+            "ja": {
+              "description": "ゆとりある雰囲気のブランチの名所"
+            }
+          }
         },
         {
           "name": "Cafe Soul Tree",
           "description": "오래된 창고를 개조한 빈티지 카페",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13141122/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13141122/",
+          "i18n": {
+            "en": {
+              "description": "A vintage café in a converted old warehouse"
+            },
+            "ja": {
+              "description": "古い倉庫を改装したヴィンテージなカフェ"
+            }
+          }
         },
         {
           "name": "Triangle Cafe",
           "description": "비주얼이 예쁜 파르페 전문점",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13241031/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13241031/",
+          "i18n": {
+            "en": {
+              "description": "A parfait specialist, and they look as good as they taste"
+            },
+            "ja": {
+              "description": "見た目も美しいパフェの専門店"
+            }
+          }
         },
         {
           "name": "Let It Be Coffee",
           "description": "로컬들이 사랑하는 라떼 맛집",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13217435/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13217435/",
+          "i18n": {
+            "en": {
+              "description": "The latte the locals are fond of"
+            },
+            "ja": {
+              "description": "地元の人に愛されるラテの名店"
+            }
+          }
         }
       ],
       "restaurants": [
@@ -1521,31 +2801,71 @@
           "name": "Tokyu Food Show",
           "description": "피크닉용 고품격 델리 맛집 천국",
           "score": "3.6",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13124116/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13124116/",
+          "i18n": {
+            "en": {
+              "description": "A paradise of fine deli food for a picnic"
+            },
+            "ja": {
+              "description": "ピクニック向けの上質なデリの名店が揃う場所"
+            }
+          }
         },
         {
           "name": "Azabu Sabo",
           "description": "정갈한 일식 정식과 디저트",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13010385/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13010385/",
+          "i18n": {
+            "en": {
+              "description": "Finely made Japanese set meals and desserts"
+            },
+            "ja": {
+              "description": "端正な和の定食とデザート"
+            }
+          }
         },
         {
           "name": "The Veranda",
           "description": "강변 바람을 느끼는 이탈리안",
           "score": "3.8",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13123869/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13123869/",
+          "i18n": {
+            "en": {
+              "description": "Italian food with the river breeze"
+            },
+            "ja": {
+              "description": "川風を感じるイタリアン"
+            }
+          }
         },
         {
           "name": "Kua Aina",
           "description": "두툼한 하와이안 수제 버거",
           "score": "3.5",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13124135/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131708/13124135/",
+          "i18n": {
+            "en": {
+              "description": "Thick Hawaiian-style handmade burgers"
+            },
+            "ja": {
+              "description": "分厚いハワイ風の手作りバーガー"
+            }
+          }
         },
         {
           "name": "Sushiro",
           "description": "가족들과 편하게 즐기는 신선한 초밥",
           "score": "3.7",
-          "link": "https://tabelog.com/kr/tokyo/A1317/A131715/13257321/"
+          "link": "https://tabelog.com/kr/tokyo/A1317/A131715/13257321/",
+          "i18n": {
+            "en": {
+              "description": "Fresh sushi, easy with the family"
+            },
+            "ja": {
+              "description": "家族でくつろいで楽しめる新鮮な寿司"
+            }
+          }
         }
       ],
       "i18n": {

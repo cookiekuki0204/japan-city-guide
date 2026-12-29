@@ -5,5 +5,15 @@
   "region": "kansai",
   "emoji": "⛩️",
   "color": "#0ea5e9",
-  "description": "천년 고도에서 만나는 일본 전통의 정수"
+  "description": "천년 고도에서 만나는 일본 전통의 정수",
+  "i18n": {
+    "en": {
+      "name": "Kyoto",
+      "description": "The essence of Japanese tradition, in a capital a thousand years old"
+    },
+    "ja": {
+      "name": "京都",
+      "description": "千年の古都で出会う日本の伝統の神髄"
+    }
+  }
 }

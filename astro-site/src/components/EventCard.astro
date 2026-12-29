@@ -37,6 +37,9 @@ const venueName =
   tr(event, locale, 'venueName' as never) ??
   (locale === 'ja' && event.venue.nameJa ? event.venue.nameJa : event.venue.name);
 const venueAccess = tr(event, locale, 'venueAccess' as never) ?? event.venue.access;
+/* 태그는 '에도3대마츠리' 처럼 분류어라, 번역하지 않으면 영어 화면 맨 아래에
+   한국어 꼬리표가 줄줄이 달린다 */
+const tags = tr(event, locale, 'tags');
 
 /* 지도는 일본어 표기로 찾는 편이 정확하다 */
 const venueMap = mapsUrl(event.venue.nameJa ?? event.venue.name, event.venue.address ?? cityName);
@@ -46,11 +49,22 @@ const YEAR = guideYear();
 /* 몇 년에 한 번 크게 열리는 행사와 날짜 고정 행사는 그해 사정을 계산해 알려준다.
    데이터에 연도를 적어 두면 해가 바뀔 때 틀린 안내가 남는다. */
 const notes: Array<{ text: string; emphasis: boolean }> = [];
-if (event.note) notes.push({ text: event.note, emphasis: true });
+const note = tr(event, locale, 'note');
+if (note) notes.push({ text: note, emphasis: true });
 if (event.cycle) {
-  notes.push({ text: cycleNote(event.cycle, YEAR), emphasis: isMajorYear(event.cycle, YEAR) });
+  /* 주기 라벨('대제', '레이타이사이')은 콘텐츠 쪽에 번역이 있다.
+     문장 틀만 옮기고 라벨을 한국어로 두면 한 줄 안에서 언어가 갈린다 */
+  const labels = {
+    majorLabel: tr(event, locale, 'cycleMajorLabel' as never) as string | undefined,
+    minorLabel: tr(event, locale, 'cycleMinorLabel' as never) as string | undefined,
+    majorNote: tr(event, locale, 'cycleMajorNote' as never) as string | undefined,
+  };
+  notes.push({
+    text: cycleNote(event.cycle, YEAR, locale, labels),
+    emphasis: isMajorYear(event.cycle, YEAR),
+  });
 }
-if (event.fixedDate) notes.push({ text: fixedDateNote(event.fixedDate, YEAR), emphasis: false });
+if (event.fixedDate) notes.push({ text: fixedDateNote(event.fixedDate, YEAR, locale), emphasis: false });
 
 const mapPlaces = (list: typeof event.bestSpots) =>
   list.map((x) => ({ ...x, name: tr(x, locale, 'name'), description: tr(x, locale, 'description') }));
@@ -207,7 +221,7 @@ const detailSections = [
 
     <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
       <div class="flex flex-wrap gap-1.5">
-        {event.tags.map((tag) => (
+        {tags.map((tag) => (
           <span class="rounded-full bg-ink-100 px-2.5 py-1 text-[11px] font-bold text-ink-500 dark:bg-white/10 dark:text-ink-400">
             #{tag}
           </span>

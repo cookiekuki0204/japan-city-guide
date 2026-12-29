@@ -56,7 +56,12 @@
             "Running over half a year, so any point in winter will do"
           ],
           "scale": "Among the largest in Japan",
-          "crowd": "On weekends and over Christmas a long queue forms for the bus home. A weekday visit is far easier."
+          "crowd": "On weekends and over Christmas a long queue forms for the bus home. A weekday visit is far easier.",
+          "tags": [
+            "Among Japan’s largest",
+            "Tunnel of light",
+            "Kuwana"
+          ]
         },
         "ja": {
           "name": "なばなの里 イルミネーション",
@@ -75,7 +80,12 @@
             "期間が半年以上あるため、冬のいつ訪れても見られます"
           ],
           "scale": "日本最大級",
-          "crowd": "週末とクリスマスの時期は帰りのバスに長い列ができます。平日に訪れるほうがずっと楽です。"
+          "crowd": "週末とクリスマスの時期は帰りのバスに長い列ができます。平日に訪れるほうがずっと楽です。",
+          "tags": [
+            "日本最大級",
+            "光のトンネル",
+            "桑名"
+          ]
         }
       },
       "image": "images/nabana_illumi.jpg",
@@ -129,6 +139,11 @@
           "highlights": [
             "Over two million come during the New Year — the largest hatsumode site in Chubu",
             "A camphor tree over a thousand years old stands in the grounds, so the approach itself is worth the walk"
+          ],
+          "tags": [
+            "Hatsumode",
+            "Atsuta Jingu",
+            "New Year"
           ]
         },
         "ja": {
@@ -144,6 +159,11 @@
           "highlights": [
             "正月の期間に二百万人以上が訪れる、中部地方で最大の初詣の場です",
             "境内に樹齢千年を超える楠があり、参道そのものが見どころです"
+          ],
+          "tags": [
+            "初詣",
+            "熱田神宮",
+            "正月"
           ]
         }
       },
@@ -196,6 +216,11 @@
           "highlights": [
             "The glass roof of Oasis 21 and the lit TV tower sit in one frame",
             "It continues on foot as far as Hisaya-odori Park"
+          ],
+          "tags": [
+            "Sakae",
+            "TV Tower",
+            "Oasis 21"
           ]
         },
         "ja": {
@@ -210,6 +235,11 @@
           "highlights": [
             "オアシス21のガラス屋根と、明かりの入ったテレビ塔が一枚に収まります",
             "久屋大通公園まで歩いて続きます"
+          ],
+          "tags": [
+            "栄",
+            "テレビ塔",
+            "オアシス21"
           ]
         }
       },

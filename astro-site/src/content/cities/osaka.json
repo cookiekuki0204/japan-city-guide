@@ -5,5 +5,15 @@
   "region": "kansai",
   "emoji": "🏯",
   "color": "#ea580c",
-  "description": "먹방과 축제가 넘치는 일본 최고의 엔터테인먼트 도시"
+  "description": "먹방과 축제가 넘치는 일본 최고의 엔터테인먼트 도시",
+  "i18n": {
+    "en": {
+      "name": "Osaka",
+      "description": "Japan’s great entertainment city, overflowing with food and festivals"
+    },
+    "ja": {
+      "name": "大阪",
+      "description": "食と祭りにあふれた日本随一のエンターテインメント都市"
+    }
+  }
 }
