@@ -64,7 +64,7 @@ const alternates = (alternateLinks ? LOCALES : []).map((l) => ({
     <link rel="canonical" href={canonicalURL} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     {alternateLinks && (
-      <link rel="alternate" hreflang="x-default" href={new URL(basePath, Astro.site).href} />
+      <link rel="alternate" hreflang="x-default" href={new URL(localePath(basePath, DEFAULT_LOCALE), Astro.site).href} />
     )}
 
     <meta property="og:type" content="website" />

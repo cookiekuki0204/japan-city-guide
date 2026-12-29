@@ -14,8 +14,14 @@ export const LOCALE_META: Record<Locale, { label: string; native: string; htmlLa
  */
 export function localePath(path: string, locale: Locale): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
-  if (locale === DEFAULT_LOCALE) return clean;
-  return clean === '/' ? `/${locale}` : `/${locale}${clean}`;
+  const base =
+    locale === DEFAULT_LOCALE ? clean : clean === '/' ? `/${locale}` : `/${locale}${clean}`;
+  /* 끝의 슬래시는 취향이 아니라 주소의 일부다. 이 사이트는 /en/sakura/index.html
+     꼴로 지어지고 GitHub Pages 는 /en/sakura 를 301 로 /en/sakura/ 에 돌려보낸다.
+     슬래시 없이 링크하면 사이트 안의 모든 이동이 리디렉션을 한 번 거치고,
+     무엇보다 hreflang 이 자기 canonical 과 다른 주소를 가리키게 된다.
+     서치 콘솔이 그 95개를 '리디렉션이 포함된 페이지'로 쌓고 있었다. */
+  return base.endsWith('/') ? base : `${base}/`;
 }
 
 /** URL에서 언어를 읽는다 */

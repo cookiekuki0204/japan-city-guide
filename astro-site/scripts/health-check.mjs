@@ -297,6 +297,51 @@ const guideYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear
   }
 }
 
+/* ── 5c. 끝에 슬래시가 빠진 내부 링크 ────────────────────── */
+{
+  /* 이 사이트는 /en/sakura/index.html 꼴로 지어지고, GitHub Pages 는
+     /en/sakura 를 301 로 /en/sakura/ 에 돌려보낸다. 슬래시 없이 링크하면
+     사이트 안의 모든 이동이 리디렉션을 거치고, hreflang 이 자기 canonical 과
+     어긋나 세 언어판이 서로 묶이지 않는다. 화면은 멀쩡해 눈으로는 모른다. */
+  const dist = path.join(ROOT, 'dist');
+  const sitemap = path.join(dist, 'sitemap-0.xml');
+  if (!fs.existsSync(dist)) {
+    add('info', '링크', 'dist 가 없어 링크를 보지 못했습니다', ['npm run build 뒤에 다시 돌려 주세요.']);
+  } else {
+    const bad = new Map();
+    const links = new Set();
+    const walk = (dir) => {
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, e.name);
+        if (e.isDirectory()) walk(full);
+        else if (e.name.endsWith('.html')) {
+          for (const m of fs.readFileSync(full, 'utf8').matchAll(/href="(\/[^"#?]*)"/g)) {
+            const u = m[1];
+            if (/\.[a-z0-9]{2,4}$/.test(u)) continue;   // 파일은 제외
+            links.add(u);
+            if (u !== '/' && !u.endsWith('/')) bad.set(u, (bad.get(u) ?? 0) + 1);
+          }
+        }
+      }
+    };
+    walk(dist);
+    if (bad.size) {
+      const total = [...bad.values()].reduce((a, b) => a + b, 0);
+      add('error', '링크', `끝에 슬래시가 빠진 내부 링크 ${total}건 (${bad.size}종류)`,
+        [...bad.keys()].slice(0, 8));
+    }
+    /* 사이트맵에 없는 주소로 링크하면 크롤러가 지도에 없는 길로 샌다 */
+    if (fs.existsSync(sitemap)) {
+      const locs = new Set(
+        [...fs.readFileSync(sitemap, 'utf8').matchAll(/<loc>https:\/\/japan-city-guide\.com([^<]*)<\/loc>/g)]
+          .map((m) => m[1]),
+      );
+      const stray = [...links].filter((u) => !locs.has(u));
+      if (stray.length) add('warn', '링크', `사이트맵에 없는 주소로 링크 ${stray.length}건`, stray.slice(0, 8));
+    }
+  }
+}
+
 /* ── 6. 춘분·추분 표가 몇 년 남았는지 ────────────────────── */
 {
   const src = fs.readFileSync(path.join(ROOT, 'src/lib/holidays.ts'), 'utf8');

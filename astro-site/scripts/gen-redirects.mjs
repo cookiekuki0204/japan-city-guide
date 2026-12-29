@@ -44,7 +44,11 @@ redirects['kagurazaka'] = '/neighborhoods/kagurazaka';
 // 어디에서도 링크되지 않던 도쿄 여름 페이지
 redirects['summer-matsuri'] = '/tokyo/matsuri';
 
-function page(target) {
+function page(path) {
+  /* 목적지도 슬래시로 끝나야 한다. 새 사이트는 /tokyo/sakura/ 꼴로 지어지고
+     GitHub Pages 는 /tokyo/sakura 를 301 로 거기에 돌려보내므로, 슬래시 없이
+     넘기면 옛 주소 → 경유 페이지 → 301 → 새 주소로 두 번 튄다. */
+  const target = path.endsWith('/') ? path : `${path}/`;
   const url = `${SITE}${target}`;
   return `<!doctype html>
 <html lang="ko">
